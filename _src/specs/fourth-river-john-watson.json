@@ -4,5 +4,6 @@
  "first_name": "John",
  "last_name": "Watson",
  "auto": true,
- "domain": "fourthriverdevelopment.com"
+ "domain": "fourthriverdevelopment.com",
+ "logo": "fourthriverdevelopment-com.png"
 }

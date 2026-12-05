@@ -4,5 +4,6 @@
  "first_name": "Aegir",
  "last_name": "Olsen",
  "auto": true,
- "domain": "olsenanderson.com"
+ "domain": "olsenanderson.com",
+ "logo": "olsenanderson-com.png"
 }

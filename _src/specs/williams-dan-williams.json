@@ -4,5 +4,6 @@
  "first_name": "Dan",
  "last_name": "Williams",
  "auto": true,
- "domain": "wcorealestate.com"
+ "domain": "wcorealestate.com",
+ "logo": "wcorealestate-com.png"
 }

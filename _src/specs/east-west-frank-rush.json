@@ -4,5 +4,6 @@
  "first_name": "Frank",
  "last_name": "Rush",
  "auto": true,
- "domain": "eastwestrentals.com"
+ "domain": "eastwestrentals.com",
+ "logo": "eastwestrentals-com.png"
 }

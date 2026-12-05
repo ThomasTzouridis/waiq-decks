@@ -4,5 +4,6 @@
  "first_name": "Petar",
  "last_name": "Lazic",
  "auto": true,
- "domain": "lequities.com"
+ "domain": "lequities.com",
+ "logo": "lequities-com.png"
 }

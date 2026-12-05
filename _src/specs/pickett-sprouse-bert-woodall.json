@@ -4,5 +4,6 @@
  "first_name": "Bert",
  "last_name": "Woodall",
  "auto": true,
- "domain": "pickettsprouse.com"
+ "domain": "pickettsprouse.com",
+ "logo": "pickettsprouse-com.png"
 }

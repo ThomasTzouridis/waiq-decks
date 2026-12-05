@@ -4,5 +4,6 @@
  "first_name": "Eddie",
  "last_name": "Dewey",
  "auto": true,
- "domain": "deweypa.com"
+ "domain": "deweypa.com",
+ "logo": "deweypa-com.png"
 }

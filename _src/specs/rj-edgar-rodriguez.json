@@ -4,5 +4,6 @@
  "first_name": "Edgar",
  "last_name": "Rodriguez",
  "auto": true,
- "domain": "rjdevelopment.com"
+ "domain": "rjdevelopment.com",
+ "logo": "rjdevelopment-com.png"
 }

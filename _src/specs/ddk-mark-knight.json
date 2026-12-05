@@ -4,5 +4,6 @@
  "first_name": "Mark",
  "last_name": "Knight",
  "auto": true,
- "domain": "forestryrealestate.com"
+ "domain": "forestryrealestate.com",
+ "logo": "forestryrealestate-com.png"
 }

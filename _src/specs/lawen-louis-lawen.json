@@ -4,5 +4,6 @@
  "first_name": "Louis",
  "last_name": "Lawen",
  "auto": true,
- "domain": "lawengroup.ca"
+ "domain": "lawengroup.ca",
+ "logo": "lawengroup-ca.png"
 }

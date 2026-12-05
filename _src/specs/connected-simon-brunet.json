@@ -4,5 +4,6 @@
  "first_name": "Simon",
  "last_name": "Brunet",
  "auto": true,
- "domain": "connectedsensors.com"
+ "domain": "connectedsensors.com",
+ "logo": "connectedsensors-com.png"
 }

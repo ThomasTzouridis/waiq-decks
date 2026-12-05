@@ -4,5 +4,6 @@
  "first_name": "Russ",
  "last_name": "Parker",
  "auto": true,
- "domain": "parkerproperties.com"
+ "domain": "parkerproperties.com",
+ "logo": "parkerproperties-com.png"
 }

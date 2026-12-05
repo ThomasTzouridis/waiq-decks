@@ -4,5 +4,6 @@
  "first_name": "Arun",
  "last_name": "Ghosh",
  "auto": true,
- "domain": "hutfin.com"
+ "domain": "hutfin.com",
+ "logo": "hutfin-com.png"
 }

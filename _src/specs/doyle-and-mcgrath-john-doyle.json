@@ -4,5 +4,6 @@
  "first_name": "John",
  "last_name": "Doyle",
  "auto": true,
- "domain": "doylemcgrath.com"
+ "domain": "doylemcgrath.com",
+ "logo": "doylemcgrath-com.png"
 }

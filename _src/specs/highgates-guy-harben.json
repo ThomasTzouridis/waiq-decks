@@ -4,5 +4,6 @@
  "first_name": "Guy",
  "last_name": "Harben",
  "auto": true,
- "domain": "highgates.com"
+ "domain": "highgates.com",
+ "logo": "highgates-com.png"
 }

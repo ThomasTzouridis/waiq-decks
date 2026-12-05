@@ -4,5 +4,6 @@
  "first_name": "David",
  "last_name": "Steinwedell",
  "auto": true,
- "domain": "texashousingconservancy.org"
+ "domain": "texashousingconservancy.org",
+ "logo": "texashousingconservancy-org.png"
 }

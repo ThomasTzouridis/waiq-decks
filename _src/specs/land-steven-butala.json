@@ -4,5 +4,6 @@
  "first_name": "Steven",
  "last_name": "Butala",
  "auto": true,
- "domain": "landacademy.com"
+ "domain": "landacademy.com",
+ "logo": "landacademy-com.png"
 }

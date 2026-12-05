@@ -4,5 +4,6 @@
  "first_name": "Mauricio",
  "last_name": "Toro",
  "auto": true,
- "domain": "mauriciotoro.com"
+ "domain": "mauriciotoro.com",
+ "logo": "mauriciotoro-com.png"
 }

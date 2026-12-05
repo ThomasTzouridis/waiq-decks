@@ -4,5 +4,6 @@
  "first_name": "Eric",
  "last_name": "Gibbs",
  "auto": true,
- "domain": "walkeralley.com"
+ "domain": "walkeralley.com",
+ "logo": "walkeralley-com.png"
 }

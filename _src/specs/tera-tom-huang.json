@@ -4,5 +4,6 @@
  "first_name": "Tom",
  "last_name": "Huang",
  "auto": true,
- "domain": "teradevelopment.com"
+ "domain": "teradevelopment.com",
+ "logo": "teradevelopment-com.png"
 }

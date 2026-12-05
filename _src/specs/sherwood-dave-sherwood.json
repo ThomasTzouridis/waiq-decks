@@ -4,5 +4,6 @@
  "first_name": "Dave",
  "last_name": "Sherwood",
  "auto": true,
- "domain": "sherwoodinspection.com"
+ "domain": "sherwoodinspection.com",
+ "logo": "sherwoodinspection-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Larry",
  "last_name": "Revier",
  "auto": true,
- "domain": "trustlarry.com"
+ "domain": "trustlarry.com",
+ "logo": "trustlarry-com.png"
 }

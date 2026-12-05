@@ -4,5 +4,6 @@
  "first_name": "Tracy",
  "last_name": "Cousineau",
  "auto": true,
- "domain": "tracycousineau.com"
+ "domain": "tracycousineau.com",
+ "logo": "tracycousineau-com.png"
 }

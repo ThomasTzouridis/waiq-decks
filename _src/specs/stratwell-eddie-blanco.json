@@ -4,5 +4,6 @@
  "first_name": "Eddie",
  "last_name": "Blanco",
  "auto": true,
- "domain": "stratwell.co"
+ "domain": "stratwell.co",
+ "logo": "stratwell-co.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "John",
  "last_name": "Ramsperger",
  "auto": true,
- "domain": "yoursanfordrealestate.com"
+ "domain": "yoursanfordrealestate.com",
+ "logo": "yoursanfordrealestate-com.png"
 }

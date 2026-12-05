@@ -4,5 +4,6 @@
  "first_name": "Ryan",
  "last_name": "Lingerfelt",
  "auto": true,
- "domain": "lingerfelt.co"
+ "domain": "lingerfelt.co",
+ "logo": "lingerfelt-co.png"
 }

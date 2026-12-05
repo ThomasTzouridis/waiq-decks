@@ -4,5 +4,6 @@
  "first_name": "Tom",
  "last_name": "Barbera",
  "auto": true,
- "domain": "industrialoutdoor.com"
+ "domain": "industrialoutdoor.com",
+ "logo": "industrialoutdoor-com.png"
 }

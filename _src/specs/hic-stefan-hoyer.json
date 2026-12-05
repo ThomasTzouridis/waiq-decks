@@ -4,5 +4,6 @@
  "first_name": "Stefan",
  "last_name": "Hoyer",
  "auto": true,
- "domain": "hicland.com"
+ "domain": "hicland.com",
+ "logo": "hicland-com.png"
 }

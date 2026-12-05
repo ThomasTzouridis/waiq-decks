@@ -4,5 +4,6 @@
  "first_name": "John",
  "last_name": "Liberatos",
  "auto": true,
- "domain": "leasingandmanagement.com"
+ "domain": "leasingandmanagement.com",
+ "logo": "leasingandmanagement-com.png"
 }

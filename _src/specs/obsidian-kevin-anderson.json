@@ -4,5 +4,6 @@
  "first_name": "Kevin",
  "last_name": "Anderson",
  "auto": true,
- "domain": "obsidiangroup.com"
+ "domain": "obsidiangroup.com",
+ "logo": "obsidiangroup-com.png"
 }

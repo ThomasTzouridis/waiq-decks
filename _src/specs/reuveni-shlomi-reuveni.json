@@ -4,5 +4,6 @@
  "first_name": "Shlomi",
  "last_name": "Reuveni",
  "auto": true,
- "domain": "reuveni.com"
+ "domain": "reuveni.com",
+ "logo": "reuveni-com.png"
 }

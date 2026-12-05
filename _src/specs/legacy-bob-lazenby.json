@@ -4,5 +4,6 @@
  "first_name": "Bob",
  "last_name": "Lazenby",
  "auto": true,
- "domain": "legacycullman.com"
+ "domain": "legacycullman.com",
+ "logo": "legacycullman-com.png"
 }

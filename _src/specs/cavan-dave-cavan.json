@@ -4,5 +4,6 @@
  "first_name": "Dave",
  "last_name": "Cavan",
  "auto": true,
- "domain": "cavancompanies.com"
+ "domain": "cavancompanies.com",
+ "logo": "cavancompanies-com.png"
 }

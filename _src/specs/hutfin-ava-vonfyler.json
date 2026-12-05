@@ -4,5 +4,6 @@
  "first_name": "Ava",
  "last_name": "VonFyler",
  "auto": true,
- "domain": "hutfin.com"
+ "domain": "hutfin.com",
+ "logo": "hutfin-com.png"
 }

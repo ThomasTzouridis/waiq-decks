@@ -4,5 +4,6 @@
  "first_name": "Kathy",
  "last_name": "Boyle",
  "auto": true,
- "domain": "katchencompany.com"
+ "domain": "katchencompany.com",
+ "logo": "katchencompany-com.png"
 }

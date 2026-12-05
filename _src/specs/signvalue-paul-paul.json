@@ -4,5 +4,6 @@
  "first_name": "Paul",
  "last_name": "Paul",
  "auto": true,
- "domain": "signvalue.com"
+ "domain": "signvalue.com",
+ "logo": "signvalue-com.png"
 }

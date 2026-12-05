@@ -4,5 +4,6 @@
  "first_name": "Michael",
  "last_name": "Nygren",
  "auto": true,
- "domain": "districtgroup.ca"
+ "domain": "districtgroup.ca",
+ "logo": "districtgroup-ca.png"
 }

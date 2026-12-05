@@ -4,5 +4,6 @@
  "first_name": "Andrew",
  "last_name": "Biggs",
  "auto": true,
- "domain": "proterracolorado.com"
+ "domain": "proterracolorado.com",
+ "logo": "proterracolorado-com.png"
 }

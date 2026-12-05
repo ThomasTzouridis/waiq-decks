@@ -4,5 +4,6 @@
  "first_name": "Eve",
  "last_name": "Picker",
  "auto": true,
- "domain": "smallchange.co"
+ "domain": "smallchange.co",
+ "logo": "smallchange-co.png"
 }

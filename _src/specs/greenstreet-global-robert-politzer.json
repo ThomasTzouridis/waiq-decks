@@ -4,5 +4,6 @@
  "first_name": "Robert",
  "last_name": "Politzer",
  "auto": true,
- "domain": "greenstreetglobal.com"
+ "domain": "greenstreetglobal.com",
+ "logo": "greenstreetglobal-com.png"
 }

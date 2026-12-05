@@ -4,5 +4,6 @@
  "first_name": "Brent",
  "last_name": "Haverkamp",
  "auto": true,
- "domain": "haverkampgroup.com"
+ "domain": "haverkampgroup.com",
+ "logo": "haverkampgroup-com.png"
 }

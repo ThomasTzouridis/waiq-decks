@@ -4,5 +4,6 @@
  "first_name": "Jim",
  "last_name": "Evans",
  "auto": true,
- "domain": "coretn.com"
+ "domain": "coretn.com",
+ "logo": "coretn-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Jamal",
  "last_name": "Khan",
  "auto": true,
- "domain": "highgates.com"
+ "domain": "highgates.com",
+ "logo": "highgates-com.png"
 }

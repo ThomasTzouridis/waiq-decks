@@ -4,5 +4,6 @@
  "first_name": "Matthew",
  "last_name": "Curtis",
  "auto": true,
- "domain": "redrockrent.com"
+ "domain": "redrockrent.com",
+ "logo": "redrockrent-com.png"
 }

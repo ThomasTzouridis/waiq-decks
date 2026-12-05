@@ -4,5 +4,6 @@
  "first_name": "Valerie",
  "last_name": "Womble",
  "auto": true,
- "domain": "exitonestop.com"
+ "domain": "exitonestop.com",
+ "logo": "exitonestop-com.png"
 }

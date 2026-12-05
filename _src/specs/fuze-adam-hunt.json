@@ -4,5 +4,6 @@
  "first_name": "Adam",
  "last_name": "Hunt",
  "auto": true,
- "domain": "vsmrealestate.com"
+ "domain": "vsmrealestate.com",
+ "logo": "vsmrealestate-com.png"
 }

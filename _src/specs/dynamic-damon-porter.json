@@ -4,5 +4,6 @@
  "first_name": "Damon",
  "last_name": "Porter",
  "auto": true,
- "domain": "dynamicdevco.com"
+ "domain": "dynamicdevco.com",
+ "logo": "dynamicdevco-com.png"
 }

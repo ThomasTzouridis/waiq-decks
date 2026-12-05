@@ -4,5 +4,6 @@
  "first_name": "David",
  "last_name": "Kaye",
  "auto": true,
- "domain": "rockledgecre.com"
+ "domain": "rockledgecre.com",
+ "logo": "rockledgecre-com.png"
 }

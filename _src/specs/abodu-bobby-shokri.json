@@ -4,5 +4,6 @@
  "first_name": "Bobby",
  "last_name": "Shokri",
  "auto": true,
- "domain": "abodu.com"
+ "domain": "abodu.com",
+ "logo": "abodu-com.png"
 }

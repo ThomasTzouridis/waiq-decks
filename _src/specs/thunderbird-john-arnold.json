@@ -4,5 +4,6 @@
  "first_name": "John",
  "last_name": "Arnold",
  "auto": true,
- "domain": "thunderbirdrealty.com"
+ "domain": "thunderbirdrealty.com",
+ "logo": "thunderbirdrealty-com.png"
 }

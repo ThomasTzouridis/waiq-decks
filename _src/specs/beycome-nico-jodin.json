@@ -4,5 +4,6 @@
  "first_name": "Nico",
  "last_name": "Jodin",
  "auto": true,
- "domain": "beycome.com"
+ "domain": "beycome.com",
+ "logo": "beycome-com.png"
 }

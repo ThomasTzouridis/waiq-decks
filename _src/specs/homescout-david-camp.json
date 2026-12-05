@@ -4,5 +4,6 @@
  "first_name": "David",
  "last_name": "Camp",
  "auto": true,
- "domain": "homescout.com"
+ "domain": "homescout.com",
+ "logo": "homescout-com.png"
 }

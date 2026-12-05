@@ -4,5 +4,6 @@
  "first_name": "Tammi",
  "last_name": "Miller",
  "auto": true,
- "domain": "letsvive.com"
+ "domain": "letsvive.com",
+ "logo": "letsvive-com.png"
 }

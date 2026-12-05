@@ -4,5 +4,6 @@
  "first_name": "David",
  "last_name": "Wolf",
  "auto": true,
- "domain": "wolfdev.com"
+ "domain": "wolfdev.com",
+ "logo": "wolfdev-com.png"
 }

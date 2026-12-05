@@ -4,5 +4,6 @@
  "first_name": "Eric",
  "last_name": "Robinson",
  "auto": true,
- "domain": "rizegrp.com"
+ "domain": "rizegrp.com",
+ "logo": "rizegrp-com.png"
 }

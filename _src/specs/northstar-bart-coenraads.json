@@ -4,5 +4,6 @@
  "first_name": "Bart",
  "last_name": "Coenraads",
  "auto": true,
- "domain": "northstar-cap.com"
+ "domain": "northstar-cap.com",
+ "logo": "northstar-cap-com.png"
 }

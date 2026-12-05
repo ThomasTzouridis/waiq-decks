@@ -4,5 +4,6 @@
  "first_name": "Larry",
  "last_name": "Burke",
  "auto": true,
- "domain": "century21.com"
+ "domain": "century21.com",
+ "logo": "century21-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Nick",
  "last_name": "He",
  "auto": true,
- "domain": "gpsrenting.com"
+ "domain": "gpsrenting.com",
+ "logo": "gpsrenting-com.png"
 }

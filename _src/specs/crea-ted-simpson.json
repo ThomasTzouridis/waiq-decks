@@ -4,5 +4,6 @@
  "first_name": "Ted",
  "last_name": "Simpson",
  "auto": true,
- "domain": "crea-la.com"
+ "domain": "crea-la.com",
+ "logo": "crea-la-com.png"
 }

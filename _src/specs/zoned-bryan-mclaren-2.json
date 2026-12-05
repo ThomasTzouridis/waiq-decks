@@ -4,5 +4,6 @@
  "first_name": "Bryan",
  "last_name": "McLaren",
  "auto": true,
- "domain": "zonedproperties.com"
+ "domain": "zonedproperties.com",
+ "logo": "zonedproperties-com.png"
 }

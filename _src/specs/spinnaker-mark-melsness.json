@@ -4,5 +4,6 @@
  "first_name": "Mark",
  "last_name": "Melsness",
  "auto": true,
- "domain": "spinnakerpm.com"
+ "domain": "spinnakerpm.com",
+ "logo": "spinnakerpm-com.png"
 }

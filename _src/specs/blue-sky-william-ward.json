@@ -4,5 +4,6 @@
  "first_name": "William",
  "last_name": "Ward",
  "auto": true,
- "domain": "blueskybuilt.com"
+ "domain": "blueskybuilt.com",
+ "logo": "blueskybuilt-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Rich",
  "last_name": "Somers",
  "auto": true,
- "domain": "somerscapital.com"
+ "domain": "somerscapital.com",
+ "logo": "somerscapital-com.png"
 }

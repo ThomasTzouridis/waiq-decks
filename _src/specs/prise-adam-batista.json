@@ -4,5 +4,6 @@
  "first_name": "Adam",
  "last_name": "Batista",
  "auto": true,
- "domain": "prisenyc.com"
+ "domain": "prisenyc.com",
+ "logo": "prisenyc-com.png"
 }

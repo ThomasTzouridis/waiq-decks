@@ -4,5 +4,6 @@
  "first_name": "Monica",
  "last_name": "Medina",
  "auto": true,
- "domain": "texashousingconservancy.org"
+ "domain": "texashousingconservancy.org",
+ "logo": "texashousingconservancy-org.png"
 }

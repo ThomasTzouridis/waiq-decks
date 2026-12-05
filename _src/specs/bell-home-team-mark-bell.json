@@ -4,5 +4,6 @@
  "first_name": "Mark",
  "last_name": "Bell",
  "auto": true,
- "domain": "bellhometeam.com"
+ "domain": "bellhometeam.com",
+ "logo": "bellhometeam-com.png"
 }

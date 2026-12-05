@@ -4,5 +4,6 @@
  "first_name": "Amy",
  "last_name": "Goldberg",
  "auto": true,
- "domain": "seamlesscontracts.com"
+ "domain": "seamlesscontracts.com",
+ "logo": "seamlesscontracts-com.png"
 }

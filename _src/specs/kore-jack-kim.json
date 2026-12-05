@@ -4,5 +4,6 @@
  "first_name": "Jack",
  "last_name": "Kim",
  "auto": true,
- "domain": "koreinvest.com"
+ "domain": "koreinvest.com",
+ "logo": "koreinvest-com.png"
 }

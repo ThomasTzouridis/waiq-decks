@@ -4,5 +4,6 @@
  "first_name": "John",
  "last_name": "May",
  "auto": true,
- "domain": "prodigyreg.com"
+ "domain": "prodigyreg.com",
+ "logo": "prodigyreg-com.png"
 }

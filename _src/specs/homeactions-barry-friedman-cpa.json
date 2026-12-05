@@ -4,5 +4,6 @@
  "first_name": "Barry",
  "last_name": "Friedman, CPA",
  "auto": true,
- "domain": "homeactions.net"
+ "domain": "homeactions.net",
+ "logo": "homeactions-net.png"
 }

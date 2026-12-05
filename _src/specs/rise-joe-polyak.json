@@ -4,5 +4,6 @@
  "first_name": "Joe",
  "last_name": "Polyak",
  "auto": true,
- "domain": "homesbyrise.com"
+ "domain": "homesbyrise.com",
+ "logo": "homesbyrise-com.png"
 }

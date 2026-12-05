@@ -4,5 +4,6 @@
  "first_name": "Michael",
  "last_name": "Slevens",
  "auto": true,
- "domain": "taxrecourse.com"
+ "domain": "taxrecourse.com",
+ "logo": "taxrecourse-com.png"
 }

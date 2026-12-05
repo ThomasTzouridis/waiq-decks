@@ -4,5 +4,6 @@
  "first_name": "Steve",
  "last_name": "Bontje",
  "auto": true,
- "domain": "laebon.com"
+ "domain": "laebon.com",
+ "logo": "laebon-com.png"
 }

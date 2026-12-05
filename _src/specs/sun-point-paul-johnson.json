@@ -4,5 +4,6 @@
  "first_name": "Paul",
  "last_name": "Johnson",
  "auto": true,
- "domain": "sunpointappraisals.com"
+ "domain": "sunpointappraisals.com",
+ "logo": "sunpointappraisals-com.png"
 }

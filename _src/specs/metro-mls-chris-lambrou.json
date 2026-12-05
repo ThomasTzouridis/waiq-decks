@@ -4,5 +4,6 @@
  "first_name": "Chris",
  "last_name": "Lambrou",
  "auto": true,
- "domain": "metromls.com"
+ "domain": "metromls.com",
+ "logo": "metromls-com.png"
 }

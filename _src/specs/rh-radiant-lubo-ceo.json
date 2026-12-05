@@ -4,5 +4,6 @@
  "first_name": "Lubo",
  "last_name": "CEO",
  "auto": true,
- "domain": "radianthome.ca"
+ "domain": "radianthome.ca",
+ "logo": "radianthome-ca.png"
 }

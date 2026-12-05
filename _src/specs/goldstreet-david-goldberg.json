@@ -4,5 +4,6 @@
  "first_name": "David",
  "last_name": "Goldberg",
  "auto": true,
- "domain": "goldstreetre.com"
+ "domain": "goldstreetre.com",
+ "logo": "goldstreetre-com.png"
 }

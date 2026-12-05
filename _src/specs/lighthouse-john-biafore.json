@@ -4,5 +4,6 @@
  "first_name": "John",
  "last_name": "Biafore",
  "auto": true,
- "domain": "lighthouseri.com"
+ "domain": "lighthouseri.com",
+ "logo": "lighthouseri-com.png"
 }

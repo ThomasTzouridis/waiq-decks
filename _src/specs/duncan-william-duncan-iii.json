@@ -4,5 +4,6 @@
  "first_name": "William",
  "last_name": "Duncan III",
  "auto": true,
- "domain": "duncancre.com"
+ "domain": "duncancre.com",
+ "logo": "duncancre-com.png"
 }

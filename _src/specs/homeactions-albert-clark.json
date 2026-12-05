@@ -4,5 +4,6 @@
  "first_name": "Albert",
  "last_name": "Clark",
  "auto": true,
- "domain": "homeactions.net"
+ "domain": "homeactions.net",
+ "logo": "homeactions-net.png"
 }

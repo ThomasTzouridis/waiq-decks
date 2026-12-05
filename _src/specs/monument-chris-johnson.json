@@ -4,5 +4,6 @@
  "first_name": "Chris",
  "last_name": "Johnson",
  "auto": true,
- "domain": "themonumentcompanies.com"
+ "domain": "themonumentcompanies.com",
+ "logo": "themonumentcompanies-com.png"
 }

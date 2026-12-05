@@ -4,5 +4,6 @@
  "first_name": "Travis",
  "last_name": "Wade",
  "auto": true,
- "domain": "bludoor.com"
+ "domain": "bludoor.com",
+ "logo": "bludoor-com.png"
 }

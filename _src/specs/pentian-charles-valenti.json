@@ -4,5 +4,6 @@
  "first_name": "Charles",
  "last_name": "Valenti",
  "auto": true,
- "domain": "pentian.ca"
+ "domain": "pentian.ca",
+ "logo": "pentian-ca.png"
 }

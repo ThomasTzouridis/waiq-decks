@@ -4,5 +4,6 @@
  "first_name": "Darryl",
  "last_name": "Pieroni",
  "auto": true,
- "domain": "kw.com"
+ "domain": "kw.com",
+ "logo": "kw-com.png"
 }

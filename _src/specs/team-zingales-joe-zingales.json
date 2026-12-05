@@ -4,5 +4,6 @@
  "first_name": "Joe",
  "last_name": "Zingales",
  "auto": true,
- "domain": "teamzingales.com"
+ "domain": "teamzingales.com",
+ "logo": "teamzingales-com.png"
 }

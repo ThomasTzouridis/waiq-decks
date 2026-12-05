@@ -4,5 +4,6 @@
  "first_name": "Gary",
  "last_name": "Layne",
  "auto": true,
- "domain": "callproactive.com"
+ "domain": "callproactive.com",
+ "logo": "callproactive-com.png"
 }

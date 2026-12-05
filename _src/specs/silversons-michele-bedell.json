@@ -4,5 +4,6 @@
  "first_name": "Michele",
  "last_name": "Bedell",
  "auto": true,
- "domain": "silversons.com"
+ "domain": "silversons.com",
+ "logo": "silversons-com.png"
 }

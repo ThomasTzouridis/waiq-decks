@@ -4,5 +4,6 @@
  "first_name": "Skyler",
  "last_name": "Hartman",
  "auto": true,
- "domain": "yourwaystorage.com"
+ "domain": "yourwaystorage.com",
+ "logo": "yourwaystorage-com.png"
 }

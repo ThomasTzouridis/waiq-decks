@@ -4,5 +4,6 @@
  "first_name": "Benjamin",
  "last_name": "Paulus",
  "auto": true,
- "domain": "bluefern.com"
+ "domain": "bluefern.com",
+ "logo": "bluefern-com.png"
 }

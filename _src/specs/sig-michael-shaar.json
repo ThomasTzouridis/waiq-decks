@@ -4,5 +4,6 @@
  "first_name": "Michael",
  "last_name": "Shaar",
  "auto": true,
- "domain": "sigrentals.com"
+ "domain": "sigrentals.com",
+ "logo": "sigrentals-com.png"
 }

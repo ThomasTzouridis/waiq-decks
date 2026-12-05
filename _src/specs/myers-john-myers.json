@@ -4,5 +4,6 @@
  "first_name": "John",
  "last_name": "Myers",
  "auto": true,
- "domain": "myersrealty.com"
+ "domain": "myersrealty.com",
+ "logo": "myersrealty-com.png"
 }

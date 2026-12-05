@@ -4,5 +4,6 @@
  "first_name": "Steve",
  "last_name": "May",
  "auto": true,
- "domain": "bridgeviewre.com"
+ "domain": "bridgeviewre.com",
+ "logo": "bridgeviewre-com.png"
 }

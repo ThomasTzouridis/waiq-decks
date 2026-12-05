@@ -4,5 +4,6 @@
  "first_name": "Sonja",
  "last_name": "West",
  "auto": true,
- "domain": "citywiderem.com"
+ "domain": "citywiderem.com",
+ "logo": "citywiderem-com.png"
 }

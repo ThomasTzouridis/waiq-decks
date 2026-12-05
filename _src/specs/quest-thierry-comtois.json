@@ -4,5 +4,6 @@
  "first_name": "Thierry",
  "last_name": "Comtois",
  "auto": true,
- "domain": "questproperties.ca"
+ "domain": "questproperties.ca",
+ "logo": "questproperties-ca.png"
 }

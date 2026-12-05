@@ -4,5 +4,6 @@
  "first_name": "Adam",
  "last_name": "Raffle, CAPP",
  "auto": true,
- "domain": "raffleparking.com"
+ "domain": "raffleparking.com",
+ "logo": "raffleparking-com.png"
 }

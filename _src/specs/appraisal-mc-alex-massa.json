@@ -4,5 +4,6 @@
  "first_name": "Alex",
  "last_name": "Massa",
  "auto": true,
- "domain": "appraisalmc.com"
+ "domain": "appraisalmc.com",
+ "logo": "appraisalmc-com.png"
 }

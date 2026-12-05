@@ -4,5 +4,6 @@
  "first_name": "Deb",
  "last_name": "Clark, MAI",
  "auto": true,
- "domain": "eval.com"
+ "domain": "eval.com",
+ "logo": "eval-com.png"
 }

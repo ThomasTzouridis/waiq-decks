@@ -4,5 +4,6 @@
  "first_name": "Frank",
  "last_name": "Saul",
  "auto": true,
- "domain": "saulurban.com"
+ "domain": "saulurban.com",
+ "logo": "saulurban-com.png"
 }
