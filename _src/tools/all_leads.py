@@ -171,13 +171,20 @@ def push():
     print('to write', len(todo), 'dry' if dry else '')
     if dry:
         [print(' ', r['name'], '|', r['deck_url']) for r in todo[:5]]; return
+    camp = {c['linkedInUserListId']: c['id'] for c in api('campaign/GetAll', {'offset': 0, 'limit': 100})['items'] if c['status'] not in ('DRAFT', 'CANCELED')}
+    lim = int(sys.argv[sys.argv.index('--limit') + 1]) if '--limit' in sys.argv else 0
+    if lim: todo = todo[:lim]
     def one(r):
-        for a in range(4):
-            try:
-                api('list/UpdateLeadCustomFields', {'listId': int(r['list_id']), 'leadMemberIdOrUrl': r['linkedin'], 'customFields': {FIELD: r['deck_url']}}, 'PATCH'); return None
-            except Exception as e:
-                err = f"{r['name']}: {str(e)[:120]}"; __import__('time').sleep(3 * (a + 1))
-        return err
+        # PATCH merges: the other custom fields stay (checked 2026-12-05). Campaign lead first (that is what the message reads), then the list lead.
+        body = {'leadMemberIdOrUrl': r['linkedin'], 'customFields': {FIELD: r['deck_url']}}; err = None
+        for path in ([f"campaign/UpdateLeadCustomFields/campaigns/{camp[int(r['list_id'])]}/leads/custom-fields"] if int(r['list_id']) in camp else []) + [f"list/UpdateLeadCustomFields/lists/{r['list_id']}/leads/custom-fields"]:
+            for a in range(4):
+                try:
+                    api(path, body, 'PATCH'); err = None; break
+                except Exception as e:
+                    err = f"{r['name']} {path.split('/')[0]}: {str(e)[:120]} {getattr(e, 'read', lambda: b'')()[:150]}"; __import__('time').sleep(3 * (a + 1))
+            if err: return err
+        return None
     with cf.ThreadPoolExecutor(5) as ex:
         bad = [e for e in ex.map(one, todo) if e]
     print('written', len(todo) - len(bad), 'failed', len(bad)); [print(' ', b) for b in bad[:20]]

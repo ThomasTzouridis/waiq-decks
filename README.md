@@ -28,5 +28,8 @@ py tools/all_leads.py find <words>
 One deck by hand: `py build.py specs/<slug>.json` (spec fields in the `build.py` docstring). `specs/example.json` builds `example/`.
 
 ## State 2026-12-05
-- 3,866 leads pulled, 3,866 decks built locally.
-- Not hosted yet: no GitHub repo, no domain (both need Thomas's yes). The `Presentation` field is empty on every lead.
+- Hosted: https://waiq-cases.info/<slug>/ (GitHub Pages, repo ThomasTzouridis/waiq-decks, branch main). Domain on Spaceship ACTISCALE, bought 2026-12-05 for $3.11, 1 year, auto-renew OFF, expires 2027-12-05. Mirror: https://thomastzouridis.github.io/waiq-decks/<slug>/ (redirects to the domain).
+- 3,866 leads pulled from the 10 "WAIQ ..." lists (workspace 174330), 3,866 decks built.
+- `Presentation` field written on every lead, campaign lead and list lead (`py tools/all_leads.py push`, rerun-safe, `--dry`, `--limit n`).
+- Logos: `py tools/all_leads.py logos 12` fills `logos.jsonl` (about 1 minute per site), then `build`, commit, push. No logo = company name as text.
+- New leads: `pull`, `logos`, `build`, commit + push, `push`.
