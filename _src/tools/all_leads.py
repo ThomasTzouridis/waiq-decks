@@ -114,6 +114,16 @@ def logos():
     print('LOGOS FINISHED', len(st), 'domains,', sum(1 for v in st.values() if v.get('ok')), 'with logo', flush=True)
 
 
+_G = {}
+def guard_ok(k, badge):
+    # same guard as build.py: a logo it refuses is left out, the deck shows the company name
+    if k not in _G:
+        sys.path.insert(0, HERE); from logo import guard
+        try: _G[k] = not guard(os.path.join(LOGOS, k + '.png'), BG, badge)
+        except Exception: _G[k] = False
+    return _G[k]
+
+
 def build_all():
     leads = load(); st = logo_state()
     # one domain claimed by 3+ different companies is a franchise or platform site: its logo is not the lead's own
@@ -142,7 +152,7 @@ def build_all():
             if l['domain']:
                 sp['domain'] = l['domain']
             lg = st.get(k) or {}
-            if k and k not in shared and lg.get('ok') and lg.get('company', '').lower() == l['company'].lower() and os.path.exists(os.path.join(LOGOS, k + '.png')):
+            if k and k not in shared and lg.get('ok') and lg.get('company', '').lower() == l['company'].lower() and os.path.exists(os.path.join(LOGOS, k + '.png')) and guard_ok(k, lg.get('badge')):
                 sp['logo'] = k + '.png'
                 if lg.get('badge'):
                     sp['logo_badge'] = True
