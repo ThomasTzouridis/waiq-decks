@@ -4,5 +4,6 @@
  "first_name": "Matthew",
  "last_name": "Gerber",
  "auto": true,
- "domain": "meyerbuilding.com"
+ "domain": "meyerbuilding.com",
+ "logo": "meyerbuilding-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Tim",
  "last_name": "Dannegger",
  "auto": true,
- "domain": "solidrs.com"
+ "domain": "solidrs.com",
+ "logo": "solidrs-com.png"
 }

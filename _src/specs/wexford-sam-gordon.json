@@ -4,5 +4,6 @@
  "first_name": "Sam",
  "last_name": "Gordon",
  "auto": true,
- "domain": "wexforddevelopments.com"
+ "domain": "wexforddevelopments.com",
+ "logo": "wexforddevelopments-com.png"
 }

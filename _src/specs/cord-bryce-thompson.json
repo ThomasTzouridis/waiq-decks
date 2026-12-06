@@ -4,5 +4,6 @@
  "first_name": "Bryce",
  "last_name": "Thompson",
  "auto": true,
- "domain": "cordcs.com"
+ "domain": "cordcs.com",
+ "logo": "cordcs-com.png"
 }

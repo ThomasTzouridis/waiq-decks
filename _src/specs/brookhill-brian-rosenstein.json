@@ -4,5 +4,6 @@
  "first_name": "Brian",
  "last_name": "Rosenstein",
  "auto": true,
- "domain": "brookhillcorp.com"
+ "domain": "brookhillcorp.com",
+ "logo": "brookhillcorp-com.png"
 }

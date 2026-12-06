@@ -4,5 +4,6 @@
  "first_name": "Sam",
  "last_name": "Winter",
  "auto": true,
- "domain": "samwinter.com"
+ "domain": "samwinter.com",
+ "logo": "samwinter-com.png"
 }

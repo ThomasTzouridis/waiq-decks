@@ -4,5 +4,6 @@
  "first_name": "Dave",
  "last_name": "Floyd",
  "auto": true,
- "domain": "floydre.com"
+ "domain": "floydre.com",
+ "logo": "floydre-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Steve",
  "last_name": "Rosenbaum",
  "auto": true,
- "domain": "shieldrestoration.ca"
+ "domain": "shieldrestoration.ca",
+ "logo": "shieldrestoration-ca.png"
 }

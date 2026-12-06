@@ -4,5 +4,6 @@
  "first_name": "Mark",
  "last_name": "Moyers",
  "auto": true,
- "domain": "adaptivair.com"
+ "domain": "adaptivair.com",
+ "logo": "adaptivair-com.png"
 }

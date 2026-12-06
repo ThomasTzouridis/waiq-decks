@@ -4,5 +4,6 @@
  "first_name": "Dean",
  "last_name": "Macfarlan",
  "auto": true,
- "domain": "macfarlan.com"
+ "domain": "macfarlan.com",
+ "logo": "macfarlan-com.png"
 }

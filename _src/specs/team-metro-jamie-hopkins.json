@@ -4,5 +4,6 @@
  "first_name": "Jamie",
  "last_name": "Hopkins",
  "auto": true,
- "domain": "team-metro.com"
+ "domain": "team-metro.com",
+ "logo": "team-metro-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Scott",
  "last_name": "Gaeser",
  "auto": true,
- "domain": "tandcva.com"
+ "domain": "tandcva.com",
+ "logo": "tandcva-com.png"
 }

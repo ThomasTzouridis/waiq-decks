@@ -4,5 +4,6 @@
  "first_name": "Joshua",
  "last_name": "Lopour",
  "auto": true,
- "domain": "everystate.com"
+ "domain": "everystate.com",
+ "logo": "everystate-com.png"
 }

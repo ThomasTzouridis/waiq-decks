@@ -4,5 +4,6 @@
  "first_name": "Brett A",
  "last_name": "Jordan",
  "auto": true,
- "domain": "restopros.com"
+ "domain": "restopros.com",
+ "logo": "restopros-com.png"
 }

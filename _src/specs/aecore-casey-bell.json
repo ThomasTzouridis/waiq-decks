@@ -4,5 +4,6 @@
  "first_name": "Casey",
  "last_name": "Bell",
  "auto": true,
- "domain": "aecore.com"
+ "domain": "aecore.com",
+ "logo": "aecore-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Emir",
  "last_name": "Dukic",
  "auto": true,
- "domain": "data.rabbu.com"
+ "domain": "data.rabbu.com",
+ "logo": "data-rabbu-com.png"
 }

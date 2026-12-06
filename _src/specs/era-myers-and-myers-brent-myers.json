@@ -4,5 +4,6 @@
  "first_name": "Brent",
  "last_name": "Myers",
  "auto": true,
- "domain": "myersmarket.com"
+ "domain": "myersmarket.com",
+ "logo": "myersmarket-com.png"
 }

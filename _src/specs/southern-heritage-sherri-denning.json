@@ -4,5 +4,6 @@
  "first_name": "Sherri",
  "last_name": "Denning",
  "auto": true,
- "domain": "soland.com"
+ "domain": "soland.com",
+ "logo": "soland-com.png"
 }

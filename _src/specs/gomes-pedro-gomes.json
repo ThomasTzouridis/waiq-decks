@@ -4,5 +4,6 @@
  "first_name": "Pedro",
  "last_name": "Gomes",
  "auto": true,
- "domain": "bygomes.com"
+ "domain": "bygomes.com",
+ "logo": "bygomes-com.png"
 }

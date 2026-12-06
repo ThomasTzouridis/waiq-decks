@@ -4,5 +4,6 @@
  "first_name": "D Van",
  "last_name": "Smith Jr",
  "auto": true,
- "domain": "van-smith.com"
+ "domain": "van-smith.com",
+ "logo": "van-smith-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Dan",
  "last_name": "Hamilton",
  "auto": true,
- "domain": "mygreenvillehome.com"
+ "domain": "mygreenvillehome.com",
+ "logo": "mygreenvillehome-com.png"
 }

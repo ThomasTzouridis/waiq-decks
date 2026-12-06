@@ -4,5 +4,6 @@
  "first_name": "Barry",
  "last_name": "O'Brien",
  "auto": true,
- "domain": "ccrbarry.com"
+ "domain": "ccrbarry.com",
+ "logo": "ccrbarry-com.png"
 }

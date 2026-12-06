@@ -4,5 +4,6 @@
  "first_name": "Todd",
  "last_name": "Pearson",
  "auto": true,
- "domain": "allbaypaint.com"
+ "domain": "allbaypaint.com",
+ "logo": "allbaypaint-com.png"
 }

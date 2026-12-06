@@ -4,5 +4,6 @@
  "first_name": "Karen",
  "last_name": "King",
  "auto": true,
- "domain": "karenking.ca"
+ "domain": "karenking.ca",
+ "logo": "karenking-ca.png"
 }

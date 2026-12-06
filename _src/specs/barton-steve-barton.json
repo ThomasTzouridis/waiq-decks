@@ -4,5 +4,6 @@
  "first_name": "Steve",
  "last_name": "Barton",
  "auto": true,
- "domain": "bartonbuildersltd.com"
+ "domain": "bartonbuildersltd.com",
+ "logo": "bartonbuildersltd-com.png"
 }

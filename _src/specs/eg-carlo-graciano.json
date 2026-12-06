@@ -4,5 +4,6 @@
  "first_name": "Carlo",
  "last_name": "Graciano",
  "auto": true,
- "domain": "estudioeg.com"
+ "domain": "estudioeg.com",
+ "logo": "estudioeg-com.png"
 }

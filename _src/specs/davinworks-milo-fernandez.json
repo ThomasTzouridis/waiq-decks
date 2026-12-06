@@ -4,5 +4,6 @@
  "first_name": "Milo",
  "last_name": "Fernandez",
  "auto": true,
- "domain": "davinworks.com"
+ "domain": "davinworks.com",
+ "logo": "davinworks-com.png"
 }

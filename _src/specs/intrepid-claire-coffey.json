@@ -4,5 +4,6 @@
  "first_name": "Claire",
  "last_name": "Coffey",
  "auto": true,
- "domain": "intrepid-build.com"
+ "domain": "intrepid-build.com",
+ "logo": "intrepid-build-com.png"
 }

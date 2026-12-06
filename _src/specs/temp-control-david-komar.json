@@ -4,5 +4,6 @@
  "first_name": "David",
  "last_name": "Komar",
  "auto": true,
- "domain": "tempcontrolac.com"
+ "domain": "tempcontrolac.com",
+ "logo": "tempcontrolac-com.png"
 }

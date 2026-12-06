@@ -4,5 +4,6 @@
  "first_name": "Garrett",
  "last_name": "Greeby",
  "auto": true,
- "domain": "greeby.com"
+ "domain": "greeby.com",
+ "logo": "greeby-com.png"
 }

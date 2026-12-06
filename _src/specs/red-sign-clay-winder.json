@@ -4,5 +4,6 @@
  "first_name": "Clay",
  "last_name": "Winder",
  "auto": true,
- "domain": "redsign.com"
+ "domain": "redsign.com",
+ "logo": "redsign-com.png"
 }

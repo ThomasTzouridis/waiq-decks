@@ -4,5 +4,6 @@
  "first_name": "Steve",
  "last_name": "Anderson (Denco Dental)",
  "auto": true,
- "domain": "dencodental.com"
+ "domain": "dencodental.com",
+ "logo": "dencodental-com.png"
 }

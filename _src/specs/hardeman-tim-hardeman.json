@@ -4,5 +4,6 @@
  "first_name": "Tim",
  "last_name": "Hardeman",
  "auto": true,
- "domain": "timhardeman.com"
+ "domain": "timhardeman.com",
+ "logo": "timhardeman-com.png"
 }

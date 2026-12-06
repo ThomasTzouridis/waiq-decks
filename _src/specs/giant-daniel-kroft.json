@@ -4,5 +4,6 @@
  "first_name": "Daniel",
  "last_name": "Kroft",
  "auto": true,
- "domain": "giantcontainers.com"
+ "domain": "giantcontainers.com",
+ "logo": "giantcontainers-com.png"
 }

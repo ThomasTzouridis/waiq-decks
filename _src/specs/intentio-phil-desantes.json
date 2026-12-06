@@ -4,5 +4,6 @@
  "first_name": "Phil",
  "last_name": "DeSantes",
  "auto": true,
- "domain": "intentiobim.com"
+ "domain": "intentiobim.com",
+ "logo": "intentiobim-com.png"
 }

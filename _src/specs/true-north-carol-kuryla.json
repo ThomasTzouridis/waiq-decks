@@ -4,5 +4,6 @@
  "first_name": "Carol",
  "last_name": "Kuryla",
  "auto": true,
- "domain": "truedoorcounty.com"
+ "domain": "truedoorcounty.com",
+ "logo": "truedoorcounty-com.png"
 }

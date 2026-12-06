@@ -4,5 +4,6 @@
  "first_name": "Jenna",
  "last_name": "Kimberley",
  "auto": true,
- "domain": "kimdev.com"
+ "domain": "kimdev.com",
+ "logo": "kimdev-com.png"
 }

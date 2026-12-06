@@ -4,5 +4,6 @@
  "first_name": "Roque",
  "last_name": "Rodgers",
  "auto": true,
- "domain": "radmarketing.ca"
+ "domain": "radmarketing.ca",
+ "logo": "radmarketing-ca.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Jon",
  "last_name": "Lamarre",
  "auto": true,
- "domain": "pmcomfort.com"
+ "domain": "pmcomfort.com",
+ "logo": "pmcomfort-com.png"
 }

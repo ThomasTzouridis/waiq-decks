@@ -4,5 +4,6 @@
  "first_name": "Bob",
  "last_name": "Parris",
  "auto": true,
- "domain": "parrisinc.com"
+ "domain": "parrisinc.com",
+ "logo": "parrisinc-com.png"
 }

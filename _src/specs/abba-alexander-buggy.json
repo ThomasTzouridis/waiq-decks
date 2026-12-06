@@ -4,5 +4,6 @@
  "first_name": "Alexander",
  "last_name": "Buggy",
  "auto": true,
- "domain": "abbapm.com"
+ "domain": "abbapm.com",
+ "logo": "abbapm-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Hans",
  "last_name": "Grafstrom",
  "auto": true,
- "domain": "grafstrom.co"
+ "domain": "grafstrom.co",
+ "logo": "grafstrom-co.png"
 }

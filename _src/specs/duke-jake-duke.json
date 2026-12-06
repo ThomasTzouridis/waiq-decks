@@ -4,5 +4,6 @@
  "first_name": "Jake",
  "last_name": "Duke",
  "auto": true,
- "domain": "dukecollective.com"
+ "domain": "dukecollective.com",
+ "logo": "dukecollective-com.png"
 }

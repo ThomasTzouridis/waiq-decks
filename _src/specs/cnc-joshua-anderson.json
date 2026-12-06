@@ -4,5 +4,6 @@
  "first_name": "Joshua",
  "last_name": "Anderson",
  "auto": true,
- "domain": "cnccontractors.com"
+ "domain": "cnccontractors.com",
+ "logo": "cnccontractors-com.png"
 }

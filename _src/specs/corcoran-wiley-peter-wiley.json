@@ -4,5 +4,6 @@
  "first_name": "Peter",
  "last_name": "Wiley",
  "auto": true,
- "domain": "wileyproperty.com"
+ "domain": "wileyproperty.com",
+ "logo": "wileyproperty-com.png"
 }

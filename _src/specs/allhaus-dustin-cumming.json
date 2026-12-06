@@ -4,5 +4,6 @@
  "first_name": "Dustin",
  "last_name": "Cumming",
  "auto": true,
- "domain": "allhaus.com"
+ "domain": "allhaus.com",
+ "logo": "allhaus-com.png"
 }

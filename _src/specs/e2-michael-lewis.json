@@ -4,5 +4,6 @@
  "first_name": "Michael",
  "last_name": "Lewis",
  "auto": true,
- "domain": "e2contracting.net"
+ "domain": "e2contracting.net",
+ "logo": "e2contracting-net.png"
 }

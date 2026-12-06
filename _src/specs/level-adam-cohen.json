@@ -4,5 +4,6 @@
  "first_name": "Adam",
  "last_name": "Cohen",
  "auto": true,
- "domain": "levelprop.com"
+ "domain": "levelprop.com",
+ "logo": "levelprop-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Clint",
  "last_name": "Weston",
  "auto": true,
- "domain": "westonmfg.ca"
+ "domain": "westonmfg.ca",
+ "logo": "westonmfg-ca.png"
 }

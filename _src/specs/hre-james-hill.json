@@ -4,5 +4,6 @@
  "first_name": "James",
  "last_name": "Hill",
  "auto": true,
- "domain": "hreconstruction.com"
+ "domain": "hreconstruction.com",
+ "logo": "hreconstruction-com.png"
 }

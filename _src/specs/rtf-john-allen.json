@@ -4,5 +4,6 @@
  "first_name": "John",
  "last_name": "Allen",
  "auto": true,
- "domain": "rtfps.com"
+ "domain": "rtfps.com",
+ "logo": "rtfps-com.png"
 }

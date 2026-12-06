@@ -4,5 +4,6 @@
  "first_name": "Josh",
  "last_name": "Cunningham",
  "auto": true,
- "domain": "rokrbox.com"
+ "domain": "rokrbox.com",
+ "logo": "rokrbox-com.png"
 }

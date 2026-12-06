@@ -4,5 +4,6 @@
  "first_name": "Alex",
  "last_name": "Weis",
  "auto": true,
- "domain": "matterre.com"
+ "domain": "matterre.com",
+ "logo": "matterre-com.png"
 }

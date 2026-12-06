@@ -4,5 +4,6 @@
  "first_name": "Hamish",
  "last_name": "Murray",
  "auto": true,
- "domain": "hamishmurray.com"
+ "domain": "hamishmurray.com",
+ "logo": "hamishmurray-com.png"
 }

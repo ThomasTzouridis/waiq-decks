@@ -4,5 +4,6 @@
  "first_name": "Troy",
  "last_name": "Blum",
  "auto": true,
- "domain": "blumre.com"
+ "domain": "blumre.com",
+ "logo": "blumre-com.png"
 }

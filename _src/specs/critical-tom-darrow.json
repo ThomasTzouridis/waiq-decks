@@ -4,5 +4,6 @@
  "first_name": "Tom",
  "last_name": "Darrow",
  "auto": true,
- "domain": "criticalcoordination.com"
+ "domain": "criticalcoordination.com",
+ "logo": "criticalcoordination-com.png"
 }

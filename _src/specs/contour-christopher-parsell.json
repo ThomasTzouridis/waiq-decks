@@ -4,5 +4,6 @@
  "first_name": "Christopher",
  "last_name": "Parsell",
  "auto": true,
- "domain": "contour-gc.com"
+ "domain": "contour-gc.com",
+ "logo": "contour-gc-com.png"
 }

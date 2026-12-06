@@ -4,5 +4,6 @@
  "first_name": "Luca",
  "last_name": "Brammer",
  "auto": true,
- "domain": "proteus.homes"
+ "domain": "proteus.homes",
+ "logo": "proteus-homes.png"
 }

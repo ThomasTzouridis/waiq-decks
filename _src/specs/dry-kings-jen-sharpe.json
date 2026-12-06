@@ -4,5 +4,6 @@
  "first_name": "Jen",
  "last_name": "Sharpe",
  "auto": true,
- "domain": "drykings.com"
+ "domain": "drykings.com",
+ "logo": "drykings-com.png"
 }

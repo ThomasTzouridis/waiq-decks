@@ -4,5 +4,6 @@
  "first_name": "Michael",
  "last_name": "Brady",
  "auto": true,
- "domain": "bontonglass.com"
+ "domain": "bontonglass.com",
+ "logo": "bontonglass-com.png"
 }

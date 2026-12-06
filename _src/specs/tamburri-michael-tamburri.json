@@ -4,5 +4,6 @@
  "first_name": "Michael",
  "last_name": "Tamburri",
  "auto": true,
- "domain": "tamburri.com"
+ "domain": "tamburri.com",
+ "logo": "tamburri-com.png"
 }

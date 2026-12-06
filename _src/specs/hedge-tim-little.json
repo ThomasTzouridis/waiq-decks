@@ -4,5 +4,6 @@
  "first_name": "Tim",
  "last_name": "Little",
  "auto": true,
- "domain": "hedgerealty.com"
+ "domain": "hedgerealty.com",
+ "logo": "hedgerealty-com.png"
 }

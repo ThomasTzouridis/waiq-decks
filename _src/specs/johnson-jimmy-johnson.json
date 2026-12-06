@@ -4,5 +4,6 @@
  "first_name": "Jimmy",
  "last_name": "Johnson",
  "auto": true,
- "domain": "johnsonproperties.com"
+ "domain": "johnsonproperties.com",
+ "logo": "johnsonproperties-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Andy",
  "last_name": "Weber",
  "auto": true,
- "domain": "marenconstruction.com"
+ "domain": "marenconstruction.com",
+ "logo": "marenconstruction-com.png"
 }

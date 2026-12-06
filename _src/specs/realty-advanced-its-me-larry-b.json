@@ -4,5 +4,6 @@
  "first_name": "It’s me",
  "last_name": "Larry B",
  "auto": true,
- "domain": "realtyadvanced.com"
+ "domain": "realtyadvanced.com",
+ "logo": "realtyadvanced-com.png"
 }

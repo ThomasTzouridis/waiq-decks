@@ -4,5 +4,6 @@
  "first_name": "Austin",
  "last_name": "Simmons",
  "auto": true,
- "domain": "brightworkre.com"
+ "domain": "brightworkre.com",
+ "logo": "brightworkre-com.png"
 }

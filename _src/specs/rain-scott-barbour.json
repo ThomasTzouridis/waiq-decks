@@ -4,5 +4,6 @@
  "first_name": "Scott",
  "last_name": "Barbour",
  "auto": true,
- "domain": "raindefense.com"
+ "domain": "raindefense.com",
+ "logo": "raindefense-com.png"
 }

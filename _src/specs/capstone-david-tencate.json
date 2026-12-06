@@ -4,5 +4,6 @@
  "first_name": "David",
  "last_name": "TenCate",
  "auto": true,
- "domain": "capstonecompanies.net"
+ "domain": "capstonecompanies.net",
+ "logo": "capstonecompanies-net.png"
 }

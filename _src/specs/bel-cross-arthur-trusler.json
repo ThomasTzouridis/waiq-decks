@@ -4,5 +4,6 @@
  "first_name": "Arthur",
  "last_name": "Trusler",
  "auto": true,
- "domain": "belcross.com"
+ "domain": "belcross.com",
+ "logo": "belcross-com.png"
 }

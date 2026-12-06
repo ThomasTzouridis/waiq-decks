@@ -4,5 +4,6 @@
  "first_name": "Emily",
  "last_name": "Jones",
  "auto": true,
- "domain": "brexan.com"
+ "domain": "brexan.com",
+ "logo": "brexan-com.png"
 }

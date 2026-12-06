@@ -4,5 +4,6 @@
  "first_name": "Lisa",
  "last_name": "Martin",
  "auto": true,
- "domain": "boirealtors.com"
+ "domain": "boirealtors.com",
+ "logo": "boirealtors-com.png"
 }

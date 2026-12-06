@@ -4,5 +4,6 @@
  "first_name": "Jeff",
  "last_name": "McCallum",
  "auto": true,
- "domain": "myabk.com"
+ "domain": "myabk.com",
+ "logo": "myabk-com.png"
 }

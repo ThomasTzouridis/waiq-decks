@@ -4,5 +4,6 @@
  "first_name": "Jared",
  "last_name": "Ulekowski",
  "auto": true,
- "domain": "mule-eng.com"
+ "domain": "mule-eng.com",
+ "logo": "mule-eng-com.png"
 }

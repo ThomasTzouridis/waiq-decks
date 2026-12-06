@@ -4,5 +4,6 @@
  "first_name": "Fred",
  "last_name": "Teitman",
  "auto": true,
- "domain": "modularengineering.com"
+ "domain": "modularengineering.com",
+ "logo": "modularengineering-com.png"
 }

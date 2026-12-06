@@ -4,5 +4,6 @@
  "first_name": "Ned",
  "last_name": "Malik",
  "auto": true,
- "domain": "greenbuildinggroup.com"
+ "domain": "greenbuildinggroup.com",
+ "logo": "greenbuildinggroup-com.png"
 }

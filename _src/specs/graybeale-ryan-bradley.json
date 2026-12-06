@@ -4,5 +4,6 @@
  "first_name": "Ryan",
  "last_name": "Bradley",
  "auto": true,
- "domain": "graybeale.com"
+ "domain": "graybeale.com",
+ "logo": "graybeale-com.png"
 }

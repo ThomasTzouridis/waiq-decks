@@ -4,5 +4,6 @@
  "first_name": "John",
  "last_name": "Samonas",
  "auto": true,
- "domain": "samonasgroup.com"
+ "domain": "samonasgroup.com",
+ "logo": "samonasgroup-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Ian",
  "last_name": "Macnaughton",
  "auto": true,
- "domain": "macnaughton.com"
+ "domain": "macnaughton.com",
+ "logo": "macnaughton-com.png"
 }

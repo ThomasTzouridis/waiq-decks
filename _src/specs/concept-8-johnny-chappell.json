@@ -4,5 +4,6 @@
  "first_name": "Johnny",
  "last_name": "Chappell",
  "auto": true,
- "domain": "concepteight.com"
+ "domain": "concepteight.com",
+ "logo": "concepteight-com.png"
 }

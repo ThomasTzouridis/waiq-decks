@@ -4,5 +4,6 @@
  "first_name": "Rob",
  "last_name": "Collins",
  "auto": true,
- "domain": "quarve.com"
+ "domain": "quarve.com",
+ "logo": "quarve-com.png"
 }

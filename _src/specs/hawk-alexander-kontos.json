@@ -4,5 +4,6 @@
  "first_name": "Alexander",
  "last_name": "Kontos",
  "auto": true,
- "domain": "hawkcr.com"
+ "domain": "hawkcr.com",
+ "logo": "hawkcr-com.png"
 }

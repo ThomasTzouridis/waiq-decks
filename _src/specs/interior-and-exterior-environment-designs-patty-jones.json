@@ -4,5 +4,6 @@
  "first_name": "Patty",
  "last_name": "Jones",
  "auto": true,
- "domain": "ieedesigns.com"
+ "domain": "ieedesigns.com",
+ "logo": "ieedesigns-com.png"
 }

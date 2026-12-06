@@ -4,5 +4,6 @@
  "first_name": "Pat",
  "last_name": "Porter",
  "auto": true,
- "domain": "recland.net"
+ "domain": "recland.net",
+ "logo": "recland-net.png"
 }

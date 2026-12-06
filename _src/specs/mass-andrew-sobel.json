@@ -4,5 +4,6 @@
  "first_name": "Andrew",
  "last_name": "Sobel",
  "auto": true,
- "domain": "masseq.com"
+ "domain": "masseq.com",
+ "logo": "masseq-com.png"
 }

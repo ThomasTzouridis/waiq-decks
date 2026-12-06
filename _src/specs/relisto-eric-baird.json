@@ -4,5 +4,6 @@
  "first_name": "Eric",
  "last_name": "Baird",
  "auto": true,
- "domain": "relisto.com"
+ "domain": "relisto.com",
+ "logo": "relisto-com.png"
 }

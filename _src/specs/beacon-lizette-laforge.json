@@ -4,5 +4,6 @@
  "first_name": "Lizette",
  "last_name": "LaForge",
  "auto": true,
- "domain": "beacon-windows.com"
+ "domain": "beacon-windows.com",
+ "logo": "beacon-windows-com.png"
 }

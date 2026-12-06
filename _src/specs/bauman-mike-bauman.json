@@ -4,5 +4,6 @@
  "first_name": "Mike",
  "last_name": "Bauman",
  "auto": true,
- "domain": "baumanland.com"
+ "domain": "baumanland.com",
+ "logo": "baumanland-com.png"
 }

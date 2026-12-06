@@ -4,5 +4,6 @@
  "first_name": "Kyle",
  "last_name": "Tsai",
  "auto": true,
- "domain": "linkedfield.com"
+ "domain": "linkedfield.com",
+ "logo": "linkedfield-com.png"
 }

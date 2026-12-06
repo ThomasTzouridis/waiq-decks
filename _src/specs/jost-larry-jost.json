@@ -4,5 +4,6 @@
  "first_name": "Larry",
  "last_name": "Jost",
  "auto": true,
- "domain": "jostbuilders.com"
+ "domain": "jostbuilders.com",
+ "logo": "jostbuilders-com.png"
 }

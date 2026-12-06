@@ -4,5 +4,6 @@
  "first_name": "Marc",
  "last_name": "Alexander",
  "auto": true,
- "domain": "sdc.build"
+ "domain": "sdc.build",
+ "logo": "sdc-build.png"
 }

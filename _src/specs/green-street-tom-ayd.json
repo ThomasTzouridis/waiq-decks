@@ -4,5 +4,6 @@
  "first_name": "Tom",
  "last_name": "Ayd",
  "auto": true,
- "domain": "greenstreethousing.com"
+ "domain": "greenstreethousing.com",
+ "logo": "greenstreethousing-com.png"
 }

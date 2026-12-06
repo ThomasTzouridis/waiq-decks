@@ -4,5 +4,6 @@
  "first_name": "Jeremy",
  "last_name": "Giles",
  "auto": true,
- "domain": "constellationrep.com"
+ "domain": "constellationrep.com",
+ "logo": "constellationrep-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Nicolas",
  "last_name": "Beauchamp",
  "auto": true,
- "domain": "chelsea.house"
+ "domain": "chelsea.house",
+ "logo": "chelsea-house.png"
 }

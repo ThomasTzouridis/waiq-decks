@@ -4,5 +4,6 @@
  "first_name": "Matthew",
  "last_name": "Schweitzer",
  "auto": true,
- "domain": "northrimpdx.com"
+ "domain": "northrimpdx.com",
+ "logo": "northrimpdx-com.png"
 }

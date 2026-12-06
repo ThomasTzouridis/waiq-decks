@@ -4,5 +4,6 @@
  "first_name": "Brendan",
  "last_name": "Kirwan",
  "auto": true,
- "domain": "numacreations.com"
+ "domain": "numacreations.com",
+ "logo": "numacreations-com.png"
 }

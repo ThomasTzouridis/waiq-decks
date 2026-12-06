@@ -4,5 +4,6 @@
  "first_name": "Zach",
  "last_name": "Porter",
  "auto": true,
- "domain": "nuagebuilders.com"
+ "domain": "nuagebuilders.com",
+ "logo": "nuagebuilders-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Derek",
  "last_name": "Bauer",
  "auto": true,
- "domain": "abletool.net"
+ "domain": "abletool.net",
+ "logo": "abletool-net.png"
 }

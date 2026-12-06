@@ -4,5 +4,6 @@
  "first_name": "Ron",
  "last_name": "Jones",
  "auto": true,
- "domain": "guypainting.com"
+ "domain": "guypainting.com",
+ "logo": "guypainting-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "John Paul",
  "last_name": "Thomas",
  "auto": true,
- "domain": "aw-inc.com"
+ "domain": "aw-inc.com",
+ "logo": "aw-inc-com.png"
 }

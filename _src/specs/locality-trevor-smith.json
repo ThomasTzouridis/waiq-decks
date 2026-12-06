@@ -4,5 +4,6 @@
  "first_name": "Trevor",
  "last_name": "Smith",
  "auto": true,
- "domain": "localitybrokers.com"
+ "domain": "localitybrokers.com",
+ "logo": "localitybrokers-com.png"
 }

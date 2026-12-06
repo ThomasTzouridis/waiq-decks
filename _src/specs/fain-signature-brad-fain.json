@@ -4,5 +4,6 @@
  "first_name": "Brad",
  "last_name": "Fain",
  "auto": true,
- "domain": "fainsignaturegroup.com"
+ "domain": "fainsignaturegroup.com",
+ "logo": "fainsignaturegroup-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Travis",
  "last_name": "Montgomery",
  "auto": true,
- "domain": "alltechfuel.com"
+ "domain": "alltechfuel.com",
+ "logo": "alltechfuel-com.png"
 }

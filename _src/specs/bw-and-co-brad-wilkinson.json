@@ -4,5 +4,6 @@
  "first_name": "Brad",
  "last_name": "Wilkinson",
  "auto": true,
- "domain": "teambwco.com"
+ "domain": "teambwco.com",
+ "logo": "teambwco-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Darren",
  "last_name": "MBA",
  "auto": true,
- "domain": "realstrategy.com"
+ "domain": "realstrategy.com",
+ "logo": "realstrategy-com.png"
 }

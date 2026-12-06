@@ -4,5 +4,6 @@
  "first_name": "David",
  "last_name": "Kemper",
  "auto": true,
- "domain": "trustneighborhoods.com"
+ "domain": "trustneighborhoods.com",
+ "logo": "trustneighborhoods-com.png"
 }

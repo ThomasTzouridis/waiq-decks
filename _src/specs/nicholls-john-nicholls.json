@@ -4,5 +4,6 @@
  "first_name": "John",
  "last_name": "Nicholls",
  "auto": true,
- "domain": "nichollsauction.com"
+ "domain": "nichollsauction.com",
+ "logo": "nichollsauction-com.png"
 }

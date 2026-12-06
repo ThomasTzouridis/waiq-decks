@@ -4,5 +4,6 @@
  "first_name": "John",
  "last_name": "Herring",
  "auto": true,
- "domain": "aoasigns.com"
+ "domain": "aoasigns.com",
+ "logo": "aoasigns-com.png"
 }

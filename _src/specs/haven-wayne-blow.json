@@ -4,5 +4,6 @@
  "first_name": "Wayne",
  "last_name": "Blow",
  "auto": true,
- "domain": "haven-development.com"
+ "domain": "haven-development.com",
+ "logo": "haven-development-com.png"
 }

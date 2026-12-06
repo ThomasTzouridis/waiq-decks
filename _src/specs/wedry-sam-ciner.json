@@ -4,5 +4,6 @@
  "first_name": "Sam",
  "last_name": "Ciner",
  "auto": true,
- "domain": "wedryus.com"
+ "domain": "wedryus.com",
+ "logo": "wedryus-com.png"
 }

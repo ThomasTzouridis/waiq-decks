@@ -4,5 +4,6 @@
  "first_name": "Gary",
  "last_name": "Kopp",
  "auto": true,
- "domain": "roofco.ca"
+ "domain": "roofco.ca",
+ "logo": "roofco-ca.png"
 }

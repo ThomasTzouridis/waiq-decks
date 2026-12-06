@@ -4,5 +4,6 @@
  "first_name": "Brian",
  "last_name": "Ross",
  "auto": true,
- "domain": "oakpointe.com"
+ "domain": "oakpointe.com",
+ "logo": "oakpointe-com.png"
 }

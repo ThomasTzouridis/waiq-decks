@@ -4,5 +4,6 @@
  "first_name": "Miko",
  "last_name": "Hill",
  "auto": true,
- "domain": "metatribe.com"
+ "domain": "metatribe.com",
+ "logo": "metatribe-com.png"
 }

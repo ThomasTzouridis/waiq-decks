@@ -4,5 +4,6 @@
  "first_name": "Jonathan",
  "last_name": "Wadden",
  "auto": true,
- "domain": "waddenelectric.com"
+ "domain": "waddenelectric.com",
+ "logo": "waddenelectric-com.png"
 }

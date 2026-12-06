@@ -4,5 +4,6 @@
  "first_name": "Brad",
  "last_name": "Johnson",
  "auto": true,
- "domain": "abconcepts.ca"
+ "domain": "abconcepts.ca",
+ "logo": "abconcepts-ca.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Devon",
  "last_name": "Vaillancourt",
  "auto": true,
- "domain": "zebrano.com"
+ "domain": "zebrano.com",
+ "logo": "zebrano-com.png"
 }

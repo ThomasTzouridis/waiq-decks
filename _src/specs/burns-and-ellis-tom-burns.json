@@ -4,5 +4,6 @@
  "first_name": "Tom",
  "last_name": "Burns",
  "auto": true,
- "domain": "burnsandellis.com"
+ "domain": "burnsandellis.com",
+ "logo": "burnsandellis-com.png"
 }

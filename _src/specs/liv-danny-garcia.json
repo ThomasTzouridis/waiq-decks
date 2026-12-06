@@ -4,5 +4,6 @@
  "first_name": "Danny",
  "last_name": "Garcia",
  "auto": true,
- "domain": "livtexas.com"
+ "domain": "livtexas.com",
+ "logo": "livtexas-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Marie",
  "last_name": "Murphy",
  "auto": true,
- "domain": "mjdcp.com"
+ "domain": "mjdcp.com",
+ "logo": "mjdcp-com.png"
 }

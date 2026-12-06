@@ -4,5 +4,6 @@
  "first_name": "Frank",
  "last_name": "Savasta",
  "auto": true,
- "domain": "flspainting.com"
+ "domain": "flspainting.com",
+ "logo": "flspainting-com.png"
 }

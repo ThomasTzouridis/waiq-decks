@@ -4,5 +4,6 @@
  "first_name": "Phil",
  "last_name": "Horton",
  "auto": true,
- "domain": "rez.llc"
+ "domain": "rez.llc",
+ "logo": "rez-llc.png"
 }

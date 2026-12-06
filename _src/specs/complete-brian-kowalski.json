@@ -4,5 +4,6 @@
  "first_name": "Brian",
  "last_name": "Kowalski",
  "auto": true,
- "domain": "cres-ks.com"
+ "domain": "cres-ks.com",
+ "logo": "cres-ks-com.png"
 }

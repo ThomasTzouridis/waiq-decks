@@ -4,5 +4,6 @@
  "first_name": "James",
  "last_name": "Stevens",
  "auto": true,
- "domain": "stevensrentals.com"
+ "domain": "stevensrentals.com",
+ "logo": "stevensrentals-com.png"
 }

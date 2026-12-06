@@ -4,5 +4,6 @@
  "first_name": "James",
  "last_name": "O'Brien",
  "auto": true,
- "domain": "mjnester.com"
+ "domain": "mjnester.com",
+ "logo": "mjnester-com.png"
 }

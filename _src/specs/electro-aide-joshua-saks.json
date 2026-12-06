@@ -4,5 +4,6 @@
  "first_name": "Joshua",
  "last_name": "Saks",
  "auto": true,
- "domain": "electroaide.ca"
+ "domain": "electroaide.ca",
+ "logo": "electroaide-ca.png"
 }

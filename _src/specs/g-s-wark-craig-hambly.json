@@ -4,5 +4,6 @@
  "first_name": "Craig",
  "last_name": "Hambly",
  "auto": true,
- "domain": "wark.net"
+ "domain": "wark.net",
+ "logo": "wark-net.png"
 }

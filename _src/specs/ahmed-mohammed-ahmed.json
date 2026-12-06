@@ -4,5 +4,6 @@
  "first_name": "Mohammed",
  "last_name": "Ahmed",
  "auto": true,
- "domain": "ahmed.group"
+ "domain": "ahmed.group",
+ "logo": "ahmed-group.png"
 }

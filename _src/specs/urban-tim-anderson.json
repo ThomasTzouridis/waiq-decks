@@ -4,5 +4,6 @@
  "first_name": "Tim",
  "last_name": "Anderson",
  "auto": true,
- "domain": "urbaninsulation.net"
+ "domain": "urbaninsulation.net",
+ "logo": "urbaninsulation-net.png"
 }

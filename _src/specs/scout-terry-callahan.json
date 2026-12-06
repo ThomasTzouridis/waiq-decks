@@ -4,5 +4,6 @@
  "first_name": "Terry",
  "last_name": "Callahan",
  "auto": true,
- "domain": "scoutservices.com"
+ "domain": "scoutservices.com",
+ "logo": "scoutservices-com.png"
 }

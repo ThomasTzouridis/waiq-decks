@@ -4,5 +4,6 @@
  "first_name": "Bond",
  "last_name": "Oman",
  "auto": true,
- "domain": "oman-gibson.com"
+ "domain": "oman-gibson.com",
+ "logo": "oman-gibson-com.png"
 }

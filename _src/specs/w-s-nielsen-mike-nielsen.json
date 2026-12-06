@@ -4,5 +4,6 @@
  "first_name": "Mike",
  "last_name": "Nielsen",
  "auto": true,
- "domain": "wsnielsen.com"
+ "domain": "wsnielsen.com",
+ "logo": "wsnielsen-com.png"
 }

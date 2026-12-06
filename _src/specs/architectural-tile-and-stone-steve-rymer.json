@@ -4,5 +4,6 @@
  "first_name": "Steve",
  "last_name": "Rymer",
  "auto": true,
- "domain": "architecturaltilestone.com"
+ "domain": "architecturaltilestone.com",
+ "logo": "architecturaltilestone-com.png"
 }

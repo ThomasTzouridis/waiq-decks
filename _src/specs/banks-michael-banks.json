@@ -4,5 +4,6 @@
  "first_name": "Michael",
  "last_name": "Banks",
  "auto": true,
- "domain": "banksag.com"
+ "domain": "banksag.com",
+ "logo": "banksag-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Sam",
  "last_name": "Friedman",
  "auto": true,
- "domain": "waynesroofingco.com"
+ "domain": "waynesroofingco.com",
+ "logo": "waynesroofingco-com.png"
 }

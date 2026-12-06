@@ -4,5 +4,6 @@
  "first_name": "Adam",
  "last_name": "Greenberg",
  "auto": true,
- "domain": "rubbl.com"
+ "domain": "rubbl.com",
+ "logo": "rubbl-com.png"
 }

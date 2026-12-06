@@ -4,5 +4,6 @@
  "first_name": "Bob",
  "last_name": "Doran",
  "auto": true,
- "domain": "jamesdoranco.com"
+ "domain": "jamesdoranco.com",
+ "logo": "jamesdoranco-com.png"
 }

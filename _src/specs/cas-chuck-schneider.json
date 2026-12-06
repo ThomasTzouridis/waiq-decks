@@ -4,5 +4,6 @@
  "first_name": "Chuck",
  "last_name": "Schneider",
  "auto": true,
- "domain": "casequip.com"
+ "domain": "casequip.com",
+ "logo": "casequip-com.png"
 }

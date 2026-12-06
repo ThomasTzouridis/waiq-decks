@@ -4,5 +4,6 @@
  "first_name": "Troy",
  "last_name": "George",
  "auto": true,
- "domain": "georgeandnoonan.com"
+ "domain": "georgeandnoonan.com",
+ "logo": "georgeandnoonan-com.png"
 }

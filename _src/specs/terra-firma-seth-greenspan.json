@@ -4,5 +4,6 @@
  "first_name": "Seth",
  "last_name": "Greenspan",
  "auto": true,
- "domain": "tfcc.ca"
+ "domain": "tfcc.ca",
+ "logo": "tfcc-ca.png"
 }

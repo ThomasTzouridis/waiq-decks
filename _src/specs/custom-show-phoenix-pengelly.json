@@ -4,5 +4,6 @@
  "first_name": "Phoenix",
  "last_name": "Pengelly",
  "auto": true,
- "domain": "customshow.ca"
+ "domain": "customshow.ca",
+ "logo": "customshow-ca.png"
 }

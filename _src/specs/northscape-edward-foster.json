@@ -4,5 +4,6 @@
  "first_name": "Edward",
  "last_name": "Foster",
  "auto": true,
- "domain": "northscape.co.nz"
+ "domain": "northscape.co.nz",
+ "logo": "northscape-co-nz.png"
 }

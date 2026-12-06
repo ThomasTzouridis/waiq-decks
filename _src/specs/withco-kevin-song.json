@@ -4,5 +4,6 @@
  "first_name": "Kevin",
  "last_name": "Song",
  "auto": true,
- "domain": "with.co"
+ "domain": "with.co",
+ "logo": "with-co.png"
 }

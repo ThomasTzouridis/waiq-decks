@@ -4,5 +4,6 @@
  "first_name": "Tom",
  "last_name": "Moulding",
  "auto": true,
- "domain": "flatraterealty.com"
+ "domain": "flatraterealty.com",
+ "logo": "flatraterealty-com.png"
 }

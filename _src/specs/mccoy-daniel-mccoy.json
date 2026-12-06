@@ -4,5 +4,6 @@
  "first_name": "Daniel",
  "last_name": "McCoy",
  "auto": true,
- "domain": "mccoyroofing.com"
+ "domain": "mccoyroofing.com",
+ "logo": "mccoyroofing-com.png"
 }

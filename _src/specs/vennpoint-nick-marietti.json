@@ -4,5 +4,6 @@
  "first_name": "Nick",
  "last_name": "Marietti",
  "auto": true,
- "domain": "vennpointre.com"
+ "domain": "vennpointre.com",
+ "logo": "vennpointre-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Tom",
  "last_name": "Bendheim",
  "auto": true,
- "domain": "b7properties.com"
+ "domain": "b7properties.com",
+ "logo": "b7properties-com.png"
 }

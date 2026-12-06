@@ -4,5 +4,6 @@
  "first_name": "Jason",
  "last_name": "Brown",
  "auto": true,
- "domain": "hmcpm.com"
+ "domain": "hmcpm.com",
+ "logo": "hmcpm-com.png"
 }

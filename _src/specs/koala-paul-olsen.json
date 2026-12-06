@@ -4,5 +4,6 @@
  "first_name": "Paul",
  "last_name": "Olsen",
  "auto": true,
- "domain": "koalacooling.com"
+ "domain": "koalacooling.com",
+ "logo": "koalacooling-com.png"
 }

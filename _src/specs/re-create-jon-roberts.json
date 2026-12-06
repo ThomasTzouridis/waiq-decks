@@ -4,5 +4,6 @@
  "first_name": "Jon",
  "last_name": "Roberts",
  "auto": true,
- "domain": "recreatecompanies.com"
+ "domain": "recreatecompanies.com",
+ "logo": "recreatecompanies-com.png"
 }

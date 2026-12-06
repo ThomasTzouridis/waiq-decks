@@ -4,5 +4,6 @@
  "first_name": "Jason",
  "last_name": "Fraser",
  "auto": true,
- "domain": "frasercon.com"
+ "domain": "frasercon.com",
+ "logo": "frasercon-com.png"
 }

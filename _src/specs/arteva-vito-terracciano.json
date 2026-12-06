@@ -4,5 +4,6 @@
  "first_name": "Vito",
  "last_name": "Terracciano",
  "auto": true,
- "domain": "arteva.com"
+ "domain": "arteva.com",
+ "logo": "arteva-com.png"
 }

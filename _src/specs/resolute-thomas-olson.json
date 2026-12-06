@@ -4,5 +4,6 @@
  "first_name": "Thomas",
  "last_name": "Olson",
  "auto": true,
- "domain": "resolutecontractors.com"
+ "domain": "resolutecontractors.com",
+ "logo": "resolutecontractors-com.png"
 }

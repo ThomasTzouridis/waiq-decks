@@ -4,5 +4,6 @@
  "first_name": "Clayton",
  "last_name": "Connell",
  "auto": true,
- "domain": "candorbuild.ca"
+ "domain": "candorbuild.ca",
+ "logo": "candorbuild-ca.png"
 }

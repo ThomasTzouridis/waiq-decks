@@ -4,5 +4,6 @@
  "first_name": "Rahim",
  "last_name": "Damji",
  "auto": true,
- "domain": "propzap.org"
+ "domain": "propzap.org",
+ "logo": "propzap-org.png"
 }

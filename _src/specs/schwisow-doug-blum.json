@@ -4,5 +4,6 @@
  "first_name": "Doug",
  "last_name": "Blum",
  "auto": true,
- "domain": "schwisow.com"
+ "domain": "schwisow.com",
+ "logo": "schwisow-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Todd",
  "last_name": "Durand",
  "auto": true,
- "domain": "core90.com"
+ "domain": "core90.com",
+ "logo": "core90-com.png"
 }

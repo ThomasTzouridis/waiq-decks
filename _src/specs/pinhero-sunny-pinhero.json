@@ -4,5 +4,6 @@
  "first_name": "Sunny",
  "last_name": "Pinhero",
  "auto": true,
- "domain": "pinhero.com"
+ "domain": "pinhero.com",
+ "logo": "pinhero-com.png"
 }

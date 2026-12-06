@@ -4,5 +4,6 @@
  "first_name": "Angela",
  "last_name": "Powell",
  "auto": true,
- "domain": "myexitteam.com"
+ "domain": "myexitteam.com",
+ "logo": "myexitteam-com.png"
 }

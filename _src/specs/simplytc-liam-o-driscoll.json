@@ -4,5 +4,6 @@
  "first_name": "Liam",
  "last_name": "O'Driscoll",
  "auto": true,
- "domain": "simplytc.com"
+ "domain": "simplytc.com",
+ "logo": "simplytc-com.png"
 }

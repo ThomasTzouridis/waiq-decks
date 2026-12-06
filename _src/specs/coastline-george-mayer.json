@@ -4,5 +4,6 @@
  "first_name": "George",
  "last_name": "Mayer",
  "auto": true,
- "domain": "coastlineequity.net"
+ "domain": "coastlineequity.net",
+ "logo": "coastlineequity-net.png"
 }

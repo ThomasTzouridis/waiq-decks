@@ -4,5 +4,6 @@
  "first_name": "Evan",
  "last_name": "Worsley",
  "auto": true,
- "domain": "conductall.com"
+ "domain": "conductall.com",
+ "logo": "conductall-com.png"
 }

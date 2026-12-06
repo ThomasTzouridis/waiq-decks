@@ -4,5 +4,6 @@
  "first_name": "Mark",
  "last_name": "Wahl",
  "auto": true,
- "domain": "waypointinspection.com"
+ "domain": "waypointinspection.com",
+ "logo": "waypointinspection-com.png"
 }

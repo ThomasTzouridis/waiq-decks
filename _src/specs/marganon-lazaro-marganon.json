@@ -4,5 +4,6 @@
  "first_name": "Lazaro",
  "last_name": "Marganon",
  "auto": true,
- "domain": "agentcentral.net"
+ "domain": "agentcentral.net",
+ "logo": "agentcentral-net.png"
 }

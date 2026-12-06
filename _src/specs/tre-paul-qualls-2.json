@@ -4,5 +4,6 @@
  "first_name": "Paul",
  "last_name": "Qualls",
  "auto": true,
- "domain": "treconst.com"
+ "domain": "treconst.com",
+ "logo": "treconst-com.png"
 }

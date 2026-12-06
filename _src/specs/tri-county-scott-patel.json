@@ -4,5 +4,6 @@
  "first_name": "Scott",
  "last_name": "Patel",
  "auto": true,
- "domain": "tcdci.com"
+ "domain": "tcdci.com",
+ "logo": "tcdci-com.png"
 }

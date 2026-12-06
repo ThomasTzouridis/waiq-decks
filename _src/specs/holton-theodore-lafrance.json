@@ -4,5 +4,6 @@
  "first_name": "Theodore",
  "last_name": "LaFrance",
  "auto": true,
- "domain": "holtonelectric.com"
+ "domain": "holtonelectric.com",
+ "logo": "holtonelectric-com.png"
 }

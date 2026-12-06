@@ -4,5 +4,6 @@
  "first_name": "Jared",
  "last_name": "CFA",
  "auto": true,
- "domain": "gossettco.com"
+ "domain": "gossettco.com",
+ "logo": "gossettco-com.png"
 }

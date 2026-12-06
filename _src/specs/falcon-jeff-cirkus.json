@@ -4,5 +4,6 @@
  "first_name": "Jeff",
  "last_name": "Cirkus",
  "auto": true,
- "domain": "falconco.com"
+ "domain": "falconco.com",
+ "logo": "falconco-com.png"
 }

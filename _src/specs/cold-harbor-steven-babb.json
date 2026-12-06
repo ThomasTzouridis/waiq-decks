@@ -4,5 +4,6 @@
  "first_name": "Steven",
  "last_name": "Babb",
  "auto": true,
- "domain": "coldharbor.us"
+ "domain": "coldharbor.us",
+ "logo": "coldharbor-us.png"
 }

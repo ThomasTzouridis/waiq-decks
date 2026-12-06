@@ -4,5 +4,6 @@
  "first_name": "Jack",
  "last_name": "Jawdat",
  "auto": true,
- "domain": "nycreli.com"
+ "domain": "nycreli.com",
+ "logo": "nycreli-com.png"
 }

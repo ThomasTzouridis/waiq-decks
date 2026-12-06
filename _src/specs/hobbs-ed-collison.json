@@ -4,5 +4,6 @@
  "first_name": "Ed",
  "last_name": "Collison",
  "auto": true,
- "domain": "hobbsandco.com"
+ "domain": "hobbsandco.com",
+ "logo": "hobbsandco-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Phil",
  "last_name": "Bahler",
  "auto": true,
- "domain": "bahlerbrothers.com"
+ "domain": "bahlerbrothers.com",
+ "logo": "bahlerbrothers-com.png"
 }

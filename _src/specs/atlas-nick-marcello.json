@@ -4,5 +4,6 @@
  "first_name": "Nick",
  "last_name": "Marcello",
  "auto": true,
- "domain": "atlasrep.com"
+ "domain": "atlasrep.com",
+ "logo": "atlasrep-com.png"
 }

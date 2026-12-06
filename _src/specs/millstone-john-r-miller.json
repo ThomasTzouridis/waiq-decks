@@ -4,5 +4,6 @@
  "first_name": "John R.",
  "last_name": "Miller",
  "auto": true,
- "domain": "millstonecorp.com"
+ "domain": "millstonecorp.com",
+ "logo": "millstonecorp-com.png"
 }

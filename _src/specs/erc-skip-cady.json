@@ -4,5 +4,6 @@
  "first_name": "Skip",
  "last_name": "Cady",
  "auto": true,
- "domain": "erc.com"
+ "domain": "erc.com",
+ "logo": "erc-com.png"
 }

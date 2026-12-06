@@ -4,5 +4,6 @@
  "first_name": "Randy",
  "last_name": "Cole",
  "auto": true,
- "domain": "permitrunner.net"
+ "domain": "permitrunner.net",
+ "logo": "permitrunner-net.png"
 }

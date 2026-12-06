@@ -4,5 +4,6 @@
  "first_name": "Mark",
  "last_name": "Whatley",
  "auto": true,
- "domain": "burns-commercial.com"
+ "domain": "burns-commercial.com",
+ "logo": "burns-commercial-com.png"
 }

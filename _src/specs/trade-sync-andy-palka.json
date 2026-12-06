@@ -4,5 +4,6 @@
  "first_name": "Andy",
  "last_name": "Palka",
  "auto": true,
- "domain": "tradesync.ca"
+ "domain": "tradesync.ca",
+ "logo": "tradesync-ca.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Michel",
  "last_name": "Wyckaert",
  "auto": true,
- "domain": "mcmcon.com"
+ "domain": "mcmcon.com",
+ "logo": "mcmcon-com.png"
 }

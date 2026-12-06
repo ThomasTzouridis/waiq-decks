@@ -4,5 +4,6 @@
  "first_name": "Dan",
  "last_name": "Monk",
  "auto": true,
- "domain": "monkreno.com"
+ "domain": "monkreno.com",
+ "logo": "monkreno-com.png"
 }

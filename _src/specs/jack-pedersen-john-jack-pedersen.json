@@ -4,5 +4,6 @@
  "first_name": "John (JACK)",
  "last_name": "Pedersen",
  "auto": true,
- "domain": "jackpedersenrealty.com"
+ "domain": "jackpedersenrealty.com",
+ "logo": "jackpedersenrealty-com.png"
 }

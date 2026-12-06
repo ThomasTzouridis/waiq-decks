@@ -4,5 +4,6 @@
  "first_name": "Jeremy",
  "last_name": "Guilbeaux",
  "auto": true,
- "domain": "advhi.com"
+ "domain": "advhi.com",
+ "logo": "advhi-com.png"
 }

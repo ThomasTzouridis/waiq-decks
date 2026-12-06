@@ -4,5 +4,6 @@
  "first_name": "Ben",
  "last_name": "May",
  "auto": true,
- "domain": "sawjockey.com"
+ "domain": "sawjockey.com",
+ "logo": "sawjockey-com.png"
 }

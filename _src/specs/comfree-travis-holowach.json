@@ -4,5 +4,6 @@
  "first_name": "Travis",
  "last_name": "Holowach",
  "auto": true,
- "domain": "comfree.com"
+ "domain": "comfree.com",
+ "logo": "comfree-com.png"
 }

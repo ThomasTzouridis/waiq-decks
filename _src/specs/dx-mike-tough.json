@@ -4,5 +4,6 @@
  "first_name": "Mike",
  "last_name": "Tough",
  "auto": true,
- "domain": "dxss.ca"
+ "domain": "dxss.ca",
+ "logo": "dxss-ca.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Cassandra",
  "last_name": "Merrill",
  "auto": true,
- "domain": "merrillre.com"
+ "domain": "merrillre.com",
+ "logo": "merrillre-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Scott",
  "last_name": "Erickson",
  "auto": true,
- "domain": "myprofilehome.com"
+ "domain": "myprofilehome.com",
+ "logo": "myprofilehome-com.png"
 }

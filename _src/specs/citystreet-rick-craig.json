@@ -4,5 +4,6 @@
  "first_name": "Rick",
  "last_name": "Craig",
  "auto": true,
- "domain": "csrp.com"
+ "domain": "csrp.com",
+ "logo": "csrp-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "David",
  "last_name": "Shlachter",
  "auto": true,
- "domain": "jaffa.com"
+ "domain": "jaffa.com",
+ "logo": "jaffa-com.png"
 }

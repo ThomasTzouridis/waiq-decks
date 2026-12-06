@@ -4,5 +4,6 @@
  "first_name": "Melissa",
  "last_name": "Robinson",
  "auto": true,
- "domain": "hemisfair.org"
+ "domain": "hemisfair.org",
+ "logo": "hemisfair-org.png"
 }

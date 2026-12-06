@@ -4,5 +4,6 @@
  "first_name": "Eric",
  "last_name": "Ross",
  "auto": true,
- "domain": "crtmanage.com"
+ "domain": "crtmanage.com",
+ "logo": "crtmanage-com.png"
 }

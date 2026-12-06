@@ -4,5 +4,6 @@
  "first_name": "David",
  "last_name": "Damus",
  "auto": true,
- "domain": "systemproperty.com"
+ "domain": "systemproperty.com",
+ "logo": "systemproperty-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Cindy",
  "last_name": "Ronning",
  "auto": true,
- "domain": "masiello.com"
+ "domain": "masiello.com",
+ "logo": "masiello-com.png"
 }

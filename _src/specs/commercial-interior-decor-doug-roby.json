@@ -4,5 +4,6 @@
  "first_name": "Doug",
  "last_name": "Roby",
  "auto": true,
- "domain": "cidinc.net"
+ "domain": "cidinc.net",
+ "logo": "cidinc-net.png"
 }

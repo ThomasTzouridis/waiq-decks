@@ -4,5 +4,6 @@
  "first_name": "Stuart",
  "last_name": "Zall",
  "auto": true,
- "domain": "zallcompany.com"
+ "domain": "zallcompany.com",
+ "logo": "zallcompany-com.png"
 }

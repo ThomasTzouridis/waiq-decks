@@ -4,5 +4,6 @@
  "first_name": "Jim",
  "last_name": "Ryerson",
  "auto": true,
- "domain": "ryersonbrothers.com"
+ "domain": "ryersonbrothers.com",
+ "logo": "ryersonbrothers-com.png"
 }

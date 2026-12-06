@@ -4,5 +4,6 @@
  "first_name": "Rick",
  "last_name": "McDowell",
  "auto": true,
- "domain": "beckshar.com"
+ "domain": "beckshar.com",
+ "logo": "beckshar-com.png"
 }

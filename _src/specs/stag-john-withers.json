@@ -4,5 +4,6 @@
  "first_name": "John",
  "last_name": "Withers",
  "auto": true,
- "domain": "stagcre.com"
+ "domain": "stagcre.com",
+ "logo": "stagcre-com.png"
 }

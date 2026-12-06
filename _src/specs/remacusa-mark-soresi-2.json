@@ -4,5 +4,6 @@
  "first_name": "Mark",
  "last_name": "Soresi",
  "auto": true,
- "domain": "remac.com"
+ "domain": "remac.com",
+ "logo": "remac-com.png"
 }

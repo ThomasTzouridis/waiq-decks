@@ -4,5 +4,6 @@
  "first_name": "Jean-Francois",
  "last_name": "Morneau",
  "auto": true,
- "domain": "moric.ca"
+ "domain": "moric.ca",
+ "logo": "moric-ca.png"
 }

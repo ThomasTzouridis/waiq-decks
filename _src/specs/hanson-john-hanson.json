@@ -4,5 +4,6 @@
  "first_name": "John",
  "last_name": "Hanson",
  "auto": true,
- "domain": "hansonfinebuilding.com"
+ "domain": "hansonfinebuilding.com",
+ "logo": "hansonfinebuilding-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Patti",
  "last_name": "Olds",
  "auto": true,
- "domain": "kuniklo.com"
+ "domain": "kuniklo.com",
+ "logo": "kuniklo-com.png"
 }

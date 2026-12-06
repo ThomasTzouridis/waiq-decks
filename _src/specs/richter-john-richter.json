@@ -4,5 +4,6 @@
  "first_name": "John",
  "last_name": "Richter",
  "auto": true,
- "domain": "richterlandscape.com"
+ "domain": "richterlandscape.com",
+ "logo": "richterlandscape-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Niall",
  "last_name": "Murray",
  "auto": true,
- "domain": "conrockco.com"
+ "domain": "conrockco.com",
+ "logo": "conrockco-com.png"
 }

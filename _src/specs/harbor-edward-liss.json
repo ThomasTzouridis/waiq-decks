@@ -4,5 +4,6 @@
  "first_name": "Edward",
  "last_name": "Liss",
  "auto": true,
- "domain": "harborpm.com"
+ "domain": "harborpm.com",
+ "logo": "harborpm-com.png"
 }

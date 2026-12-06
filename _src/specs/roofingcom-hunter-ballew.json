@@ -4,5 +4,6 @@
  "first_name": "Hunter",
  "last_name": "Ballew",
  "auto": true,
- "domain": "roofing.com"
+ "domain": "roofing.com",
+ "logo": "roofing-com.png"
 }

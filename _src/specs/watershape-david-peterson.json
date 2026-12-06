@@ -4,5 +4,6 @@
  "first_name": "David",
  "last_name": "Peterson",
  "auto": true,
- "domain": "watershape.org"
+ "domain": "watershape.org",
+ "logo": "watershape-org.png"
 }

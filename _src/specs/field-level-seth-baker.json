@@ -4,5 +4,6 @@
  "first_name": "Seth",
  "last_name": "Baker",
  "auto": true,
- "domain": "fieldlevelag.com"
+ "domain": "fieldlevelag.com",
+ "logo": "fieldlevelag-com.png"
 }

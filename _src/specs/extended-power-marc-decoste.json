@@ -4,5 +4,6 @@
  "first_name": "Marc",
  "last_name": "Decoste",
  "auto": true,
- "domain": "extendedpower.com"
+ "domain": "extendedpower.com",
+ "logo": "extendedpower-com.png"
 }

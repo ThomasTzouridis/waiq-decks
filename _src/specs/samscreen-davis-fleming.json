@@ -4,5 +4,6 @@
  "first_name": "Davis",
  "last_name": "Fleming",
  "auto": true,
- "domain": "samscreen.com"
+ "domain": "samscreen.com",
+ "logo": "samscreen-com.png"
 }

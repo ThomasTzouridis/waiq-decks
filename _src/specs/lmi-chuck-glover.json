@@ -4,5 +4,6 @@
  "first_name": "Chuck",
  "last_name": "Glover",
  "auto": true,
- "domain": "lmiohio.com"
+ "domain": "lmiohio.com",
+ "logo": "lmiohio-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Brad",
  "last_name": "Morris",
  "auto": true,
- "domain": "gmorrishomes.com"
+ "domain": "gmorrishomes.com",
+ "logo": "gmorrishomes-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Kelly",
  "last_name": "Laabs",
  "auto": true,
- "domain": "revel.realestate"
+ "domain": "revel.realestate",
+ "logo": "revel-realestate.png"
 }

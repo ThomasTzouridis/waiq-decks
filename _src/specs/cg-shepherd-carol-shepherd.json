@@ -4,5 +4,6 @@
  "first_name": "Carol",
  "last_name": "Shepherd",
  "auto": true,
- "domain": "sheprealty.com"
+ "domain": "sheprealty.com",
+ "logo": "sheprealty-com.png"
 }

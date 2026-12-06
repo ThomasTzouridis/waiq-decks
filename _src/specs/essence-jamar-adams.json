@@ -4,5 +4,6 @@
  "first_name": "Jamar",
  "last_name": "Adams",
  "auto": true,
- "domain": "essencedev.com"
+ "domain": "essencedev.com",
+ "logo": "essencedev-com.png"
 }

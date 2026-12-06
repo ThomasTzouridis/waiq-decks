@@ -4,5 +4,6 @@
  "first_name": "Paul",
  "last_name": "Kanavos",
  "auto": true,
- "domain": "flagluxury.com"
+ "domain": "flagluxury.com",
+ "logo": "flagluxury-com.png"
 }

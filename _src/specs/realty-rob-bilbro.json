@@ -4,5 +4,6 @@
  "first_name": "Rob",
  "last_name": "Bilbro",
  "auto": true,
- "domain": "rentrrc.com"
+ "domain": "rentrrc.com",
+ "logo": "rentrrc-com.png"
 }

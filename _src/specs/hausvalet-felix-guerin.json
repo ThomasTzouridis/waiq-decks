@@ -4,5 +4,6 @@
  "first_name": "Félix",
  "last_name": "Guérin",
  "auto": true,
- "domain": "hausvalet.ca"
+ "domain": "hausvalet.ca",
+ "logo": "hausvalet-ca.png"
 }

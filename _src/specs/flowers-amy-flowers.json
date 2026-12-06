@@ -4,5 +4,6 @@
  "first_name": "Amy",
  "last_name": "Flowers",
  "auto": true,
- "domain": "flowersteam.ca"
+ "domain": "flowersteam.ca",
+ "logo": "flowersteam-ca.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Tom",
  "last_name": "Long",
  "auto": true,
- "domain": "guyclong.com"
+ "domain": "guyclong.com",
+ "logo": "guyclong-com.png"
 }

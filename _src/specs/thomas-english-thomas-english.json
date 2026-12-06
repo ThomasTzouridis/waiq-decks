@@ -4,5 +4,6 @@
  "first_name": "Thomas",
  "last_name": "English",
  "auto": true,
- "domain": "thomasenglish.com"
+ "domain": "thomasenglish.com",
+ "logo": "thomasenglish-com.png"
 }

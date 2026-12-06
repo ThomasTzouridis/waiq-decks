@@ -4,5 +4,6 @@
  "first_name": "Greg",
  "last_name": "Stormberg CAPP",
  "auto": true,
- "domain": "stormberggroup.com"
+ "domain": "stormberggroup.com",
+ "logo": "stormberggroup-com.png"
 }

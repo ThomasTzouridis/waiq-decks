@@ -4,5 +4,6 @@
  "first_name": "Dustin",
  "last_name": "Schlachter",
  "auto": true,
- "domain": "obicproducts.com"
+ "domain": "obicproducts.com",
+ "logo": "obicproducts-com.png"
 }

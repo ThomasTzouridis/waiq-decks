@@ -4,5 +4,6 @@
  "first_name": "Robert",
  "last_name": "Goolsby",
  "auto": true,
- "domain": "robertgoolsby.com"
+ "domain": "robertgoolsby.com",
+ "logo": "robertgoolsby-com.png"
 }

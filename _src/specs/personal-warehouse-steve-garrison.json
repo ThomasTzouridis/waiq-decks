@@ -4,5 +4,6 @@
  "first_name": "Steve",
  "last_name": "Garrison",
  "auto": true,
- "domain": "personalwarehouse.com"
+ "domain": "personalwarehouse.com",
+ "logo": "personalwarehouse-com.png"
 }

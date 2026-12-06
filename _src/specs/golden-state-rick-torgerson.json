@@ -4,5 +4,6 @@
  "first_name": "Rick",
  "last_name": "Torgerson",
  "auto": true,
- "domain": "goldenstatecrane.com"
+ "domain": "goldenstatecrane.com",
+ "logo": "goldenstatecrane-com.png"
 }

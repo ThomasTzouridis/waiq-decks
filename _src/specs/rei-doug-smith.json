@@ -4,5 +4,6 @@
  "first_name": "Doug",
  "last_name": "Smith",
  "auto": true,
- "domain": "reinetworklp.com"
+ "domain": "reinetworklp.com",
+ "logo": "reinetworklp-com.png"
 }

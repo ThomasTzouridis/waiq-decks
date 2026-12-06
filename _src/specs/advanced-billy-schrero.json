@@ -4,5 +4,6 @@
  "first_name": "Billy",
  "last_name": "Schrero",
  "auto": true,
- "domain": "advancedsprinkler.com"
+ "domain": "advancedsprinkler.com",
+ "logo": "advancedsprinkler-com.png"
 }

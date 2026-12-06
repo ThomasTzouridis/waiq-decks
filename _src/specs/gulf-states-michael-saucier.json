@@ -4,5 +4,6 @@
  "first_name": "Michael",
  "last_name": "Saucier",
  "auto": true,
- "domain": "gsres.com"
+ "domain": "gsres.com",
+ "logo": "gsres-com.png"
 }

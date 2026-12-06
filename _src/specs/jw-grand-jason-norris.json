@@ -4,5 +4,6 @@
  "first_name": "Jason",
  "last_name": "Norris",
  "auto": true,
- "domain": "jwgrand.com"
+ "domain": "jwgrand.com",
+ "logo": "jwgrand-com.png"
 }

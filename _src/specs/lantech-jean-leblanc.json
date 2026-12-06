@@ -4,5 +4,6 @@
  "first_name": "Jean",
  "last_name": "LeBlanc",
  "auto": true,
- "domain": "lantechdrilling.com"
+ "domain": "lantechdrilling.com",
+ "logo": "lantechdrilling-com.png"
 }

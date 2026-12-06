@@ -4,5 +4,6 @@
  "first_name": "Michel",
  "last_name": "Cholette",
  "auto": true,
- "domain": "groupecholette.com"
+ "domain": "groupecholette.com",
+ "logo": "groupecholette-com.png"
 }

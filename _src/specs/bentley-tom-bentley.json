@@ -4,5 +4,6 @@
  "first_name": "Tom",
  "last_name": "Bentley",
  "auto": true,
- "domain": "bentleyhomes.com"
+ "domain": "bentleyhomes.com",
+ "logo": "bentleyhomes-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Joseph",
  "last_name": "Johnston",
  "auto": true,
- "domain": "jps.ca"
+ "domain": "jps.ca",
+ "logo": "jps-ca.png"
 }

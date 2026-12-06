@@ -4,5 +4,6 @@
  "first_name": "Allen",
  "last_name": "Pyle",
  "auto": true,
- "domain": "pylerealty.com"
+ "domain": "pylerealty.com",
+ "logo": "pylerealty-com.png"
 }

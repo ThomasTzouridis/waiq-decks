@@ -4,5 +4,6 @@
  "first_name": "Dmitriy",
  "last_name": "Ivanchuk",
  "auto": true,
- "domain": "homze.com"
+ "domain": "homze.com",
+ "logo": "homze-com.png"
 }

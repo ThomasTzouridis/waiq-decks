@@ -4,5 +4,6 @@
  "first_name": "Michael",
  "last_name": "Hansen",
  "auto": true,
- "domain": "shcabinets.com"
+ "domain": "shcabinets.com",
+ "logo": "shcabinets-com.png"
 }

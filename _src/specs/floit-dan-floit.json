@@ -4,5 +4,6 @@
  "first_name": "Dan",
  "last_name": "Floit",
  "auto": true,
- "domain": "floit.com"
+ "domain": "floit.com",
+ "logo": "floit-com.png"
 }

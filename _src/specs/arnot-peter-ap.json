@@ -4,5 +4,6 @@
  "first_name": "Peter",
  "last_name": "AP",
  "auto": true,
- "domain": "arnotrealty.com"
+ "domain": "arnotrealty.com",
+ "logo": "arnotrealty-com.png"
 }

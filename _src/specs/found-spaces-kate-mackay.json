@@ -4,5 +4,6 @@
  "first_name": "Kate",
  "last_name": "Mackay",
  "auto": true,
- "domain": "foundspaces.ca"
+ "domain": "foundspaces.ca",
+ "logo": "foundspaces-ca.png"
 }

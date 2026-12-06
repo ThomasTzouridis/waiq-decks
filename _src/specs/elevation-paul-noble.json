@@ -4,5 +4,6 @@
  "first_name": "Paul",
  "last_name": "Noble",
  "auto": true,
- "domain": "elevationwindow.com"
+ "domain": "elevationwindow.com",
+ "logo": "elevationwindow-com.png"
 }

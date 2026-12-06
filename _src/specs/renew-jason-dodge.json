@@ -4,5 +4,6 @@
  "first_name": "Jason",
  "last_name": "Dodge",
  "auto": true,
- "domain": "renewtn.com"
+ "domain": "renewtn.com",
+ "logo": "renewtn-com.png"
 }

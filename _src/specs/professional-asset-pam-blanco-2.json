@@ -4,5 +4,6 @@
  "first_name": "Pam",
  "last_name": "Blanco",
  "auto": true,
- "domain": "pamtexas.com"
+ "domain": "pamtexas.com",
+ "logo": "pamtexas-com.png"
 }

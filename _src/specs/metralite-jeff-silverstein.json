@@ -4,5 +4,6 @@
  "first_name": "Jeff",
  "last_name": "Silverstein",
  "auto": true,
- "domain": "metralite.com"
+ "domain": "metralite.com",
+ "logo": "metralite-com.png"
 }

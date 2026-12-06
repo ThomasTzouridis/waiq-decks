@@ -4,5 +4,6 @@
  "first_name": "Jeff",
  "last_name": "Burns",
  "auto": true,
- "domain": "affiliateddevelopment.com"
+ "domain": "affiliateddevelopment.com",
+ "logo": "affiliateddevelopment-com.png"
 }

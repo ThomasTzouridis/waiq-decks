@@ -4,5 +4,6 @@
  "first_name": "Samantha",
  "last_name": "LaViola",
  "auto": true,
- "domain": "debianchi.com"
+ "domain": "debianchi.com",
+ "logo": "debianchi-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Bobby",
  "last_name": "Dillard",
  "auto": true,
- "domain": "bypg.com"
+ "domain": "bypg.com",
+ "logo": "bypg-com.png"
 }

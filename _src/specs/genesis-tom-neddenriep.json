@@ -4,5 +4,6 @@
  "first_name": "Tom",
  "last_name": "Neddenriep",
  "auto": true,
- "domain": "genesisroofing.net"
+ "domain": "genesisroofing.net",
+ "logo": "genesisroofing-net.png"
 }

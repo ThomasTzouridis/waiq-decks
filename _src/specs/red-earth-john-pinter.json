@@ -4,5 +4,6 @@
  "first_name": "John",
  "last_name": "Pinter",
  "auto": true,
- "domain": "redearthmarketing.com"
+ "domain": "redearthmarketing.com",
+ "logo": "redearthmarketing-com.png"
 }

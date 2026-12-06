@@ -4,5 +4,6 @@
  "first_name": "Eric",
  "last_name": "Schmitt",
  "auto": true,
- "domain": "schmittcompany.com"
+ "domain": "schmittcompany.com",
+ "logo": "schmittcompany-com.png"
 }

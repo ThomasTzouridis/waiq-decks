@@ -4,5 +4,6 @@
  "first_name": "Hanyang",
  "last_name": "Liu",
  "auto": true,
- "domain": "quotr.io"
+ "domain": "quotr.io",
+ "logo": "quotr-io.png"
 }

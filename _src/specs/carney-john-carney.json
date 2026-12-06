@@ -4,5 +4,6 @@
  "first_name": "John",
  "last_name": "Carney",
  "auto": true,
- "domain": "carneyproperties.com"
+ "domain": "carneyproperties.com",
+ "logo": "carneyproperties-com.png"
 }

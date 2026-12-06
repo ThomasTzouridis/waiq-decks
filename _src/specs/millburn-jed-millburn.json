@@ -4,5 +4,6 @@
  "first_name": "Jed",
  "last_name": "Millburn",
  "auto": true,
- "domain": "millburncompany.com"
+ "domain": "millburncompany.com",
+ "logo": "millburncompany-com.png"
 }

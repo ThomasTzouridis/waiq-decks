@@ -4,5 +4,6 @@
  "first_name": "Taylor",
  "last_name": "Bauer",
  "auto": true,
- "domain": "arcgc.com"
+ "domain": "arcgc.com",
+ "logo": "arcgc-com.png"
 }

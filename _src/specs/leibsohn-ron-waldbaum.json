@@ -4,5 +4,6 @@
  "first_name": "Ron",
  "last_name": "Waldbaum",
  "auto": true,
- "domain": "leibsohn.com"
+ "domain": "leibsohn.com",
+ "logo": "leibsohn-com.png"
 }

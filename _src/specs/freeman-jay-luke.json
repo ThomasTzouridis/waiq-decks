@@ -4,5 +4,6 @@
  "first_name": "Jay",
  "last_name": "Luke",
  "auto": true,
- "domain": "freemancommercial.com"
+ "domain": "freemancommercial.com",
+ "logo": "freemancommercial-com.png"
 }

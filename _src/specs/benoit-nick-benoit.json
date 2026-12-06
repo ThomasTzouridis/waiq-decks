@@ -4,5 +4,6 @@
  "first_name": "Nick",
  "last_name": "Benoit",
  "auto": true,
- "domain": "benoitproperties.com"
+ "domain": "benoitproperties.com",
+ "logo": "benoitproperties-com.png"
 }

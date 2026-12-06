@@ -4,5 +4,6 @@
  "first_name": "Alon",
  "last_name": "Waxman",
  "auto": true,
- "domain": "mishorim.com"
+ "domain": "mishorim.com",
+ "logo": "mishorim-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Amanda",
  "last_name": "Jones",
  "auto": true,
- "domain": "fortunatoproperties.com"
+ "domain": "fortunatoproperties.com",
+ "logo": "fortunatoproperties-com.png"
 }

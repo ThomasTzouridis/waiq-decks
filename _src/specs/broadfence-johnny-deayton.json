@@ -4,5 +4,6 @@
  "first_name": "Johnny",
  "last_name": "Deayton",
  "auto": true,
- "domain": "broadfence.com"
+ "domain": "broadfence.com",
+ "logo": "broadfence-com.png"
 }

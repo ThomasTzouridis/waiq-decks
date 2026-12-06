@@ -4,5 +4,6 @@
  "first_name": "Charlie",
  "last_name": "Robbins",
  "auto": true,
- "domain": "seatoski.com"
+ "domain": "seatoski.com",
+ "logo": "seatoski-com.png"
 }

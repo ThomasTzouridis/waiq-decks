@@ -4,5 +4,6 @@
  "first_name": "Guy",
  "last_name": "Taylor",
  "auto": true,
- "domain": "averra.ca"
+ "domain": "averra.ca",
+ "logo": "averra-ca.png"
 }

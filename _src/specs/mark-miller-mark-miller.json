@@ -4,5 +4,6 @@
  "first_name": "Mark",
  "last_name": "Miller",
  "auto": true,
- "domain": "millerconstruct.com"
+ "domain": "millerconstruct.com",
+ "logo": "millerconstruct-com.png"
 }

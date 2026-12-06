@@ -4,5 +4,6 @@
  "first_name": "Jake",
  "last_name": "Everdeen",
  "auto": true,
- "domain": "premier-com.com"
+ "domain": "premier-com.com",
+ "logo": "premier-com-com.png"
 }

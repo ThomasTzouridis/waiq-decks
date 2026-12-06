@@ -4,5 +4,6 @@
  "first_name": "Jake",
  "last_name": "Moriarty",
  "auto": true,
- "domain": "mastersra.com"
+ "domain": "mastersra.com",
+ "logo": "mastersra-com.png"
 }

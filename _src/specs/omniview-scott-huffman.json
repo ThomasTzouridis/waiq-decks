@@ -4,5 +4,6 @@
  "first_name": "Scott",
  "last_name": "Huffman",
  "auto": true,
- "domain": "omniview.us"
+ "domain": "omniview.us",
+ "logo": "omniview-us.png"
 }

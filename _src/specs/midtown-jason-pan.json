@@ -4,5 +4,6 @@
  "first_name": "Jason",
  "last_name": "Pan",
  "auto": true,
- "domain": "midtwn.com"
+ "domain": "midtwn.com",
+ "logo": "midtwn-com.png"
 }

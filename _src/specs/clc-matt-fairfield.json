@@ -4,5 +4,6 @@
  "first_name": "Matt",
  "last_name": "Fairfield",
  "auto": true,
- "domain": "clcturnkey.com"
+ "domain": "clcturnkey.com",
+ "logo": "clcturnkey-com.png"
 }

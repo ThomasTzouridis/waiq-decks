@@ -4,5 +4,6 @@
  "first_name": "Bill",
  "last_name": "Builder",
  "auto": true,
- "domain": "parkinsonbuildinggroup.com"
+ "domain": "parkinsonbuildinggroup.com",
+ "logo": "parkinsonbuildinggroup-com.png"
 }

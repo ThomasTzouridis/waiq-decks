@@ -4,5 +4,6 @@
  "first_name": "Scott",
  "last_name": "Whittington",
  "auto": true,
- "domain": "landguys.com"
+ "domain": "landguys.com",
+ "logo": "landguys-com.png"
 }

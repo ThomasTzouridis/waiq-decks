@@ -4,5 +4,6 @@
  "first_name": "Claudio",
  "last_name": "Celli",
  "auto": true,
- "domain": "asgaard.ca"
+ "domain": "asgaard.ca",
+ "logo": "asgaard-ca.png"
 }

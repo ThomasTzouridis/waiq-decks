@@ -4,5 +4,6 @@
  "first_name": "Sal",
  "last_name": "Grimaldi",
  "auto": true,
- "domain": "callmeelectric.com"
+ "domain": "callmeelectric.com",
+ "logo": "callmeelectric-com.png"
 }

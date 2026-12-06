@@ -4,5 +4,6 @@
  "first_name": "Jeff",
  "last_name": "Barry",
  "auto": true,
- "domain": "jsbarryindustries.com"
+ "domain": "jsbarryindustries.com",
+ "logo": "jsbarryindustries-com.png"
 }

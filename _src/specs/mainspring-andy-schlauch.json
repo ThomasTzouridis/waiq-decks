@@ -4,5 +4,6 @@
  "first_name": "Andy",
  "last_name": "Schlauch",
  "auto": true,
- "domain": "mainspringco.com"
+ "domain": "mainspringco.com",
+ "logo": "mainspringco-com.png"
 }

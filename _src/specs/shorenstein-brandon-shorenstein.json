@@ -4,5 +4,6 @@
  "first_name": "Brandon",
  "last_name": "Shorenstein",
  "auto": true,
- "domain": "shorenstein.com"
+ "domain": "shorenstein.com",
+ "logo": "shorenstein-com.png"
 }

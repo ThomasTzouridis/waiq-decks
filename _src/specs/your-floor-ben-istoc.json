@@ -4,5 +4,6 @@
  "first_name": "Ben",
  "last_name": "Istoc",
  "auto": true,
- "domain": "yourfloor.net"
+ "domain": "yourfloor.net",
+ "logo": "yourfloor-net.png"
 }

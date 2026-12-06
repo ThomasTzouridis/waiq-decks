@@ -4,5 +4,6 @@
  "first_name": "Tommy",
  "last_name": "Lather",
  "auto": true,
- "domain": "takeoffmonkey.com"
+ "domain": "takeoffmonkey.com",
+ "logo": "takeoffmonkey-com.png"
 }

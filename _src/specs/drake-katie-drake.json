@@ -4,5 +4,6 @@
  "first_name": "Katie",
  "last_name": "Drake",
  "auto": true,
- "domain": "drakereg.com"
+ "domain": "drakereg.com",
+ "logo": "drakereg-com.png"
 }

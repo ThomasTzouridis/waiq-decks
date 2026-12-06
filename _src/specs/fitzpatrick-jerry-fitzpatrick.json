@@ -4,5 +4,6 @@
  "first_name": "Jerry",
  "last_name": "Fitzpatrick",
  "auto": true,
- "domain": "fdcstx.com"
+ "domain": "fdcstx.com",
+ "logo": "fdcstx-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Samantha",
  "last_name": "Mitchell",
  "auto": true,
- "domain": "megarealtyteam.com"
+ "domain": "megarealtyteam.com",
+ "logo": "megarealtyteam-com.png"
 }

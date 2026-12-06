@@ -4,5 +4,6 @@
  "first_name": "Rick",
  "last_name": "Minstr",
  "auto": true,
- "domain": "koolit.co.uk"
+ "domain": "koolit.co.uk",
+ "logo": "koolit-co-uk.png"
 }

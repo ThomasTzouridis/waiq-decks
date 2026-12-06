@@ -4,5 +4,6 @@
  "first_name": "John",
  "last_name": "Schupp",
  "auto": true,
- "domain": "rental-supply.com"
+ "domain": "rental-supply.com",
+ "logo": "rental-supply-com.png"
 }

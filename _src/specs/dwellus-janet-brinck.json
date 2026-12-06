@@ -4,5 +4,6 @@
  "first_name": "Janet",
  "last_name": "Brinck",
  "auto": true,
- "domain": "dwellus.com"
+ "domain": "dwellus.com",
+ "logo": "dwellus-com.png"
 }

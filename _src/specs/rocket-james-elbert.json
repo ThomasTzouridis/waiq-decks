@@ -4,5 +4,6 @@
  "first_name": "James",
  "last_name": "Elbert",
  "auto": true,
- "domain": "rocketelectric.net"
+ "domain": "rocketelectric.net",
+ "logo": "rocketelectric-net.png"
 }

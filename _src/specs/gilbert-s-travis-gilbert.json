@@ -4,5 +4,6 @@
  "first_name": "Travis",
  "last_name": "Gilbert",
  "auto": true,
- "domain": "gilbertspainting.com"
+ "domain": "gilbertspainting.com",
+ "logo": "gilbertspainting-com.png"
 }

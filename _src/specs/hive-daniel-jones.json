@@ -4,5 +4,6 @@
  "first_name": "Daniel",
  "last_name": "Jones",
  "auto": true,
- "domain": "ncrmls.com"
+ "domain": "ncrmls.com",
+ "logo": "ncrmls-com.png"
 }

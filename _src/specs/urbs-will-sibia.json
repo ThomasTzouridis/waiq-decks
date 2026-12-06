@@ -4,5 +4,6 @@
  "first_name": "Will",
  "last_name": "Sibia",
  "auto": true,
- "domain": "urbs.systems"
+ "domain": "urbs.systems",
+ "logo": "urbs-systems.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Brian",
  "last_name": "Bell",
  "auto": true,
- "domain": "bellstreet.com"
+ "domain": "bellstreet.com",
+ "logo": "bellstreet-com.png"
 }

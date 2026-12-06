@@ -4,5 +4,6 @@
  "first_name": "Moshe",
  "last_name": "Follman",
  "auto": true,
- "domain": "ablepave.com"
+ "domain": "ablepave.com",
+ "logo": "ablepave-com.png"
 }

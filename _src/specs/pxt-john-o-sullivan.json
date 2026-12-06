@@ -4,5 +4,6 @@
  "first_name": "John",
  "last_name": "O'Sullivan",
  "auto": true,
- "domain": "pxtis.com"
+ "domain": "pxtis.com",
+ "logo": "pxtis-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "John F.",
  "last_name": "Gravel",
  "auto": true,
- "domain": "bedrock-service.com"
+ "domain": "bedrock-service.com",
+ "logo": "bedrock-service-com.png"
 }

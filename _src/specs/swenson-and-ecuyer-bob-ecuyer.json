@@ -4,5 +4,6 @@
  "first_name": "Bob",
  "last_name": "Ecuyer",
  "auto": true,
- "domain": "swensonrealty.com"
+ "domain": "swensonrealty.com",
+ "logo": "swensonrealty-com.png"
 }

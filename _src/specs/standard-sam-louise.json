@@ -4,5 +4,6 @@
  "first_name": "Sam",
  "last_name": "Louise",
  "auto": true,
- "domain": "svsappraisal.com"
+ "domain": "svsappraisal.com",
+ "logo": "svsappraisal-com.png"
 }

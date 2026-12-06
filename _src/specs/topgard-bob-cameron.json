@@ -4,5 +4,6 @@
  "first_name": "Bob",
  "last_name": "Cameron",
  "auto": true,
- "domain": "topgardcap.com"
+ "domain": "topgardcap.com",
+ "logo": "topgardcap-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Matt",
  "last_name": "Vincent",
  "auto": true,
- "domain": "vpcbuilders.com"
+ "domain": "vpcbuilders.com",
+ "logo": "vpcbuilders-com.png"
 }

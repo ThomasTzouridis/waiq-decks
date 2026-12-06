@@ -4,5 +4,6 @@
  "first_name": "Aaron",
  "last_name": "Rosenberg",
  "auto": true,
- "domain": "vistaza.com"
+ "domain": "vistaza.com",
+ "logo": "vistaza-com.png"
 }

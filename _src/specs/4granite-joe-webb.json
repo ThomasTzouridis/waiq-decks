@@ -4,5 +4,6 @@
  "first_name": "Joe",
  "last_name": "Webb",
  "auto": true,
- "domain": "4graniteinc.com"
+ "domain": "4graniteinc.com",
+ "logo": "4graniteinc-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Jason",
  "last_name": "Bennett",
  "auto": true,
- "domain": "clarityamc.com"
+ "domain": "clarityamc.com",
+ "logo": "clarityamc-com.png"
 }

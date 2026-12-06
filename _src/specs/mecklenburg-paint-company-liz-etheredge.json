@@ -4,5 +4,6 @@
  "first_name": "Liz",
  "last_name": "Etheredge",
  "auto": true,
- "domain": "meckpaint.com"
+ "domain": "meckpaint.com",
+ "logo": "meckpaint-com.png"
 }

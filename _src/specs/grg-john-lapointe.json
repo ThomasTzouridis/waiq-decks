@@ -4,5 +4,6 @@
  "first_name": "John",
  "last_name": "LaPointe",
  "auto": true,
- "domain": "grgplayscapes.com"
+ "domain": "grgplayscapes.com",
+ "logo": "grgplayscapes-com.png"
 }

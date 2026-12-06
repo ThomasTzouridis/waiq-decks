@@ -4,5 +4,6 @@
  "first_name": "Brian",
  "last_name": "Hawthorne",
  "auto": true,
- "domain": "wikk.com"
+ "domain": "wikk.com",
+ "logo": "wikk-com.png"
 }

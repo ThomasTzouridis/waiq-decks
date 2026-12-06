@@ -4,5 +4,6 @@
  "first_name": "Steve",
  "last_name": "Firestone",
  "auto": true,
- "domain": "crownbaygroup.com"
+ "domain": "crownbaygroup.com",
+ "logo": "crownbaygroup-com.png"
 }

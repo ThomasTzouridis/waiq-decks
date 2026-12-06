@@ -4,5 +4,6 @@
  "first_name": "Mark",
  "last_name": "Bethmann",
  "auto": true,
- "domain": "bellcornerstone.com"
+ "domain": "bellcornerstone.com",
+ "logo": "bellcornerstone-com.png"
 }

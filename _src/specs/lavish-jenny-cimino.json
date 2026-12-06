@@ -4,5 +4,6 @@
  "first_name": "Jenny",
  "last_name": "Cimino",
  "auto": true,
- "domain": "lavish.inc"
+ "domain": "lavish.inc",
+ "logo": "lavish-inc.png"
 }

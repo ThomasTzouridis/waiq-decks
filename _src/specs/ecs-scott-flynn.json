@@ -4,5 +4,6 @@
  "first_name": "Scott",
  "last_name": "Flynn",
  "auto": true,
- "domain": "engineering-construction.com"
+ "domain": "engineering-construction.com",
+ "logo": "engineering-construction-com.png"
 }

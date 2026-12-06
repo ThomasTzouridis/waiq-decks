@@ -4,5 +4,6 @@
  "first_name": "Graham",
  "last_name": "Wood",
  "auto": true,
- "domain": "sacredwaters.ca"
+ "domain": "sacredwaters.ca",
+ "logo": "sacredwaters-ca.png"
 }

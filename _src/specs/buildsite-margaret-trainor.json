@@ -4,5 +4,6 @@
  "first_name": "Margaret",
  "last_name": "Trainor",
  "auto": true,
- "domain": "buildsite.com"
+ "domain": "buildsite.com",
+ "logo": "buildsite-com.png"
 }

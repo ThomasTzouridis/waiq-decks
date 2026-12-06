@@ -4,5 +4,6 @@
  "first_name": "George",
  "last_name": "Carras",
  "auto": true,
- "domain": "rlabs.ca"
+ "domain": "rlabs.ca",
+ "logo": "rlabs-ca.png"
 }

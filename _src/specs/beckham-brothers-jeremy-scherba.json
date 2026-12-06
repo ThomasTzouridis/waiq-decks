@@ -4,5 +4,6 @@
  "first_name": "Jeremy",
  "last_name": "Scherba",
  "auto": true,
- "domain": "beckhambros.com"
+ "domain": "beckhambros.com",
+ "logo": "beckhambros-com.png"
 }

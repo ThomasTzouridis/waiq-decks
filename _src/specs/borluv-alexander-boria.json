@@ -4,5 +4,6 @@
  "first_name": "Alexander",
  "last_name": "Boria",
  "auto": true,
- "domain": "borluv.com"
+ "domain": "borluv.com",
+ "logo": "borluv-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Joe",
  "last_name": "Smith",
  "auto": true,
- "domain": "targetpainting.com"
+ "domain": "targetpainting.com",
+ "logo": "targetpainting-com.png"
 }

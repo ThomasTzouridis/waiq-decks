@@ -4,5 +4,6 @@
  "first_name": "Jordan",
  "last_name": "Crawley",
  "auto": true,
- "domain": "arcgc.com"
+ "domain": "arcgc.com",
+ "logo": "arcgc-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Mike",
  "last_name": "Grumbles",
  "auto": true,
- "domain": "grayfoxrealty.com"
+ "domain": "grayfoxrealty.com",
+ "logo": "grayfoxrealty-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Dan",
  "last_name": "McCarron",
  "auto": true,
- "domain": "belgradelakepoint.com"
+ "domain": "belgradelakepoint.com",
+ "logo": "belgradelakepoint-com.png"
 }

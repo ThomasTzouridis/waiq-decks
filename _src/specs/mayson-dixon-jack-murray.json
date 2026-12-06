@@ -4,5 +4,6 @@
  "first_name": "Jack",
  "last_name": "Murray",
  "auto": true,
- "domain": "maysondixon.com"
+ "domain": "maysondixon.com",
+ "logo": "maysondixon-com.png"
 }

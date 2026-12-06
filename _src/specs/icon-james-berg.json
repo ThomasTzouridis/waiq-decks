@@ -4,5 +4,6 @@
  "first_name": "James",
  "last_name": "Berg",
  "auto": true,
- "domain": "icon-re.com"
+ "domain": "icon-re.com",
+ "logo": "icon-re-com.png"
 }

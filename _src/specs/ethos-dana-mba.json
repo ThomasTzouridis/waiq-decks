@@ -4,5 +4,6 @@
  "first_name": "Dana",
  "last_name": "MBA",
  "auto": true,
- "domain": "ecacre.com"
+ "domain": "ecacre.com",
+ "logo": "ecacre-com.png"
 }

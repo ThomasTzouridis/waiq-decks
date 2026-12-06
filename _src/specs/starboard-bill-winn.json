@@ -4,5 +4,6 @@
  "first_name": "Bill",
  "last_name": "Winn",
  "auto": true,
- "domain": "starboard-realty.com"
+ "domain": "starboard-realty.com",
+ "logo": "starboard-realty-com.png"
 }

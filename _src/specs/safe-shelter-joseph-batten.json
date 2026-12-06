@@ -4,5 +4,6 @@
  "first_name": "Joseph",
  "last_name": "Batten",
  "auto": true,
- "domain": "safeshelter.com"
+ "domain": "safeshelter.com",
+ "logo": "safeshelter-com.png"
 }

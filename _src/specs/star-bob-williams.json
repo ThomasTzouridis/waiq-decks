@@ -4,5 +4,6 @@
  "first_name": "Bob",
  "last_name": "Williams",
  "auto": true,
- "domain": "starconstructioncompany.com"
+ "domain": "starconstructioncompany.com",
+ "logo": "starconstructioncompany-com.png"
 }

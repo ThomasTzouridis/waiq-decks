@@ -4,5 +4,6 @@
  "first_name": "Matthew",
  "last_name": "DeRose",
  "auto": true,
- "domain": "nomadgroup.io"
+ "domain": "nomadgroup.io",
+ "logo": "nomadgroup-io.png"
 }

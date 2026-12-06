@@ -4,5 +4,6 @@
  "first_name": "Luigi",
  "last_name": "Cappellino",
  "auto": true,
- "domain": "alcsteel.com"
+ "domain": "alcsteel.com",
+ "logo": "alcsteel-com.png"
 }

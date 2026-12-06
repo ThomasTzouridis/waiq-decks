@@ -4,5 +4,6 @@
  "first_name": "Alfredo",
  "last_name": "Rodriguez",
  "auto": true,
- "domain": "steelhomes.us"
+ "domain": "steelhomes.us",
+ "logo": "steelhomes-us.png"
 }

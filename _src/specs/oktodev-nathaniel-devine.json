@@ -4,5 +4,6 @@
  "first_name": "Nathaniel",
  "last_name": "Devine",
  "auto": true,
- "domain": "oktodev.ca"
+ "domain": "oktodev.ca",
+ "logo": "oktodev-ca.png"
 }

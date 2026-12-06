@@ -4,5 +4,6 @@
  "first_name": "Joey",
  "last_name": "McCloskey",
  "auto": true,
- "domain": "grayfoxrealty.com"
+ "domain": "grayfoxrealty.com",
+ "logo": "grayfoxrealty-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Clint",
  "last_name": "Cooper",
  "auto": true,
- "domain": "padlybuys.com"
+ "domain": "padlybuys.com",
+ "logo": "padlybuys-com.png"
 }

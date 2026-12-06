@@ -4,5 +4,6 @@
  "first_name": "Dave",
  "last_name": "Davis",
  "auto": true,
- "domain": "txheritage.com"
+ "domain": "txheritage.com",
+ "logo": "txheritage-com.png"
 }

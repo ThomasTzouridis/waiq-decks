@@ -4,5 +4,6 @@
  "first_name": "Patrick",
  "last_name": "Armbrust",
  "auto": true,
- "domain": "armbrust-rei.com"
+ "domain": "armbrust-rei.com",
+ "logo": "armbrust-rei-com.png"
 }

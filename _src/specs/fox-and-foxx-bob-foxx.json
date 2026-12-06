@@ -4,5 +4,6 @@
  "first_name": "Bob",
  "last_name": "Foxx",
  "auto": true,
- "domain": "foxandfoxx.com"
+ "domain": "foxandfoxx.com",
+ "logo": "foxandfoxx-com.png"
 }

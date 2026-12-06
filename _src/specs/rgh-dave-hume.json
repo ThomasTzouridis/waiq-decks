@@ -4,5 +4,6 @@
  "first_name": "Dave",
  "last_name": "Hume",
  "auto": true,
- "domain": "rghdevelopment.com"
+ "domain": "rghdevelopment.com",
+ "logo": "rghdevelopment-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Eric",
  "last_name": "X.",
  "auto": true,
- "domain": "deluxeton.com"
+ "domain": "deluxeton.com",
+ "logo": "deluxeton-com.png"
 }

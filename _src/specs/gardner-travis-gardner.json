@@ -4,5 +4,6 @@
  "first_name": "Travis",
  "last_name": "Gardner",
  "auto": true,
- "domain": "gardnerbuilt.com"
+ "domain": "gardnerbuilt.com",
+ "logo": "gardnerbuilt-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Billy",
  "last_name": "Houston",
  "auto": true,
- "domain": "billyhoustongroup.com"
+ "domain": "billyhoustongroup.com",
+ "logo": "billyhoustongroup-com.png"
 }

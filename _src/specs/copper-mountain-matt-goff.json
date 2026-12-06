@@ -4,5 +4,6 @@
  "first_name": "Matt",
  "last_name": "Goff",
  "auto": true,
- "domain": "cmeslc.com"
+ "domain": "cmeslc.com",
+ "logo": "cmeslc-com.png"
 }

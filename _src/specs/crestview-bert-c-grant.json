@@ -4,5 +4,6 @@
  "first_name": "Bert C.",
  "last_name": "Grant",
  "auto": true,
- "domain": "crestview.ca"
+ "domain": "crestview.ca",
+ "logo": "crestview-ca.png"
 }

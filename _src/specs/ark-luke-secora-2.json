@@ -4,5 +4,6 @@
  "first_name": "Luke",
  "last_name": "Secora",
  "auto": true,
- "domain": "arkroofer.com"
+ "domain": "arkroofer.com",
+ "logo": "arkroofer-com.png"
 }

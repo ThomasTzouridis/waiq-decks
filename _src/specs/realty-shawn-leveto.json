@@ -4,5 +4,6 @@
  "first_name": "Shawn",
  "last_name": "Leveto",
  "auto": true,
- "domain": "realtycompanies.us"
+ "domain": "realtycompanies.us",
+ "logo": "realtycompanies-us.png"
 }

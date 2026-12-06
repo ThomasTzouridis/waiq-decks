@@ -4,5 +4,6 @@
  "first_name": "Mark",
  "last_name": "Wilson",
  "auto": true,
- "domain": "mvwconstruction.com"
+ "domain": "mvwconstruction.com",
+ "logo": "mvwconstruction-com.png"
 }

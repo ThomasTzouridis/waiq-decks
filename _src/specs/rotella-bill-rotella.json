@@ -4,5 +4,6 @@
  "first_name": "Bill",
  "last_name": "Rotella",
  "auto": true,
- "domain": "rotellagroup.com"
+ "domain": "rotellagroup.com",
+ "logo": "rotellagroup-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Kyle",
  "last_name": "Gilliland",
  "auto": true,
- "domain": "amarx.net"
+ "domain": "amarx.net",
+ "logo": "amarx-net.png"
 }

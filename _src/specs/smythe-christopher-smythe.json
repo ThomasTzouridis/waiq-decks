@@ -4,5 +4,6 @@
  "first_name": "Christopher",
  "last_name": "Smythe",
  "auto": true,
- "domain": "smytheprop.com"
+ "domain": "smytheprop.com",
+ "logo": "smytheprop-com.png"
 }

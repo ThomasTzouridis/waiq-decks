@@ -4,5 +4,6 @@
  "first_name": "Brian",
  "last_name": "Corbett",
  "auto": true,
- "domain": "greenvilleproperty.management"
+ "domain": "greenvilleproperty.management",
+ "logo": "greenvilleproperty-management.png"
 }

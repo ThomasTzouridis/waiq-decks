@@ -4,5 +4,6 @@
  "first_name": "Mitch",
  "last_name": "Bruhn",
  "auto": true,
- "domain": "watsonbruhn.com"
+ "domain": "watsonbruhn.com",
+ "logo": "watsonbruhn-com.png"
 }

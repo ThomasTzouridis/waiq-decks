@@ -4,5 +4,6 @@
  "first_name": "Thomas",
  "last_name": "Liu",
  "auto": true,
- "domain": "homsqr.com"
+ "domain": "homsqr.com",
+ "logo": "homsqr-com.png"
 }

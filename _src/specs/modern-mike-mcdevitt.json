@@ -4,5 +4,6 @@
  "first_name": "Mike",
  "last_name": "McDevitt",
  "auto": true,
- "domain": "mm-ice.com"
+ "domain": "mm-ice.com",
+ "logo": "mm-ice-com.png"
 }

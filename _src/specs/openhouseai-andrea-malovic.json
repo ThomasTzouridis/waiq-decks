@@ -4,5 +4,6 @@
  "first_name": "Andrea",
  "last_name": "Malovic",
  "auto": true,
- "domain": "openhouse.ai"
+ "domain": "openhouse.ai",
+ "logo": "openhouse-ai.png"
 }

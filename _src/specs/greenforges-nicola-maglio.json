@@ -4,5 +4,6 @@
  "first_name": "Nicola",
  "last_name": "Maglio",
  "auto": true,
- "domain": "greenforges.com"
+ "domain": "greenforges.com",
+ "logo": "greenforges-com.png"
 }

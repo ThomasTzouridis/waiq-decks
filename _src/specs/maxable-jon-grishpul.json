@@ -4,5 +4,6 @@
  "first_name": "Jon",
  "last_name": "Grishpul",
  "auto": true,
- "domain": "maxablespace.com"
+ "domain": "maxablespace.com",
+ "logo": "maxablespace-com.png"
 }

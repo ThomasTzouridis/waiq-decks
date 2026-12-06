@@ -4,5 +4,6 @@
  "first_name": "Ralph",
  "last_name": "Borgess",
  "auto": true,
- "domain": "hawkinspect.com"
+ "domain": "hawkinspect.com",
+ "logo": "hawkinspect-com.png"
 }

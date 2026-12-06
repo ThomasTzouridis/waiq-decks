@@ -4,5 +4,6 @@
  "first_name": "Marc",
  "last_name": "Weller",
  "auto": true,
- "domain": "wellerdevelopment.com"
+ "domain": "wellerdevelopment.com",
+ "logo": "wellerdevelopment-com.png"
 }

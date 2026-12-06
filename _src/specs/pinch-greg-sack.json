@@ -4,5 +4,6 @@
  "first_name": "Greg",
  "last_name": "Sack",
  "auto": true,
- "domain": "pinch.cleaning"
+ "domain": "pinch.cleaning",
+ "logo": "pinch-cleaning.png"
 }

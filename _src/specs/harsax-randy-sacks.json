@@ -4,5 +4,6 @@
  "first_name": "Randy",
  "last_name": "Sacks",
  "auto": true,
- "domain": "harsax.com"
+ "domain": "harsax.com",
+ "logo": "harsax-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Tibor",
  "last_name": "Kelemen",
  "auto": true,
- "domain": "kelemencompany.com"
+ "domain": "kelemencompany.com",
+ "logo": "kelemencompany-com.png"
 }

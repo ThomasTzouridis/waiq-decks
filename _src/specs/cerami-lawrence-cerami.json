@@ -4,5 +4,6 @@
  "first_name": "Lawrence",
  "last_name": "Cerami",
  "auto": true,
- "domain": "cerami.net"
+ "domain": "cerami.net",
+ "logo": "cerami-net.png"
 }

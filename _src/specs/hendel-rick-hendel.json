@@ -4,5 +4,6 @@
  "first_name": "Rick",
  "last_name": "Hendel",
  "auto": true,
- "domain": "hendelhomes.com"
+ "domain": "hendelhomes.com",
+ "logo": "hendelhomes-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Paul",
  "last_name": "McWhinnie",
  "auto": true,
- "domain": "ikeelec.com"
+ "domain": "ikeelec.com",
+ "logo": "ikeelec-com.png"
 }

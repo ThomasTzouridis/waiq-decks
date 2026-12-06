@@ -4,5 +4,6 @@
  "first_name": "Frederic",
  "last_name": "Lebel",
  "auto": true,
- "domain": "abmenviro.ca"
+ "domain": "abmenviro.ca",
+ "logo": "abmenviro-ca.png"
 }

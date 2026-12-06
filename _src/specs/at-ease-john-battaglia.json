@@ -4,5 +4,6 @@
  "first_name": "John",
  "last_name": "Battaglia",
  "auto": true,
- "domain": "ateaseinspections.net"
+ "domain": "ateaseinspections.net",
+ "logo": "ateaseinspections-net.png"
 }

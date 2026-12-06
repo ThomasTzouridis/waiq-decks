@@ -4,5 +4,6 @@
  "first_name": "Shawn",
  "last_name": "Worlow",
  "auto": true,
- "domain": "rockforce.com"
+ "domain": "rockforce.com",
+ "logo": "rockforce-com.png"
 }

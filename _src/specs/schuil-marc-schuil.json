@@ -4,5 +4,6 @@
  "first_name": "Marc",
  "last_name": "Schuil",
  "auto": true,
- "domain": "schuil.com"
+ "domain": "schuil.com",
+ "logo": "schuil-com.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Peter",
  "last_name": "Jonak",
  "auto": true,
- "domain": "spirebuilders.com"
+ "domain": "spirebuilders.com",
+ "logo": "spirebuilders-com.png"
 }

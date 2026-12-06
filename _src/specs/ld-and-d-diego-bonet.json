@@ -4,5 +4,6 @@
  "first_name": "Diego",
  "last_name": "Bonet",
  "auto": true,
- "domain": "ldnd.com"
+ "domain": "ldnd.com",
+ "logo": "ldnd-com.png"
 }

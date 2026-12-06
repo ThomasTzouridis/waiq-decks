@@ -4,5 +4,6 @@
  "first_name": "John",
  "last_name": "Ziegler",
  "auto": true,
- "domain": "stonebridge-roofing.com"
+ "domain": "stonebridge-roofing.com",
+ "logo": "stonebridge-roofing-com.png"
 }

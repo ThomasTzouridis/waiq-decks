@@ -4,5 +4,6 @@
  "first_name": "Michael",
  "last_name": "Beyda",
  "auto": true,
- "domain": "benchmarknyc.com"
+ "domain": "benchmarknyc.com",
+ "logo": "benchmarknyc-com.png"
 }

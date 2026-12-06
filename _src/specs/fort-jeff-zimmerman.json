@@ -4,5 +4,6 @@
  "first_name": "Jeff",
  "last_name": "Zimmerman",
  "auto": true,
- "domain": "fortandhome.com"
+ "domain": "fortandhome.com",
+ "logo": "fortandhome-com.png"
 }

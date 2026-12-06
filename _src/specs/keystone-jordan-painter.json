@@ -4,5 +4,6 @@
  "first_name": "Jordan",
  "last_name": "Painter",
  "auto": true,
- "domain": "keystonehg.com"
+ "domain": "keystonehg.com",
+ "logo": "keystonehg-com.png"
 }

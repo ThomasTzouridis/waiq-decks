@@ -4,5 +4,6 @@
  "first_name": "Kevin",
  "last_name": "Steed",
  "auto": true,
- "domain": "krselectric.net"
+ "domain": "krselectric.net",
+ "logo": "krselectric-net.png"
 }

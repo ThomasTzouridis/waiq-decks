@@ -4,5 +4,6 @@
  "first_name": "Joe",
  "last_name": "Betancourt",
  "auto": true,
- "domain": "betrealty.com"
+ "domain": "betrealty.com",
+ "logo": "betrealty-com.png"
 }

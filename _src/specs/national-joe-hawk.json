@@ -4,5 +4,6 @@
  "first_name": "Joe",
  "last_name": "Hawk",
  "auto": true,
- "domain": "nationalhomebuild.com"
+ "domain": "nationalhomebuild.com",
+ "logo": "nationalhomebuild-com.png"
 }

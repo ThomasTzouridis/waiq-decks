@@ -4,5 +4,6 @@
  "first_name": "Jon",
  "last_name": "Nix",
  "auto": true,
- "domain": "chnix.com"
+ "domain": "chnix.com",
+ "logo": "chnix-com.png"
 }

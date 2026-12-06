@@ -4,5 +4,6 @@
  "first_name": "Jill",
  "last_name": "Norwood",
  "auto": true,
- "domain": "mcdco.com"
+ "domain": "mcdco.com",
+ "logo": "mcdco-com.png"
 }

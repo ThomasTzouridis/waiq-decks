@@ -4,5 +4,6 @@
  "first_name": "Greg",
  "last_name": "Flowers",
  "auto": true,
- "domain": "authenticproperties.com"
+ "domain": "authenticproperties.com",
+ "logo": "authenticproperties-com.png"
 }

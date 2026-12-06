@@ -4,5 +4,6 @@
  "first_name": "Doug",
  "last_name": "Fath",
  "auto": true,
- "domain": "spruce-builders.com"
+ "domain": "spruce-builders.com",
+ "logo": "spruce-builders-com.png"
 }

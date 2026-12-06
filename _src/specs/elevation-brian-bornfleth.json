@@ -4,5 +4,6 @@
  "first_name": "Brian",
  "last_name": "Bornfleth",
  "auto": true,
- "domain": "epmbend.com"
+ "domain": "epmbend.com",
+ "logo": "epmbend-com.png"
 }

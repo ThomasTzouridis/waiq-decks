@@ -4,5 +4,6 @@
  "first_name": "Ben",
  "last_name": "Raps",
  "auto": true,
- "domain": "tauruscommercial.ca"
+ "domain": "tauruscommercial.ca",
+ "logo": "tauruscommercial-ca.png"
 }

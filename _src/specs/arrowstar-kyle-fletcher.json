@@ -4,5 +4,6 @@
  "first_name": "Kyle",
  "last_name": "Fletcher",
  "auto": true,
- "domain": "arrowstargroup.com"
+ "domain": "arrowstargroup.com",
+ "logo": "arrowstargroup-com.png"
 }

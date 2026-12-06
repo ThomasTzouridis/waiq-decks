@@ -4,5 +4,6 @@
  "first_name": "Yuri",
  "last_name": "Morgun",
  "auto": true,
- "domain": "eurohouse.ca"
+ "domain": "eurohouse.ca",
+ "logo": "eurohouse-ca.png"
 }

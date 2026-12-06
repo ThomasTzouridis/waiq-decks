@@ -4,5 +4,6 @@
  "first_name": "Jed",
  "last_name": "Rollins",
  "auto": true,
- "domain": "blackardco.com"
+ "domain": "blackardco.com",
+ "logo": "blackardco-com.png"
 }

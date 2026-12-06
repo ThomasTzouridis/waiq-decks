@@ -4,5 +4,6 @@
  "first_name": "Shana",
  "last_name": "Malinsky",
  "auto": true,
- "domain": "redrover.ca"
+ "domain": "redrover.ca",
+ "logo": "redrover-ca.png"
 }

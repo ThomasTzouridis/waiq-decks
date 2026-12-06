@@ -4,5 +4,6 @@
  "first_name": "John",
  "last_name": "O'Callaghan",
  "auto": true,
- "domain": "andpi.org"
+ "domain": "andpi.org",
+ "logo": "andpi-org.png"
 }

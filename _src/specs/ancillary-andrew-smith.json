@@ -4,5 +4,6 @@
  "first_name": "Andrew",
  "last_name": "Smith",
  "auto": true,
- "domain": "asmadvantage.com"
+ "domain": "asmadvantage.com",
+ "logo": "asmadvantage-com.png"
 }

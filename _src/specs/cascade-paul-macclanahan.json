@@ -4,5 +4,6 @@
  "first_name": "Paul",
  "last_name": "MacClanahan",
  "auto": true,
- "domain": "cascadecivilcorp.com"
+ "domain": "cascadecivilcorp.com",
+ "logo": "cascadecivilcorp-com.png"
 }

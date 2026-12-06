@@ -4,5 +4,6 @@
  "first_name": "Alex",
  "last_name": "Langerman",
  "auto": true,
- "domain": "coldsummit.com"
+ "domain": "coldsummit.com",
+ "logo": "coldsummit-com.png"
 }

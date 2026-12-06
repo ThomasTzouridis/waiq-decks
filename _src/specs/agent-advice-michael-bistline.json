@@ -4,5 +4,6 @@
  "first_name": "Michael",
  "last_name": "Bistline",
  "auto": true,
- "domain": "agentadvice.com"
+ "domain": "agentadvice.com",
+ "logo": "agentadvice-com.png"
 }

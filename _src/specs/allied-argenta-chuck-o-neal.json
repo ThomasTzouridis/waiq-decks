@@ -4,5 +4,6 @@
  "first_name": "Chuck",
  "last_name": "O'Neal",
  "auto": true,
- "domain": "alliedargenta.com"
+ "domain": "alliedargenta.com",
+ "logo": "alliedargenta-com.png"
 }

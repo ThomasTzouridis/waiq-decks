@@ -4,5 +4,6 @@
  "first_name": "Jim",
  "last_name": "Kozlowski",
  "auto": true,
- "domain": "halohomes.ca"
+ "domain": "halohomes.ca",
+ "logo": "halohomes-ca.png"
 }

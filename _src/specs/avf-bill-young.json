@@ -4,5 +4,6 @@
  "first_name": "Bill",
  "last_name": "Young",
  "auto": true,
- "domain": "avfsys.com"
+ "domain": "avfsys.com",
+ "logo": "avfsys-com.png"
 }

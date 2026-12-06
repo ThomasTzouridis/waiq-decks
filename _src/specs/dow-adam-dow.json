@@ -4,5 +4,6 @@
  "first_name": "Adam",
  "last_name": "Dow",
  "auto": true,
- "domain": "adamdow.com"
+ "domain": "adamdow.com",
+ "logo": "adamdow-com.png"
 }

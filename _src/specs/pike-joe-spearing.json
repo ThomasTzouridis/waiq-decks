@@ -4,5 +4,6 @@
  "first_name": "Joe",
  "last_name": "Spearing",
  "auto": true,
- "domain": "pikeawning.com"
+ "domain": "pikeawning.com",
+ "logo": "pikeawning-com.png"
 }

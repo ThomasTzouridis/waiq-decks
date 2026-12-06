@@ -4,5 +4,6 @@
  "first_name": "Alvin",
  "last_name": "Taveras",
  "auto": true,
- "domain": "build2rent.com"
+ "domain": "build2rent.com",
+ "logo": "build2rent-com.png"
 }

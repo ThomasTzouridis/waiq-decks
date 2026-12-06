@@ -4,5 +4,6 @@
  "first_name": "Alan",
  "last_name": "Perlis",
  "auto": true,
- "domain": "k-cap.com"
+ "domain": "k-cap.com",
+ "logo": "k-cap-com.png"
 }

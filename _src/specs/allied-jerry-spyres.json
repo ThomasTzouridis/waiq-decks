@@ -4,5 +4,6 @@
  "first_name": "Jerry",
  "last_name": "Spyres",
  "auto": true,
- "domain": "alliedtank.net"
+ "domain": "alliedtank.net",
+ "logo": "alliedtank-net.png"
 }

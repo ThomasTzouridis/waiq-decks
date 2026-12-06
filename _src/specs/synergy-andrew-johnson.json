@@ -4,5 +4,6 @@
  "first_name": "Andrew",
  "last_name": "Johnson",
  "auto": true,
- "domain": "syncongroup.com"
+ "domain": "syncongroup.com",
+ "logo": "syncongroup-com.png"
 }

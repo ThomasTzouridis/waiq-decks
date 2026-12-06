@@ -4,5 +4,6 @@
  "first_name": "Tim",
  "last_name": "Kennady",
  "auto": true,
- "domain": "xrqcorp.com"
+ "domain": "xrqcorp.com",
+ "logo": "xrqcorp-com.png"
 }

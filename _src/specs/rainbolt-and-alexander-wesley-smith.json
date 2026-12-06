@@ -4,5 +4,6 @@
  "first_name": "Wesley",
  "last_name": "Smith",
  "auto": true,
- "domain": "raproptax.com"
+ "domain": "raproptax.com",
+ "logo": "raproptax-com.png"
 }

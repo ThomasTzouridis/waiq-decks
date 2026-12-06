@@ -4,5 +4,6 @@
  "first_name": "Justin",
  "last_name": "Poor",
  "auto": true,
- "domain": "cinw.com"
+ "domain": "cinw.com",
+ "logo": "cinw-com.png"
 }

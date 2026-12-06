@@ -4,5 +4,6 @@
  "first_name": "James",
  "last_name": "Cook",
  "auto": true,
- "domain": "yaleadvisors.com"
+ "domain": "yaleadvisors.com",
+ "logo": "yaleadvisors-com.png"
 }

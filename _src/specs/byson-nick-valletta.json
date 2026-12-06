@@ -4,5 +4,6 @@
  "first_name": "Nick",
  "last_name": "Valletta",
  "auto": true,
- "domain": "byson.io"
+ "domain": "byson.io",
+ "logo": "byson-io.png"
 }

@@ -4,5 +4,6 @@
  "first_name": "Danny",
  "last_name": "Hardeman",
  "auto": true,
- "domain": "dallasproperty.management"
+ "domain": "dallasproperty.management",
+ "logo": "dallasproperty-management.png"
 }

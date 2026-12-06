@@ -4,5 +4,6 @@
  "first_name": "Scott",
  "last_name": "Smithee",
  "auto": true,
- "domain": "thecityrebar.com"
+ "domain": "thecityrebar.com",
+ "logo": "thecityrebar-com.png"
 }
