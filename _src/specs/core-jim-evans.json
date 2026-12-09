@@ -1,9 +1,9 @@
 {
  "slug": "core-jim-evans",
- "company": "Core",
+ "company": "CORE",
  "first_name": "Jim",
  "last_name": "Evans",
- "auto": true,
+ "auto": false,
  "domain": "coretn.com",
  "logo": "coretn-com.png"
 }

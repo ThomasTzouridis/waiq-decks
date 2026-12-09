@@ -1,9 +1,9 @@
 {
  "slug": "giant-daniel-kroft",
- "company": "Giant",
+ "company": "Giant Containers",
  "first_name": "Daniel",
  "last_name": "Kroft",
- "auto": true,
+ "auto": false,
  "domain": "giantcontainers.com",
  "logo": "giantcontainers-com.png"
 }

@@ -1,8 +1,8 @@
 {
  "slug": "mcintyre-dallas-mcintyre",
- "company": "Mcintyre",
+ "company": "McIntyre",
  "first_name": "Dallas",
  "last_name": "McIntyre",
- "auto": true,
+ "auto": false,
  "domain": "mcintyrecrane.ca"
 }

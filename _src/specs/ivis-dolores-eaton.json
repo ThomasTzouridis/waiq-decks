@@ -1,9 +1,9 @@
 {
  "slug": "ivis-dolores-eaton",
- "company": "Ivis",
+ "company": "IVIS",
  "first_name": "Dolores",
  "last_name": "Eaton",
- "auto": true,
+ "auto": false,
  "domain": "ivisinc.com",
  "logo": "ivisinc-com.png"
 }

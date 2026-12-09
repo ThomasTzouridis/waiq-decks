@@ -1,9 +1,9 @@
 {
  "slug": "special-hugh-garvey",
- "company": "Special",
+ "company": "Special Properties",
  "first_name": "Hugh",
  "last_name": "Garvey",
- "auto": true,
+ "auto": false,
  "domain": "specialproperties.com",
  "logo": "specialproperties-com.png"
 }

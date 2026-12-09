@@ -1,9 +1,9 @@
 {
  "slug": "tradesmen-jason-foster",
- "company": "Tradesmen",
+ "company": "Tradesmen Construction",
  "first_name": "Jason",
  "last_name": "Foster",
- "auto": true,
+ "auto": false,
  "domain": "tradesmenconstruction.com",
  "logo": "tradesmenconstruction-com.png"
 }

@@ -1,9 +1,9 @@
 {
  "slug": "fort-jeff-zimmerman",
- "company": "Fort",
+ "company": "Fort and Home",
  "first_name": "Jeff",
  "last_name": "Zimmerman",
- "auto": true,
+ "auto": false,
  "domain": "fortandhome.com",
  "logo": "fortandhome-com.png"
 }

@@ -1,9 +1,9 @@
 {
  "slug": "compass-austin-williams",
- "company": "Compass",
+ "company": "Compass Ventures",
  "first_name": "Austin",
  "last_name": "Williams",
- "auto": true,
+ "auto": false,
  "domain": "compassventures.net",
  "logo": "compassventures-net.png"
 }

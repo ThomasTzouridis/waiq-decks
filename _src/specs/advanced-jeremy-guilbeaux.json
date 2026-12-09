@@ -1,9 +1,9 @@
 {
  "slug": "advanced-jeremy-guilbeaux",
- "company": "Advanced",
+ "company": "Advanced Home",
  "first_name": "Jeremy",
  "last_name": "Guilbeaux",
- "auto": true,
+ "auto": false,
  "domain": "advhi.com",
  "logo": "advhi-com.png"
 }

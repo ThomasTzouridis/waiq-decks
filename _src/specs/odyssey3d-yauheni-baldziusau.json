@@ -1,9 +1,9 @@
 {
  "slug": "odyssey3d-yauheni-baldziusau",
- "company": "Odyssey3d",
+ "company": "Odyssey3D",
  "first_name": "Yauheni",
  "last_name": "Baldziusau",
- "auto": true,
+ "auto": false,
  "domain": "odyssey3d.ca",
  "logo": "odyssey3d-ca.png"
 }

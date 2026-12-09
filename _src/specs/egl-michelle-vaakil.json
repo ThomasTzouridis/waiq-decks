@@ -1,9 +1,9 @@
 {
  "slug": "egl-michelle-vaakil",
- "company": "Egl",
+ "company": "EGL",
  "first_name": "Michelle",
  "last_name": "Vaakil",
- "auto": true,
+ "auto": false,
  "domain": "eglproperties.com",
  "logo": "eglproperties-com.png"
 }

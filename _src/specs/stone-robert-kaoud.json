@@ -1,9 +1,9 @@
 {
  "slug": "stone-robert-kaoud",
- "company": "Stone",
+ "company": "Las Vegas Stone",
  "first_name": "Robert",
  "last_name": "Kaoud",
- "auto": true,
+ "auto": false,
  "domain": "lasvegasstone.com",
  "logo": "lasvegasstone-com.png"
 }

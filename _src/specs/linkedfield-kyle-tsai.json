@@ -1,9 +1,9 @@
 {
  "slug": "linkedfield-kyle-tsai",
- "company": "Linkedfield",
+ "company": "LinkedField",
  "first_name": "Kyle",
  "last_name": "Tsai",
- "auto": true,
+ "auto": false,
  "domain": "linkedfield.com",
  "logo": "linkedfield-com.png"
 }

@@ -1,9 +1,9 @@
 {
  "slug": "surfacing-andy-bedford",
- "company": "Surfacing",
+ "company": "Surfacing Solutions",
  "first_name": "Andy",
  "last_name": "Bedford",
- "auto": true,
+ "auto": false,
  "domain": "surfacingsolutionsinc.com",
  "logo": "surfacingsolutionsinc-com.png"
 }

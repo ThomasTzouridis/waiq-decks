@@ -1,9 +1,9 @@
 {
  "slug": "propzap-rahim-damji",
- "company": "Propzap",
+ "company": "PropZap",
  "first_name": "Rahim",
  "last_name": "Damji",
- "auto": true,
+ "auto": false,
  "domain": "propzap.org",
  "logo": "propzap-org.png"
 }

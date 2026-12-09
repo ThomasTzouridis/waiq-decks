@@ -1,8 +1,8 @@
 {
  "slug": "meta-bruno-benevides",
- "company": "Meta",
+ "company": "META",
  "first_name": "Bruno",
  "last_name": "Benevides",
- "auto": true,
+ "auto": false,
  "domain": "metadevelopment.us"
 }

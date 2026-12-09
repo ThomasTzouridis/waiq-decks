@@ -1,9 +1,9 @@
 {
  "slug": "elite-matt-fournier",
- "company": "Elite",
+ "company": "Elite Construction",
  "first_name": "Matt",
  "last_name": "Fournier",
- "auto": true,
+ "auto": false,
  "domain": "eliteconstructiondesign.net",
  "logo": "eliteconstructiondesign-net.png"
 }

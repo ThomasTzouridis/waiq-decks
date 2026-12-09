@@ -1,9 +1,9 @@
 {
  "slug": "avf-bill-young",
- "company": "Avf",
+ "company": "AVF",
  "first_name": "Bill",
  "last_name": "Young",
- "auto": true,
+ "auto": false,
  "domain": "avfsys.com",
  "logo": "avfsys-com.png"
 }

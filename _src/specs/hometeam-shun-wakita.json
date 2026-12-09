@@ -1,9 +1,9 @@
 {
  "slug": "hometeam-shun-wakita",
- "company": "Hometeam",
+ "company": "HomeTeam",
  "first_name": "Shun",
  "last_name": "Wakita",
- "auto": true,
+ "auto": false,
  "domain": "hometeampm.com",
  "logo": "hometeampm-com.png"
 }

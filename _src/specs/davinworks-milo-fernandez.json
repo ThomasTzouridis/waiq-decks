@@ -1,9 +1,9 @@
 {
  "slug": "davinworks-milo-fernandez",
- "company": "Davinworks",
+ "company": "DavinWorks",
  "first_name": "Milo",
  "last_name": "Fernandez",
- "auto": true,
+ "auto": false,
  "domain": "davinworks.com",
  "logo": "davinworks-com.png"
 }

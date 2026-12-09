@@ -1,9 +1,9 @@
 {
  "slug": "rh-radiant-lubo-hodek-founder-and-ceo",
- "company": "Rh Radiant",
+ "company": "RH Radiant",
  "first_name": "Lubo",
  "last_name": "Hodek - Founder and CEO",
- "auto": true,
+ "auto": false,
  "domain": "radianthome.ca",
  "logo": "radianthome-ca.png"
 }

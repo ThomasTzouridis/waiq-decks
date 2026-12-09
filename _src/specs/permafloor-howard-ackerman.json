@@ -1,8 +1,8 @@
 {
  "slug": "permafloor-howard-ackerman",
- "company": "Permafloor",
+ "company": "PermaFloor",
  "first_name": "Howard",
  "last_name": "Ackerman",
- "auto": true,
+ "auto": false,
  "domain": "permafloor.com"
 }

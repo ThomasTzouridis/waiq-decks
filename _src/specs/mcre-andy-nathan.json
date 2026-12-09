@@ -1,9 +1,9 @@
 {
  "slug": "mcre-andy-nathan",
- "company": "Mcre",
+ "company": "MCRE",
  "first_name": "Andy",
  "last_name": "Nathan",
- "auto": true,
+ "auto": false,
  "domain": "mcrepartners.com",
  "logo": "mcrepartners-com.png"
 }

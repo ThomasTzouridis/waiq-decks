@@ -1,9 +1,9 @@
 {
  "slug": "capital-brent-ryerson",
- "company": "Capital",
+ "company": "Capital Property Group",
  "first_name": "Brent",
  "last_name": "Ryerson",
- "auto": true,
+ "auto": false,
  "domain": "capitalpropgroup.com",
  "logo": "capitalpropgroup-com.png"
 }

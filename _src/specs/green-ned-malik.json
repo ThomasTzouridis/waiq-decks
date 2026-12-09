@@ -1,9 +1,9 @@
 {
  "slug": "green-ned-malik",
- "company": "Green",
+ "company": "Green Building Group",
  "first_name": "Ned",
  "last_name": "Malik",
- "auto": true,
+ "auto": false,
  "domain": "greenbuildinggroup.com",
  "logo": "greenbuildinggroup-com.png"
 }

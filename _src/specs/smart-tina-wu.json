@@ -1,9 +1,9 @@
 {
  "slug": "smart-tina-wu",
- "company": "Smart",
+ "company": "Smart Renovations",
  "first_name": "Tina",
  "last_name": "Wu",
- "auto": true,
+ "auto": false,
  "domain": "smartreno4u.ca",
  "logo": "smartreno4u-ca.png"
 }

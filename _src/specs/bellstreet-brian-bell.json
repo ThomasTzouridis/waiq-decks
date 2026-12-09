@@ -1,9 +1,9 @@
 {
  "slug": "bellstreet-brian-bell",
- "company": "Bellstreet",
+ "company": "BellStreet",
  "first_name": "Brian",
  "last_name": "Bell",
- "auto": true,
+ "auto": false,
  "domain": "bellstreet.com",
  "logo": "bellstreet-com.png"
 }

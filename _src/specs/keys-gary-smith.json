@@ -1,8 +1,8 @@
 {
  "slug": "keys-gary-smith",
- "company": "Keys",
+ "company": "Keys Commercial",
  "first_name": "Gary",
  "last_name": "Smith",
- "auto": true,
+ "auto": false,
  "domain": "keys-commercial.com"
 }

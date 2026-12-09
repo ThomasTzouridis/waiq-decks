@@ -1,9 +1,9 @@
 {
  "slug": "htr-tom-fernandes",
- "company": "Htr",
+ "company": "HTR",
  "first_name": "Tom",
  "last_name": "Fernandes",
- "auto": true,
+ "auto": false,
  "domain": "htrconstruction.com",
  "logo": "htrconstruction-com.png"
 }

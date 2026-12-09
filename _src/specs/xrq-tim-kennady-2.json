@@ -1,9 +1,9 @@
 {
  "slug": "xrq-tim-kennady-2",
- "company": "Xrq",
+ "company": "XrQ",
  "first_name": "Tim",
  "last_name": "Kennady",
- "auto": true,
+ "auto": false,
  "domain": "xrqcorp.com",
  "logo": "xrqcorp-com.png"
 }

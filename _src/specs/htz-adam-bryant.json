@@ -1,9 +1,9 @@
 {
  "slug": "htz-adam-bryant",
- "company": "Htz",
+ "company": "HTZ",
  "first_name": "Adam",
  "last_name": "Bryant",
- "auto": true,
+ "auto": false,
  "domain": "htzdesignbuild.com",
  "logo": "htzdesignbuild-com.png"
 }

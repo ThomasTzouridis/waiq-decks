@@ -1,9 +1,9 @@
 {
  "slug": "flat-rate-tom-moulding",
- "company": "Flat Rate",
+ "company": "Flat Rate Realty",
  "first_name": "Tom",
  "last_name": "Moulding",
- "auto": true,
+ "auto": false,
  "domain": "flatraterealty.com",
  "logo": "flatraterealty-com.png"
 }

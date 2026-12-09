@@ -1,9 +1,9 @@
 {
  "slug": "ulfbuilt-ulf-lindroth",
- "company": "Ulfbuilt",
+ "company": "UlfBuilt",
  "first_name": "Ulf",
  "last_name": "Lindroth",
- "auto": true,
+ "auto": false,
  "domain": "ulfbuilt.com",
  "logo": "ulfbuilt-com.png"
 }

@@ -1,9 +1,9 @@
 {
  "slug": "coastal-sarah-klotzbach",
- "company": "Coastal",
+ "company": "Coastal Brokerage",
  "first_name": "Sarah",
  "last_name": "Klotzbach",
- "auto": true,
+ "auto": false,
  "domain": "coastal-brokerage.com",
  "logo": "coastal-brokerage-com.png"
 }

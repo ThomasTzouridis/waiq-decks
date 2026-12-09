@@ -1,8 +1,8 @@
 {
  "slug": "ph-lauren-callaway",
- "company": "Ph",
+ "company": "PH",
  "first_name": "Lauren",
  "last_name": "Callaway",
- "auto": true,
+ "auto": false,
  "domain": "phrealty.org"
 }

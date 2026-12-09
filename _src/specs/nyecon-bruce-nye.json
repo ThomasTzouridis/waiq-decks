@@ -1,9 +1,9 @@
 {
  "slug": "nyecon-bruce-nye",
- "company": "Nyecon",
+ "company": "NYECON",
  "first_name": "Bruce",
  "last_name": "Nye",
- "auto": true,
+ "auto": false,
  "domain": "nyeconinc.com",
  "logo": "nyeconinc-com.png"
 }

@@ -1,9 +1,9 @@
 {
  "slug": "rgs-tim-brown",
- "company": "Rgs",
+ "company": "RGS",
  "first_name": "Tim",
  "last_name": "Brown",
- "auto": true,
+ "auto": false,
  "domain": "rgsutahsiding.com",
  "logo": "rgsutahsiding-com.png"
 }

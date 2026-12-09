@@ -1,9 +1,9 @@
 {
  "slug": "debianchi-samantha-laviola",
- "company": "Debianchi",
+ "company": "DeBianchi",
  "first_name": "Samantha",
  "last_name": "LaViola",
- "auto": true,
+ "auto": false,
  "domain": "debianchi.com",
  "logo": "debianchi-com.png"
 }

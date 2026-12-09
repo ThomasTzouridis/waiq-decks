@@ -1,9 +1,9 @@
 {
  "slug": "tre-paul-qualls-2",
- "company": "Tre",
+ "company": "TRE",
  "first_name": "Paul",
  "last_name": "Qualls",
- "auto": true,
+ "auto": false,
  "domain": "treconst.com",
  "logo": "treconst-com.png"
 }

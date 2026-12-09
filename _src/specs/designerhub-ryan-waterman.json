@@ -1,8 +1,8 @@
 {
  "slug": "designerhub-ryan-waterman",
- "company": "Designerhub",
+ "company": "DesignerHub",
  "first_name": "Ryan",
  "last_name": "Waterman",
- "auto": true,
+ "auto": false,
  "domain": "designerhub.com"
 }

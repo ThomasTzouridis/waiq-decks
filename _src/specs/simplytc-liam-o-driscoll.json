@@ -1,9 +1,9 @@
 {
  "slug": "simplytc-liam-o-driscoll",
- "company": "Simplytc",
+ "company": "SimplyTC",
  "first_name": "Liam",
  "last_name": "O'Driscoll",
- "auto": true,
+ "auto": false,
  "domain": "simplytc.com",
  "logo": "simplytc-com.png"
 }

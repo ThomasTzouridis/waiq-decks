@@ -1,8 +1,8 @@
 {
  "slug": "jh-john-doorn-2",
- "company": "Jh",
+ "company": "JH",
  "first_name": "John",
  "last_name": "Doorn",
- "auto": true,
+ "auto": false,
  "domain": "wearejhr.com"
 }

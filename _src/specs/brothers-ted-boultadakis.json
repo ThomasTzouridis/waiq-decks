@@ -1,9 +1,9 @@
 {
  "slug": "brothers-ted-boultadakis",
- "company": "Brothers",
+ "company": "Brothers Aluminum",
  "first_name": "Ted",
  "last_name": "Boultadakis",
- "auto": true,
+ "auto": false,
  "domain": "brothersaluminum.com",
  "logo": "brothersaluminum-com.png"
 }

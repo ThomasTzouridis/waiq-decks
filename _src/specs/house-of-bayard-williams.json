@@ -1,9 +1,9 @@
 {
  "slug": "house-of-bayard-williams",
- "company": "House Of",
+ "company": "House of Real Estate",
  "first_name": "Bayard",
  "last_name": "Williams",
- "auto": true,
+ "auto": false,
  "domain": "houseofrealestatede.com",
  "logo": "houseofrealestatede-com.png"
 }

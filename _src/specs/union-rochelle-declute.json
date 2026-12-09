@@ -1,9 +1,9 @@
 {
  "slug": "union-rochelle-declute",
- "company": "Union",
+ "company": "Union Realty",
  "first_name": "Rochelle",
  "last_name": "DeClute",
- "auto": true,
+ "auto": false,
  "domain": "unionrealty.ca",
  "logo": "unionrealty-ca.png"
 }

@@ -1,9 +1,9 @@
 {
  "slug": "elevation-owais-khanani",
- "company": "Elevation",
+ "company": "Elevation Development",
  "first_name": "Owais",
  "last_name": "Khanani",
- "auto": true,
+ "auto": false,
  "domain": "elevationdev.com",
  "logo": "elevationdev-com.png"
 }

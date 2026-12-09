@@ -1,9 +1,9 @@
 {
  "slug": "mccaw-kyle-mccaw",
- "company": "Mccaw",
+ "company": "McCaw",
  "first_name": "Kyle",
  "last_name": "McCaw",
- "auto": true,
+ "auto": false,
  "domain": "mccawpropertymanagement.com",
  "logo": "mccawpropertymanagement-com.png"
 }

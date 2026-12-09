@@ -1,8 +1,8 @@
 {
  "slug": "rig-james-curtis",
- "company": "Rig",
+ "company": "RIG",
  "first_name": "James",
  "last_name": "Curtis",
- "auto": true,
+ "auto": false,
  "domain": "rigroofing.com"
 }

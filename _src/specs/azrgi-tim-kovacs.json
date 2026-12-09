@@ -1,9 +1,9 @@
 {
  "slug": "azrgi-tim-kovacs",
- "company": "Azrgi",
+ "company": "AZRGI",
  "first_name": "Tim",
  "last_name": "Kovacs",
- "auto": true,
+ "auto": false,
  "domain": "azraingutters.com",
  "logo": "azraingutters-com.png"
 }

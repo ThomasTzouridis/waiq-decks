@@ -1,8 +1,8 @@
 {
  "slug": "core-dr-thomas-perkins",
- "company": "Core",
+ "company": "Core Development",
  "first_name": "Dr.  Thomas",
  "last_name": "Perkins",
- "auto": true,
+ "auto": false,
  "domain": "coredevelopment.ca"
 }

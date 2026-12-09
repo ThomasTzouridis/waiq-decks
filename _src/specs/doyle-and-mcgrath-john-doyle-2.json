@@ -1,9 +1,9 @@
 {
  "slug": "doyle-and-mcgrath-john-doyle-2",
- "company": "Doyle & Mcgrath",
+ "company": "Doyle & McGrath",
  "first_name": "John",
  "last_name": "Doyle",
- "auto": true,
+ "auto": false,
  "domain": "doylemcgrath.com",
  "logo": "doylemcgrath-com.png"
 }

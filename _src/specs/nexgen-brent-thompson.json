@@ -1,9 +1,9 @@
 {
  "slug": "nexgen-brent-thompson",
- "company": "Nexgen",
+ "company": "NexGen",
  "first_name": "Brent",
  "last_name": "Thompson",
- "auto": true,
+ "auto": false,
  "domain": "nexgencrane.com",
  "logo": "nexgencrane-com.png"
 }

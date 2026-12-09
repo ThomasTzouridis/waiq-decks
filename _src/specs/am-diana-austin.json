@@ -1,9 +1,9 @@
 {
  "slug": "am-diana-austin",
- "company": "AM",
+ "company": "AM Realty",
  "first_name": "Diana",
  "last_name": "Austin",
- "auto": true,
+ "auto": false,
  "domain": "amcharlotte.com",
  "logo": "amcharlotte-com.png"
 }

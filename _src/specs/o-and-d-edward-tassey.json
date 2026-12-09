@@ -1,9 +1,9 @@
 {
  "slug": "o-and-d-edward-tassey",
- "company": "O&d",
+ "company": "O&D",
  "first_name": "Edward",
  "last_name": "Tassey",
- "auto": true,
+ "auto": false,
  "domain": "ondbuilders.com",
  "logo": "ondbuilders-com.png"
 }

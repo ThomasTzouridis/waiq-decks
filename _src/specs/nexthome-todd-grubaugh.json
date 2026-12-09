@@ -1,8 +1,8 @@
 {
  "slug": "nexthome-todd-grubaugh",
- "company": "Nexthome",
+ "company": "NextHome",
  "first_name": "Todd",
  "last_name": "Grubaugh",
- "auto": true,
+ "auto": false,
  "domain": "nexthomemusiccity.com"
 }

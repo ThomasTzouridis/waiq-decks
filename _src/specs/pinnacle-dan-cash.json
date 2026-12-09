@@ -1,9 +1,9 @@
 {
  "slug": "pinnacle-dan-cash",
- "company": "Pinnacle",
+ "company": "Pinnacle Real Estate",
  "first_name": "Dan",
  "last_name": "Cash",
- "auto": true,
+ "auto": false,
  "domain": "pinnacleresales.com",
  "logo": "pinnacleresales-com.png"
 }

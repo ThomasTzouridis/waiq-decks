@@ -1,9 +1,9 @@
 {
  "slug": "global-amit-datwani",
- "company": "Global",
+ "company": "Global Consulting Organization",
  "first_name": "Amit",
  "last_name": "Datwani",
- "auto": true,
+ "auto": false,
  "domain": "globalconsultingorganization.com",
  "logo": "globalconsultingorganization-com.png"
 }

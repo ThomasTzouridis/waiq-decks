@@ -1,9 +1,9 @@
 {
  "slug": "conrock-niall-murray",
- "company": "Conrock",
+ "company": "ConRock",
  "first_name": "Niall",
  "last_name": "Murray",
- "auto": true,
+ "auto": false,
  "domain": "conrockco.com",
  "logo": "conrockco-com.png"
 }

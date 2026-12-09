@@ -1,8 +1,8 @@
 {
  "slug": "nse-joe-mauceri",
- "company": "Nse",
+ "company": "NSE",
  "first_name": "Joe",
  "last_name": "Mauceri",
- "auto": true,
+ "auto": false,
  "domain": "nsewindows.com"
 }

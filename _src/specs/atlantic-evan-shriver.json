@@ -1,9 +1,9 @@
 {
  "slug": "atlantic-evan-shriver",
- "company": "Atlantic",
+ "company": "Atlantic Constructors",
  "first_name": "Evan",
  "last_name": "Shriver",
- "auto": true,
+ "auto": false,
  "domain": "atlanticpiping.com",
  "logo": "atlanticpiping-com.png"
 }

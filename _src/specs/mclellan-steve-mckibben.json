@@ -1,8 +1,8 @@
 {
  "slug": "mclellan-steve-mckibben",
- "company": "Mclellan",
+ "company": "McLellan",
  "first_name": "Steve",
  "last_name": "McKibben",
- "auto": true,
+ "auto": false,
  "domain": "mclellancompany.com"
 }

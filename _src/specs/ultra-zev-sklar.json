@@ -1,9 +1,9 @@
 {
  "slug": "ultra-zev-sklar",
- "company": "Ultra",
+ "company": "Ultra Investment Group",
  "first_name": "Zev",
  "last_name": "Sklar",
- "auto": true,
+ "auto": false,
  "domain": "ultrainvestmentgroup.com",
  "logo": "ultrainvestmentgroup-com.png"
 }

@@ -1,9 +1,9 @@
 {
  "slug": "list-meredith-fogle",
- "company": "List",
+ "company": "List Realty",
  "first_name": "Meredith",
  "last_name": "Fogle",
- "auto": true,
+ "auto": false,
  "domain": "thelistrealty.com",
  "logo": "thelistrealty-com.png"
 }

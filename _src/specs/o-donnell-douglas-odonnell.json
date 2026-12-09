@@ -1,9 +1,9 @@
 {
  "slug": "o-donnell-douglas-odonnell",
- "company": "O'donnell",
+ "company": "O'Donnell",
  "first_name": "Douglas",
  "last_name": "O’Donnell",
- "auto": true,
+ "auto": false,
  "domain": "odonnellgroup.com",
  "logo": "odonnellgroup-com.png"
 }

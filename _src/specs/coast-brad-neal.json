@@ -1,8 +1,8 @@
 {
  "slug": "coast-brad-neal",
- "company": "Coast",
+ "company": "Goldcoast",
  "first_name": "Brad",
  "last_name": "Neal",
- "auto": true,
+ "auto": false,
  "domain": "coastproperties.com"
 }

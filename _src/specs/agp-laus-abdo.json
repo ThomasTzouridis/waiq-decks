@@ -1,9 +1,9 @@
 {
  "slug": "agp-laus-abdo",
- "company": "Agp",
+ "company": "AGP",
  "first_name": "Laus",
  "last_name": "Abdo",
- "auto": true,
+ "auto": false,
  "domain": "agpcapital.com",
  "logo": "agpcapital-com.png"
 }

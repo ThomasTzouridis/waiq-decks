@@ -1,8 +1,8 @@
 {
  "slug": "xspace-byron-smith",
- "company": "Xspace",
+ "company": "XSpace",
  "first_name": "Byron",
  "last_name": "Smith",
- "auto": true,
+ "auto": false,
  "domain": "xspacegroup.com"
 }

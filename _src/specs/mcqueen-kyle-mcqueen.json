@@ -1,8 +1,8 @@
 {
  "slug": "mcqueen-kyle-mcqueen",
- "company": "Mcqueen",
+ "company": "McQueen",
  "first_name": "Kyle",
  "last_name": "McQueen",
- "auto": true,
+ "auto": false,
  "domain": "mcqueenelectric.com"
 }

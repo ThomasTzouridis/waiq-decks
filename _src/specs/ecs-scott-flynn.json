@@ -1,9 +1,9 @@
 {
  "slug": "ecs-scott-flynn",
- "company": "Ecs",
+ "company": "ECS",
  "first_name": "Scott",
  "last_name": "Flynn",
- "auto": true,
+ "auto": false,
  "domain": "engineering-construction.com",
  "logo": "engineering-construction-com.png"
 }

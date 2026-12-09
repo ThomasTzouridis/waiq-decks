@@ -1,9 +1,9 @@
 {
  "slug": "liv-kenny-hall",
- "company": "Liv",
+ "company": "LIV",
  "first_name": "Kenny",
  "last_name": "Hall",
- "auto": true,
+ "auto": false,
  "domain": "livindy.co",
  "logo": "livindy-co.png"
 }

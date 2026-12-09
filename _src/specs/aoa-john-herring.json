@@ -1,9 +1,9 @@
 {
  "slug": "aoa-john-herring",
- "company": "Aoa",
+ "company": "AOA",
  "first_name": "John",
  "last_name": "Herring",
- "auto": true,
+ "auto": false,
  "domain": "aoasigns.com",
  "logo": "aoasigns-com.png"
 }

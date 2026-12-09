@@ -1,9 +1,9 @@
 {
  "slug": "obic-dustin-schlachter",
- "company": "Obic",
+ "company": "OBIC",
  "first_name": "Dustin",
  "last_name": "Schlachter",
- "auto": true,
+ "auto": false,
  "domain": "obicproducts.com",
  "logo": "obicproducts-com.png"
 }

@@ -1,9 +1,9 @@
 {
  "slug": "crea-ted-simpson",
- "company": "Crea",
+ "company": "CREA",
  "first_name": "Ted",
  "last_name": "Simpson",
- "auto": true,
+ "auto": false,
  "domain": "crea-la.com",
  "logo": "crea-la-com.png"
 }

@@ -1,8 +1,8 @@
 {
  "slug": "davinci-john-goff",
- "company": "Davinci",
+ "company": "DaVinci",
  "first_name": "John",
  "last_name": "Goff",
- "auto": true,
+ "auto": false,
  "domain": "davinci-dev.com"
 }

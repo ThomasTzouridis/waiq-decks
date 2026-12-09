@@ -1,9 +1,9 @@
 {
  "slug": "krs-kevin-steed",
- "company": "Krs",
+ "company": "KRS",
  "first_name": "Kevin",
  "last_name": "Steed",
- "auto": true,
+ "auto": false,
  "domain": "krselectric.net",
  "logo": "krselectric-net.png"
 }

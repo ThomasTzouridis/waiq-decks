@@ -1,8 +1,8 @@
 {
  "slug": "nycan-nancy-erardi",
- "company": "Nycan",
+ "company": "NYCAN",
  "first_name": "Nancy",
  "last_name": "Erardi",
- "auto": true,
+ "auto": false,
  "domain": "nycanbuilders.com"
 }

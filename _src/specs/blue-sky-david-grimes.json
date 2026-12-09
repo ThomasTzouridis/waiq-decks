@@ -1,9 +1,9 @@
 {
  "slug": "blue-sky-david-grimes",
- "company": "Blue Sky",
+ "company": "Blue Sky Communities",
  "first_name": "David",
  "last_name": "Grimes",
- "auto": true,
+ "auto": false,
  "domain": "blueskycommunities.com",
  "logo": "blueskycommunities-com.png"
 }

@@ -1,9 +1,9 @@
 {
  "slug": "synergy-ralph-ted-phillips-iii",
- "company": "Synergy",
+ "company": "Synergy Development",
  "first_name": "Ralph Ted",
  "last_name": "Phillips III",
- "auto": true,
+ "auto": false,
  "domain": "synergydp.com",
  "logo": "synergydp-com.png"
 }

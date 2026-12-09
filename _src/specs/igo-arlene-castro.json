@@ -1,9 +1,9 @@
 {
  "slug": "igo-arlene-castro",
- "company": "Igo",
+ "company": "iGo",
  "first_name": "Arlene",
  "last_name": "Castro",
- "auto": true,
+ "auto": false,
  "domain": "igorealty.com",
  "logo": "igorealty-com.png"
 }

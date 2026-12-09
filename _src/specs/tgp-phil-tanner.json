@@ -1,9 +1,9 @@
 {
  "slug": "tgp-phil-tanner",
- "company": "Tgp",
+ "company": "TGP",
  "first_name": "Phil",
  "last_name": "Tanner",
- "auto": true,
+ "auto": false,
  "domain": "tgpventures.com",
  "logo": "tgpventures-com.png"
 }

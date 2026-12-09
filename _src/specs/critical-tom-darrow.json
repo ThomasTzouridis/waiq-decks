@@ -1,9 +1,9 @@
 {
  "slug": "critical-tom-darrow",
- "company": "Critical",
+ "company": "Critical Coordination",
  "first_name": "Tom",
  "last_name": "Darrow",
- "auto": true,
+ "auto": false,
  "domain": "criticalcoordination.com",
  "logo": "criticalcoordination-com.png"
 }

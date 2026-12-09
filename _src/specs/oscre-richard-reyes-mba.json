@@ -1,9 +1,9 @@
 {
  "slug": "oscre-richard-reyes-mba",
- "company": "Oscre",
+ "company": "OSCRE",
  "first_name": "Richard",
  "last_name": "Reyes, MBA",
- "auto": true,
+ "auto": false,
  "domain": "oscre.org",
  "logo": "oscre-org.png"
 }

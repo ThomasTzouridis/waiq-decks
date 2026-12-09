@@ -1,8 +1,8 @@
 {
  "slug": "jag-jeff-gibson",
- "company": "Jag",
+ "company": "JAG",
  "first_name": "Jeff",
  "last_name": "Gibson",
- "auto": true,
+ "auto": false,
  "domain": "jagre.com"
 }

@@ -1,8 +1,8 @@
 {
  "slug": "api-sergio-a-adame-ccim",
- "company": "Api",
+ "company": "API",
  "first_name": "Sergio A.",
  "last_name": "Adame, CCIM",
- "auto": true,
+ "auto": false,
  "domain": "apirealestate.us"
 }

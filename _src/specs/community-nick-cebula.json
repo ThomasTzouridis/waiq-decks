@@ -1,9 +1,9 @@
 {
  "slug": "community-nick-cebula",
- "company": "Community",
+ "company": "Community Management Group",
  "first_name": "Nick",
  "last_name": "Cebula",
- "auto": true,
+ "auto": false,
  "domain": "cmgparks.com",
  "logo": "cmgparks-com.png"
 }

@@ -1,9 +1,9 @@
 {
  "slug": "temperaturepro-jason-lucci",
- "company": "Temperaturepro",
+ "company": "TemperaturePro",
  "first_name": "Jason",
  "last_name": "Lucci",
- "auto": true,
+ "auto": false,
  "domain": "mokena.temperaturepro.com",
  "logo": "mokena-temperaturepro-com.png"
 }

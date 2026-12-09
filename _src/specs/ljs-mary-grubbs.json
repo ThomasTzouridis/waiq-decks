@@ -1,9 +1,9 @@
 {
  "slug": "ljs-mary-grubbs",
- "company": "Ljs",
+ "company": "LJS",
  "first_name": "Mary",
  "last_name": "Grubbs",
- "auto": true,
+ "auto": false,
  "domain": "ljswaterproofing.com",
  "logo": "ljswaterproofing-com.png"
 }

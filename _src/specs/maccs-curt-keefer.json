@@ -1,8 +1,8 @@
 {
  "slug": "maccs-curt-keefer",
- "company": "Maccs",
+ "company": "MACCS",
  "first_name": "Curt",
  "last_name": "Keefer",
- "auto": true,
+ "auto": false,
  "domain": "maccscon.com"
 }

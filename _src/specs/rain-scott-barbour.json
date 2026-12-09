@@ -1,9 +1,9 @@
 {
  "slug": "rain-scott-barbour",
- "company": "Rain",
+ "company": "Rain Defense",
  "first_name": "Scott",
  "last_name": "Barbour",
- "auto": true,
+ "auto": false,
  "domain": "raindefense.com",
  "logo": "raindefense-com.png"
 }

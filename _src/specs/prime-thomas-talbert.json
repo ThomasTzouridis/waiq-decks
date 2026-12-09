@@ -1,8 +1,8 @@
 {
  "slug": "prime-thomas-talbert",
- "company": "Prime",
+ "company": "Prime Properties",
  "first_name": "Thomas",
  "last_name": "Talbert",
- "auto": true,
+ "auto": false,
  "domain": "austinpropertymanagement.com"
 }

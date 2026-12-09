@@ -1,9 +1,9 @@
 {
  "slug": "alpha-chanel-pichaco",
- "company": "Alpha",
+ "company": "Alpha Construction",
  "first_name": "Chanel",
  "last_name": "Pichaco",
- "auto": true,
+ "auto": false,
  "domain": "alpha4c.com",
  "logo": "alpha4c-com.png"
 }

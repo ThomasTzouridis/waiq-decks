@@ -1,9 +1,9 @@
 {
  "slug": "cas-chuck-schneider",
- "company": "Cas",
+ "company": "CAS",
  "first_name": "Chuck",
  "last_name": "Schneider",
- "auto": true,
+ "auto": false,
  "domain": "casequip.com",
  "logo": "casequip-com.png"
 }

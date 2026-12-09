@@ -1,9 +1,9 @@
 {
  "slug": "rgh-dave-hume",
- "company": "Rgh",
+ "company": "RGH",
  "first_name": "Dave",
  "last_name": "Hume",
- "auto": true,
+ "auto": false,
  "domain": "rghdevelopment.com",
  "logo": "rghdevelopment-com.png"
 }

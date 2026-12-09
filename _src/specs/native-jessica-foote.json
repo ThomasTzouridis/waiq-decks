@@ -1,9 +1,9 @@
 {
  "slug": "native-jessica-foote",
- "company": "Native",
+ "company": "Native Real Estate",
  "first_name": "Jessica",
  "last_name": "Foote",
- "auto": true,
+ "auto": false,
  "domain": "native.us",
  "logo": "native-us.png"
 }

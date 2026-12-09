@@ -1,9 +1,9 @@
 {
  "slug": "legacy-trey-bowen",
- "company": "Legacy",
+ "company": "Legacy Infrastructure",
  "first_name": "Trey",
  "last_name": "Bowen",
- "auto": true,
+ "auto": false,
  "domain": "legacyinfrastructuregroup.com",
  "logo": "legacyinfrastructuregroup-com.png"
 }

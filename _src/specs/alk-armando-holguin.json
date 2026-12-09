@@ -1,9 +1,9 @@
 {
  "slug": "alk-armando-holguin",
- "company": "Alk",
+ "company": "ALK",
  "first_name": "Armando",
  "last_name": "Holguin",
- "auto": true,
+ "auto": false,
  "domain": "alkasphalt.com",
  "logo": "alkasphalt-com.png"
 }

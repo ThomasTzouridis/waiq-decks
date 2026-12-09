@@ -1,9 +1,9 @@
 {
  "slug": "target-joe-smith",
- "company": "Target",
+ "company": "Target Painting",
  "first_name": "Joe",
  "last_name": "Smith",
- "auto": true,
+ "auto": false,
  "domain": "targetpainting.com",
  "logo": "targetpainting-com.png"
 }

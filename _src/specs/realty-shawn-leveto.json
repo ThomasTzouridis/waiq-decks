@@ -1,9 +1,9 @@
 {
  "slug": "realty-shawn-leveto",
- "company": "Realty",
+ "company": "Realty Companies",
  "first_name": "Shawn",
  "last_name": "Leveto",
- "auto": true,
+ "auto": false,
  "domain": "realtycompanies.us",
  "logo": "realtycompanies-us.png"
 }

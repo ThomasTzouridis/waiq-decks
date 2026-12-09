@@ -1,9 +1,9 @@
 {
  "slug": "west-james-mansfield-2",
- "company": "West",
+ "company": "West Village",
  "first_name": "James",
  "last_name": "Mansfield",
- "auto": true,
+ "auto": false,
  "domain": "westvillagegc.com",
  "logo": "westvillagegc-com.png"
 }

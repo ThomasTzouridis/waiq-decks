@@ -1,9 +1,9 @@
 {
  "slug": "stone-joe-blanton",
- "company": "Stone",
+ "company": "Stone Commercial",
  "first_name": "Joe",
  "last_name": "Blanton",
- "auto": true,
+ "auto": false,
  "domain": "stonecommercial.com",
  "logo": "stonecommercial-com.png"
 }

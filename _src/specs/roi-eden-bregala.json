@@ -1,8 +1,8 @@
 {
  "slug": "roi-eden-bregala",
- "company": "Roi",
+ "company": "ROI",
  "first_name": "Eden",
  "last_name": "Bregala",
- "auto": true,
+ "auto": false,
  "domain": "myroihome.com"
 }

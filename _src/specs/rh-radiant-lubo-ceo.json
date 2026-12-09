@@ -1,9 +1,9 @@
 {
  "slug": "rh-radiant-lubo-ceo",
- "company": "Rh Radiant",
+ "company": "RH Radiant",
  "first_name": "Lubo",
  "last_name": "CEO",
- "auto": true,
+ "auto": false,
  "domain": "radianthome.ca",
  "logo": "radianthome-ca.png"
 }

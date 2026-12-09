@@ -1,9 +1,9 @@
 {
  "slug": "g-and-b-steven-bilyeu",
- "company": "G&b",
+ "company": "G&B",
  "first_name": "Steven",
  "last_name": "Bilyeu",
- "auto": true,
+ "auto": false,
  "domain": "gbatx.com",
  "logo": "gbatx-com.png"
 }

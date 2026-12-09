@@ -1,8 +1,8 @@
 {
  "slug": "red-simone-giovanni",
- "company": "Red",
+ "company": "RED Group",
  "first_name": "Simone",
  "last_name": "Giovanni",
- "auto": true,
+ "auto": false,
  "domain": "redgroup.estate"
 }

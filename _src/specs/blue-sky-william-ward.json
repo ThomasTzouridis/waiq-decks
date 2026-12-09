@@ -1,9 +1,9 @@
 {
  "slug": "blue-sky-william-ward",
- "company": "Blue Sky",
+ "company": "Blue Sky Homes",
  "first_name": "William",
  "last_name": "Ward",
- "auto": true,
+ "auto": false,
  "domain": "blueskybuilt.com",
  "logo": "blueskybuilt-com.png"
 }

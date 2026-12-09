@@ -1,8 +1,8 @@
 {
  "slug": "base-michael-schattner",
- "company": "Base",
+ "company": "BASE",
  "first_name": "Michael",
  "last_name": "Schattner",
- "auto": true,
+ "auto": false,
  "domain": "baserg.com"
 }

@@ -1,8 +1,8 @@
 {
  "slug": "trade-in-john-flaniken",
- "company": "Trade-In",
+ "company": "Trade-In Real Estate",
  "first_name": "John",
  "last_name": "Flaniken",
- "auto": true,
+ "auto": false,
  "domain": "offer1.tradeinrealestate.com"
 }

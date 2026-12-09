@@ -1,8 +1,8 @@
 {
  "slug": "bab-ken-rowell",
- "company": "Bab",
+ "company": "BAB",
  "first_name": "Ken",
  "last_name": "Rowell",
- "auto": true,
+ "auto": false,
  "domain": "babcommercial.com"
 }

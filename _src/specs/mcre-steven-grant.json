@@ -1,9 +1,9 @@
 {
  "slug": "mcre-steven-grant",
- "company": "Mcre",
+ "company": "MCRE",
  "first_name": "Steven",
  "last_name": "Grant",
- "auto": true,
+ "auto": false,
  "domain": "mcrepartners.com",
  "logo": "mcrepartners-com.png"
 }

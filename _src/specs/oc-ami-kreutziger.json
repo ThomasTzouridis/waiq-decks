@@ -1,9 +1,9 @@
 {
  "slug": "oc-ami-kreutziger",
- "company": "Oc",
+ "company": "OC",
  "first_name": "Ami",
  "last_name": "Kreutziger",
- "auto": true,
+ "auto": false,
  "domain": "ocrealtyteam.com",
  "logo": "ocrealtyteam-com.png"
 }

@@ -1,9 +1,9 @@
 {
  "slug": "bfam-chadwick-buttrey",
- "company": "Bfam",
+ "company": "BFAM",
  "first_name": "Chadwick",
  "last_name": "Buttrey",
- "auto": true,
+ "auto": false,
  "domain": "bfambuilders.com",
  "logo": "bfambuilders-com.png"
 }

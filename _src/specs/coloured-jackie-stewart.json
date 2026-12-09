@@ -1,9 +1,9 @@
 {
  "slug": "coloured-jackie-stewart",
- "company": "Coloured",
+ "company": "Coloured Aggregates",
  "first_name": "Jackie",
  "last_name": "Stewart",
- "auto": true,
+ "auto": false,
  "domain": "colouredaggregates.com",
  "logo": "colouredaggregates-com.png"
 }

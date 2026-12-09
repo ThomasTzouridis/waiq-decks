@@ -1,9 +1,9 @@
 {
  "slug": "linkedfield-kevin-cheng",
- "company": "Linkedfield",
+ "company": "LinkedField",
  "first_name": "🏌🏻 Kevin",
  "last_name": "Cheng",
- "auto": true,
+ "auto": false,
  "domain": "linkedfield.com",
  "logo": "linkedfield-com.png"
 }

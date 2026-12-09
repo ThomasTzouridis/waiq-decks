@@ -1,9 +1,9 @@
 {
  "slug": "pertex-edward-perez",
- "company": "Pertex",
+ "company": "PERTEX",
  "first_name": "Edward",
  "last_name": "Perez",
- "auto": true,
+ "auto": false,
  "domain": "pertexroofing.com",
  "logo": "pertexroofing-com.png"
 }

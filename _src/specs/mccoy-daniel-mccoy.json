@@ -1,9 +1,9 @@
 {
  "slug": "mccoy-daniel-mccoy",
- "company": "Mccoy",
+ "company": "McCoy",
  "first_name": "Daniel",
  "last_name": "McCoy",
- "auto": true,
+ "auto": false,
  "domain": "mccoyroofing.com",
  "logo": "mccoyroofing-com.png"
 }

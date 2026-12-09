@@ -1,9 +1,9 @@
 {
  "slug": "citystreet-rick-craig",
- "company": "Citystreet",
+ "company": "CityStreet",
  "first_name": "Rick",
  "last_name": "Craig",
- "auto": true,
+ "auto": false,
  "domain": "csrp.com",
  "logo": "csrp-com.png"
 }

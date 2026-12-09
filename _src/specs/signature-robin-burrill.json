@@ -1,9 +1,9 @@
 {
  "slug": "signature-robin-burrill",
- "company": "Signature",
+ "company": "Signature Home Services",
  "first_name": "Robin",
  "last_name": "Burrill",
- "auto": true,
+ "auto": false,
  "domain": "signaturehomeservices.com",
  "logo": "signaturehomeservices-com.png"
 }

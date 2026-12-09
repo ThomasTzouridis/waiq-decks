@@ -1,8 +1,8 @@
 {
  "slug": "revastaff-oj-lopez",
- "company": "Revastaff",
+ "company": "REVAstaff",
  "first_name": "OJ",
  "last_name": "Lopez",
- "auto": true,
+ "auto": false,
  "domain": "revastaff.com"
 }

@@ -1,9 +1,9 @@
 {
  "slug": "smart-tony-ahuja",
- "company": "Smart",
+ "company": "Smart Window",
  "first_name": "Tony",
  "last_name": "Ahuja",
- "auto": true,
+ "auto": false,
  "domain": "smartwindowcompany.com",
  "logo": "smartwindowcompany-com.png"
 }

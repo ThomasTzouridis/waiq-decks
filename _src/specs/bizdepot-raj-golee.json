@@ -1,9 +1,9 @@
 {
  "slug": "bizdepot-raj-golee",
- "company": "Bizdepot",
+ "company": "BizDepot",
  "first_name": "Raj",
  "last_name": "Golee",
- "auto": true,
+ "auto": false,
  "domain": "biz-depot.co",
  "logo": "biz-depot-co.png"
 }

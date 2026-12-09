@@ -1,8 +1,8 @@
 {
  "slug": "helpful-andy-cole",
- "company": "Helpful",
+ "company": "Helpful Sales",
  "first_name": "Andy",
  "last_name": "Cole",
- "auto": true,
+ "auto": false,
  "domain": "0260labs.com"
 }

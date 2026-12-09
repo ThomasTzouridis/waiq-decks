@@ -1,9 +1,9 @@
 {
  "slug": "connected-simon-brunet",
- "company": "Connected",
+ "company": "Connected Sensors",
  "first_name": "Simon",
  "last_name": "Brunet",
- "auto": true,
+ "auto": false,
  "domain": "connectedsensors.com",
  "logo": "connectedsensors-com.png"
 }

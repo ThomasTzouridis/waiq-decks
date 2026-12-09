@@ -1,9 +1,9 @@
 {
  "slug": "versapile-aaliyah-hilario",
- "company": "Versapile",
+ "company": "VersaPile",
  "first_name": "Aaliyah",
  "last_name": "Hilario",
- "auto": true,
+ "auto": false,
  "domain": "versapile.com",
  "logo": "versapile-com.png"
 }

@@ -1,9 +1,9 @@
 {
  "slug": "global-daniel-hersche",
- "company": "Global",
+ "company": "Global Transportation Hub",
  "first_name": "Daniel",
  "last_name": "Hersche",
- "auto": true,
+ "auto": false,
  "domain": "thegth.com",
  "logo": "thegth-com.png"
 }

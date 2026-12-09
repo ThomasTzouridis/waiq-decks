@@ -1,9 +1,9 @@
 {
  "slug": "land-steven-butala",
- "company": "Land",
+ "company": "Land Academy",
  "first_name": "Steven",
  "last_name": "Butala",
- "auto": true,
+ "auto": false,
  "domain": "landacademy.com",
  "logo": "landacademy-com.png"
 }

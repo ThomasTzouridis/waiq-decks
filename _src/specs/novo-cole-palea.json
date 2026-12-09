@@ -1,9 +1,9 @@
 {
  "slug": "novo-cole-palea",
- "company": "Novo",
+ "company": "NOVO",
  "first_name": "Cole",
  "last_name": "Palea",
- "auto": true,
+ "auto": false,
  "domain": "novopainting.com",
  "logo": "novopainting-com.png"
 }

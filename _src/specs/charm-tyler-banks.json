@@ -1,8 +1,8 @@
 {
  "slug": "charm-tyler-banks",
- "company": "Charm",
+ "company": "Charm City Builders",
  "first_name": "Tyler",
  "last_name": "Banks",
- "auto": true,
+ "auto": false,
  "domain": "charmcitybuilders.com"
 }

@@ -1,9 +1,9 @@
 {
  "slug": "livnow-maureen-longoria",
- "company": "Livnow",
+ "company": "LivNow",
  "first_name": "Maureen",
  "last_name": "Longoria",
- "auto": true,
+ "auto": false,
  "domain": "livnowrelocation.com",
  "logo": "livnowrelocation-com.png"
 }

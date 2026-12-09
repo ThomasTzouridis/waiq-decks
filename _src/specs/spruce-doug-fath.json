@@ -1,9 +1,9 @@
 {
  "slug": "spruce-doug-fath",
- "company": "Spruce",
+ "company": "Spruce Builders",
  "first_name": "Doug",
  "last_name": "Fath",
- "auto": true,
+ "auto": false,
  "domain": "spruce-builders.com",
  "logo": "spruce-builders-com.png"
 }

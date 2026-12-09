@@ -1,9 +1,9 @@
 {
  "slug": "jfk-jeffrey-burg",
- "company": "Jfk",
+ "company": "JFK",
  "first_name": "Jeffrey",
  "last_name": "Burg",
- "auto": true,
+ "auto": false,
  "domain": "jfkdesignbuild.com",
  "logo": "jfkdesignbuild-com.png"
 }

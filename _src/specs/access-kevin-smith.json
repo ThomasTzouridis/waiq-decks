@@ -1,8 +1,8 @@
 {
  "slug": "access-kevin-smith",
- "company": "Access",
+ "company": "Access Services",
  "first_name": "KEVIN",
  "last_name": "SMITH",
- "auto": true,
+ "auto": false,
  "domain": "access-servicesinc.com"
 }

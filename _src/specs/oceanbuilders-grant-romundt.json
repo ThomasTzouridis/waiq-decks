@@ -1,9 +1,9 @@
 {
  "slug": "oceanbuilders-grant-romundt",
- "company": "Oceanbuilders",
+ "company": "OceanBuilders",
  "first_name": "Grant",
  "last_name": "Romundt",
- "auto": true,
+ "auto": false,
  "domain": "oceanbuilders.com",
  "logo": "oceanbuilders-com.png"
 }

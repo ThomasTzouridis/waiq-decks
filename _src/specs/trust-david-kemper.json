@@ -1,9 +1,9 @@
 {
  "slug": "trust-david-kemper",
- "company": "Trust",
+ "company": "Trust Neighborhoods",
  "first_name": "David",
  "last_name": "Kemper",
- "auto": true,
+ "auto": false,
  "domain": "trustneighborhoods.com",
  "logo": "trustneighborhoods-com.png"
 }

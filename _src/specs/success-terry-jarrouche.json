@@ -1,9 +1,9 @@
 {
  "slug": "success-terry-jarrouche",
- "company": "Success",
+ "company": "Success Realty",
  "first_name": "Terry",
  "last_name": "Jarrouche",
- "auto": true,
+ "auto": false,
  "domain": "successrealtypros.com",
  "logo": "successrealtypros-com.png"
 }

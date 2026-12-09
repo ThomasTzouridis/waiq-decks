@@ -1,8 +1,8 @@
 {
  "slug": "h2o-joe-chavez",
- "company": "H2o",
+ "company": "H2O",
  "first_name": "Joe",
  "last_name": "Chavez",
- "auto": true,
+ "auto": false,
  "domain": "h2owaterproofing.com"
 }

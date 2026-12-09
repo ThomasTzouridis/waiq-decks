@@ -1,9 +1,9 @@
 {
  "slug": "dreamhouse-guriqbal-chahal-mba-pmp",
- "company": "Dreamhouse",
+ "company": "DreamHouse",
  "first_name": "Guriqbal",
  "last_name": "Chahal, MBA, PMP",
- "auto": true,
+ "auto": false,
  "domain": "dreamhouse.realty",
  "logo": "dreamhouse-realty.png"
 }

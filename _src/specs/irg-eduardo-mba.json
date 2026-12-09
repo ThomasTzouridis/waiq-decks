@@ -1,9 +1,9 @@
 {
  "slug": "irg-eduardo-mba",
- "company": "Irg",
+ "company": "IRG",
  "first_name": "Eduardo",
  "last_name": "MBA",
- "auto": true,
+ "auto": false,
  "domain": "irgcorporation.com",
  "logo": "irgcorporation-com.png"
 }

@@ -1,9 +1,9 @@
 {
  "slug": "roofingcom-hunter-ballew",
- "company": "Roofingcom",
+ "company": "Roofing.com",
  "first_name": "Hunter",
  "last_name": "Ballew",
- "auto": true,
+ "auto": false,
  "domain": "roofing.com",
  "logo": "roofing-com.png"
 }

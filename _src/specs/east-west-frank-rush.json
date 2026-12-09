@@ -1,9 +1,9 @@
 {
  "slug": "east-west-frank-rush",
- "company": "East West",
+ "company": "East West Property Management",
  "first_name": "Frank",
  "last_name": "Rush",
- "auto": true,
+ "auto": false,
  "domain": "eastwestrentals.com",
  "logo": "eastwestrentals-com.png"
 }

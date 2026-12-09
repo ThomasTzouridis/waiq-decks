@@ -1,9 +1,9 @@
 {
  "slug": "real-sean-cross",
- "company": "Real",
+ "company": "Real Inspection Services",
  "first_name": "Sean",
  "last_name": "Cross",
- "auto": true,
+ "auto": false,
  "domain": "realinspectionservices.com",
  "logo": "realinspectionservices-com.png"
 }

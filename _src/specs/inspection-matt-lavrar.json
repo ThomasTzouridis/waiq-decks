@@ -1,9 +1,9 @@
 {
  "slug": "inspection-matt-lavrar",
- "company": "Inspection",
+ "company": "The Inspection Group",
  "first_name": "Matt",
  "last_name": "LaVrar",
- "auto": true,
+ "auto": false,
  "domain": "theinspectiongroup.com",
  "logo": "theinspectiongroup-com.png"
 }

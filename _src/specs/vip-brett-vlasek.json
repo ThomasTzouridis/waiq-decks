@@ -1,8 +1,8 @@
 {
  "slug": "vip-brett-vlasek",
- "company": "Vip",
+ "company": "VIP",
  "first_name": "Brett",
  "last_name": "Vlasek",
- "auto": true,
+ "auto": false,
  "domain": "brettvlasek.com"
 }

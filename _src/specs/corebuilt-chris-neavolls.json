@@ -1,9 +1,9 @@
 {
  "slug": "corebuilt-chris-neavolls",
- "company": "Corebuilt",
+ "company": "CoreBuilt",
  "first_name": "Chris",
  "last_name": "Neavolls",
- "auto": true,
+ "auto": false,
  "domain": "core-built.com",
  "logo": "core-built-com.png"
 }

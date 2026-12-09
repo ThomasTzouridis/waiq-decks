@@ -1,9 +1,9 @@
 {
  "slug": "elite-marc-bresee",
- "company": "Elite",
+ "company": "Elite Woodwork",
  "first_name": "Marc",
  "last_name": "Bresee",
- "auto": true,
+ "auto": false,
  "domain": "elitewood.net",
  "logo": "elitewood-net.png"
 }

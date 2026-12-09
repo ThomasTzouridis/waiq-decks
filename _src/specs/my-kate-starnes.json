@@ -1,8 +1,8 @@
 {
  "slug": "my-kate-starnes",
- "company": "My",
+ "company": "My Referral Agent",
  "first_name": "Kate",
  "last_name": "Starnes",
- "auto": true,
+ "auto": false,
  "domain": "myreferralagent.com"
 }

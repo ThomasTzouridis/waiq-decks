@@ -1,9 +1,9 @@
 {
  "slug": "shelter-tony-sena",
- "company": "Shelter",
+ "company": "Shelter Realty",
  "first_name": "Tony",
  "last_name": "Sena",
- "auto": true,
+ "auto": false,
  "domain": "shelterrealty.com",
  "logo": "shelterrealty-com.png"
 }

@@ -1,9 +1,9 @@
 {
  "slug": "allied-jerry-spyres",
- "company": "Allied",
+ "company": "Allied Tank",
  "first_name": "Jerry",
  "last_name": "Spyres",
- "auto": true,
+ "auto": false,
  "domain": "alliedtank.net",
  "logo": "alliedtank-net.png"
 }

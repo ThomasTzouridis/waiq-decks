@@ -1,9 +1,9 @@
 {
  "slug": "at-ease-john-battaglia",
- "company": "At Ease",
+ "company": "At Ease Inspections",
  "first_name": "John",
  "last_name": "Battaglia",
- "auto": true,
+ "auto": false,
  "domain": "ateaseinspections.net",
  "logo": "ateaseinspections-net.png"
 }

@@ -1,9 +1,9 @@
 {
  "slug": "urban-tim-anderson",
- "company": "Urban",
+ "company": "Urban Insulation",
  "first_name": "Tim",
  "last_name": "Anderson",
- "auto": true,
+ "auto": false,
  "domain": "urbaninsulation.net",
  "logo": "urbaninsulation-net.png"
 }

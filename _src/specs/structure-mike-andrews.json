@@ -1,8 +1,8 @@
 {
  "slug": "structure-mike-andrews",
- "company": "Structure",
+ "company": "Structure Development",
  "first_name": "Mike",
  "last_name": "Andrews",
- "auto": true,
+ "auto": false,
  "domain": "structurepdx.com"
 }

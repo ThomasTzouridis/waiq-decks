@@ -1,9 +1,9 @@
 {
  "slug": "arise-robby-marsh",
- "company": "Arise",
+ "company": "Arise Equity",
  "first_name": "Robby",
  "last_name": "Marsh",
- "auto": true,
+ "auto": false,
  "domain": "ariseequity.com",
  "logo": "ariseequity-com.png"
 }

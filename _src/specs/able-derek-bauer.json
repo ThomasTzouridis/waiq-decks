@@ -1,9 +1,9 @@
 {
  "slug": "able-derek-bauer",
- "company": "Able",
+ "company": "Able Tool",
  "first_name": "Derek",
  "last_name": "Bauer",
- "auto": true,
+ "auto": false,
  "domain": "abletool.net",
  "logo": "abletool-net.png"
 }

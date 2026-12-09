@@ -1,9 +1,9 @@
 {
  "slug": "jps-joseph-johnston",
- "company": "Jps",
+ "company": "JPS",
  "first_name": "Joseph",
  "last_name": "Johnston",
- "auto": true,
+ "auto": false,
  "domain": "jps.ca",
  "logo": "jps-ca.png"
 }

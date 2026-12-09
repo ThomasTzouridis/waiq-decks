@@ -1,9 +1,9 @@
 {
  "slug": "rez-phil-horton",
- "company": "Rez",
+ "company": "REZ",
  "first_name": "Phil",
  "last_name": "Horton",
- "auto": true,
+ "auto": false,
  "domain": "rez.llc",
  "logo": "rez-llc.png"
 }

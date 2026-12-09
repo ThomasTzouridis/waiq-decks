@@ -1,9 +1,9 @@
 {
  "slug": "dfh-jonathan-mccoid",
- "company": "Dfh",
+ "company": "DFH",
  "first_name": "Jonathan",
  "last_name": "McCoid",
- "auto": true,
+ "auto": false,
  "domain": "dfhcommercial.com",
  "logo": "dfhcommercial-com.png"
 }

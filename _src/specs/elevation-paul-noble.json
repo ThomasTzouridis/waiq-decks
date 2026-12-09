@@ -1,9 +1,9 @@
 {
  "slug": "elevation-paul-noble",
- "company": "Elevation",
+ "company": "Elevation Window",
  "first_name": "Paul",
  "last_name": "Noble",
- "auto": true,
+ "auto": false,
  "domain": "elevationwindow.com",
  "logo": "elevationwindow-com.png"
 }

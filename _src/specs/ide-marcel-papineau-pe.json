@@ -1,9 +1,9 @@
 {
  "slug": "ide-marcel-papineau-pe",
- "company": "Ide",
+ "company": "IDE",
  "first_name": "Marcel",
  "last_name": "Papineau, PE",
- "auto": true,
+ "auto": false,
  "domain": "idestructuralengineers.com",
  "logo": "idestructuralengineers-com.png"
 }

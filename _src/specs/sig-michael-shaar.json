@@ -1,9 +1,9 @@
 {
  "slug": "sig-michael-shaar",
- "company": "Sig",
+ "company": "SIG",
  "first_name": "Michael",
  "last_name": "Shaar",
- "auto": true,
+ "auto": false,
  "domain": "sigrentals.com",
  "logo": "sigrentals-com.png"
 }

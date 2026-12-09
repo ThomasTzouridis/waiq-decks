@@ -1,9 +1,9 @@
 {
  "slug": "pro-lisa-avrett",
- "company": "Pro",
+ "company": "Pro-Marketing",
  "first_name": "Lisa",
  "last_name": "Avrett",
- "auto": true,
+ "auto": false,
  "domain": "promarketinginc.net",
  "logo": "promarketinginc-net.png"
 }

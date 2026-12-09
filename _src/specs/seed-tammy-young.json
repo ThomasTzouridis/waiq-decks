@@ -1,9 +1,9 @@
 {
  "slug": "seed-tammy-young",
- "company": "Seed",
+ "company": "SEED",
  "first_name": "Tammy",
  "last_name": "Young",
- "auto": true,
+ "auto": false,
  "domain": "seedpropertygroup.com",
  "logo": "seedpropertygroup-com.png"
 }

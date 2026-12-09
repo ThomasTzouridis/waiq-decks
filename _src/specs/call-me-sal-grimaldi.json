@@ -1,9 +1,9 @@
 {
  "slug": "call-me-sal-grimaldi",
- "company": "Call Me",
+ "company": "Call ME Electric",
  "first_name": "Sal",
  "last_name": "Grimaldi",
- "auto": true,
+ "auto": false,
  "domain": "callmeelectric.com",
  "logo": "callmeelectric-com.png"
 }

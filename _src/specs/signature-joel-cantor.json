@@ -1,8 +1,8 @@
 {
  "slug": "signature-joel-cantor",
- "company": "Signature",
+ "company": "Signature WorkSpace",
  "first_name": "Joel",
  "last_name": "Cantor",
- "auto": true,
+ "auto": false,
  "domain": "signatureworkspace.com"
 }

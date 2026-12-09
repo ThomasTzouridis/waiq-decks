@@ -1,9 +1,9 @@
 {
  "slug": "queen-city-marty-steinbach",
- "company": "Queen City",
+ "company": "Queen City Blacktop",
  "first_name": "Marty",
  "last_name": "Steinbach",
- "auto": true,
+ "auto": false,
  "domain": "queencityblacktop.com",
  "logo": "queencityblacktop-com.png"
 }

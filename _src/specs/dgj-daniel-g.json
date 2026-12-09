@@ -1,9 +1,9 @@
 {
  "slug": "dgj-daniel-g",
- "company": "Dgj",
+ "company": "DGJ",
  "first_name": "Daniel",
  "last_name": "G.",
- "auto": true,
+ "auto": false,
  "domain": "dgjconsultinginc.com",
  "logo": "dgjconsultinginc-com.png"
 }

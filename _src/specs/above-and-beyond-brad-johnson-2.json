@@ -1,9 +1,9 @@
 {
  "slug": "above-and-beyond-brad-johnson-2",
- "company": "Above & Beyond",
+ "company": "Above & Beyond Concepts",
  "first_name": "Brad",
  "last_name": "Johnson",
- "auto": true,
+ "auto": false,
  "domain": "abconcepts.ca",
  "logo": "abconcepts-ca.png"
 }

@@ -1,9 +1,9 @@
 {
  "slug": "gqnorth-nate-giwoff",
- "company": "Gqnorth",
+ "company": "GQNorth",
  "first_name": "Nate",
  "last_name": "Giwoff",
- "auto": true,
+ "auto": false,
  "domain": "gqnorth.com",
  "logo": "gqnorth-com.png"
 }

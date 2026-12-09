@@ -1,9 +1,9 @@
 {
  "slug": "real-taylor-ralph",
- "company": "Real",
+ "company": "Real Building Consultants",
  "first_name": "Taylor",
  "last_name": "Ralph",
- "auto": true,
+ "auto": false,
  "domain": "realbuildingconsultants.com",
  "logo": "realbuildingconsultants-com.png"
 }

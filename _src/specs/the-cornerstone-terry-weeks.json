@@ -1,9 +1,9 @@
 {
  "slug": "the-cornerstone-terry-weeks",
- "company": "The Cornerstone",
+ "company": "The Cornerstone Company",
  "first_name": "Terry",
  "last_name": "Weeks",
- "auto": true,
+ "auto": false,
  "domain": "thecornerstonecompany.net",
  "logo": "thecornerstonecompany-net.png"
 }

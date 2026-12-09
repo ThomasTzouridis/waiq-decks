@@ -1,9 +1,9 @@
 {
  "slug": "kore-jack-kim",
- "company": "Kore",
+ "company": "KORE",
  "first_name": "Jack",
  "last_name": "Kim",
- "auto": true,
+ "auto": false,
  "domain": "koreinvest.com",
  "logo": "koreinvest-com.png"
 }

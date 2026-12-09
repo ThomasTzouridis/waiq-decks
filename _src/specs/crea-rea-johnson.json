@@ -1,9 +1,9 @@
 {
  "slug": "crea-rea-johnson",
- "company": "Crea",
+ "company": "CREA",
  "first_name": "Rea",
  "last_name": "Johnson",
- "auto": true,
+ "auto": false,
  "domain": "creagc.com",
  "logo": "creagc-com.png"
 }

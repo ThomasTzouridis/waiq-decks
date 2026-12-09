@@ -1,9 +1,9 @@
 {
  "slug": "acre-stephen-freudenberg",
- "company": "Acre",
+ "company": "Acre Homes",
  "first_name": "Stephen",
  "last_name": "Freudenberg",
- "auto": true,
+ "auto": false,
  "domain": "acrehomes.com",
  "logo": "acrehomes-com.png"
 }

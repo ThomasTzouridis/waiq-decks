@@ -1,9 +1,9 @@
 {
  "slug": "smf-lindsay-lucas-trainer",
- "company": "Smf",
+ "company": "SMF",
  "first_name": "Lindsay",
  "last_name": "Lucas (Trainer)",
- "auto": true,
+ "auto": false,
  "domain": "smfcc.net",
  "logo": "smfcc-net.png"
 }

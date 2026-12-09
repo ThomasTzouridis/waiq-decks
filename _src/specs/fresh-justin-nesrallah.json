@@ -1,9 +1,9 @@
 {
  "slug": "fresh-justin-nesrallah",
- "company": "Fresh",
+ "company": "Fresh Paint",
  "first_name": "Justin",
  "last_name": "Nesrallah",
- "auto": true,
+ "auto": false,
  "domain": "freshpaint.ca",
  "logo": "freshpaint-ca.png"
 }

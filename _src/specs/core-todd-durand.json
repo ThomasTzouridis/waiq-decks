@@ -1,9 +1,9 @@
 {
  "slug": "core-todd-durand",
- "company": "Core",
+ "company": "CORE",
  "first_name": "Todd",
  "last_name": "Durand",
- "auto": true,
+ "auto": false,
  "domain": "core90.com",
  "logo": "core90-com.png"
 }

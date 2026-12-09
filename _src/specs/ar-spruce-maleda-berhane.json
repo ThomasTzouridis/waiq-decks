@@ -1,9 +1,9 @@
 {
  "slug": "ar-spruce-maleda-berhane",
- "company": "Ar Spruce",
+ "company": "AR Spruce",
  "first_name": "Maleda",
  "last_name": "Berhane",
- "auto": true,
+ "auto": false,
  "domain": "arspruce.com",
  "logo": "arspruce-com.png"
 }

@@ -1,8 +1,8 @@
 {
  "slug": "da-dustin-anderson",
- "company": "Da",
+ "company": "DA",
  "first_name": "Dustin",
  "last_name": "Anderson",
- "auto": true,
+ "auto": false,
  "domain": "daemep.com"
 }

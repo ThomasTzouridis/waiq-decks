@@ -1,9 +1,9 @@
 {
  "slug": "signature-john-e-rummel",
- "company": "Signature",
+ "company": "Signature Real Estate",
  "first_name": "John E.",
  "last_name": "Rummel",
- "auto": true,
+ "auto": false,
  "domain": "signaturerealestateservices.com",
  "logo": "signaturerealestateservices-com.png"
 }

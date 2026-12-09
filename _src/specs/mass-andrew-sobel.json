@@ -1,9 +1,9 @@
 {
  "slug": "mass-andrew-sobel",
- "company": "Mass",
+ "company": "Mass Equities",
  "first_name": "Andrew",
  "last_name": "Sobel",
- "auto": true,
+ "auto": false,
  "domain": "masseq.com",
  "logo": "masseq-com.png"
 }

@@ -1,9 +1,9 @@
 {
  "slug": "avi-ertan-ayilan",
- "company": "Avi",
+ "company": "AVI",
  "first_name": "Ertan",
  "last_name": "Ayilan",
- "auto": true,
+ "auto": false,
  "domain": "aviconstructioninc.com",
  "logo": "aviconstructioninc-com.png"
 }

@@ -1,9 +1,9 @@
 {
  "slug": "bct-tim-stanley",
- "company": "Bct",
+ "company": "BCT",
  "first_name": "Tim",
  "last_name": "Stanley",
- "auto": true,
+ "auto": false,
  "domain": "bctdevelopment.com",
  "logo": "bctdevelopment-com.png"
 }

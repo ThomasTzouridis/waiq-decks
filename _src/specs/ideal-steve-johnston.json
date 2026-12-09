@@ -1,9 +1,9 @@
 {
  "slug": "ideal-steve-johnston",
- "company": "Ideal",
+ "company": "Ideal Agent",
  "first_name": "Steve",
  "last_name": "Johnston",
- "auto": true,
+ "auto": false,
  "domain": "idealagent.com",
  "logo": "idealagent-com.png"
 }

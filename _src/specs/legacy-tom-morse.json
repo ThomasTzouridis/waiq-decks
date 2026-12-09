@@ -1,8 +1,8 @@
 {
  "slug": "legacy-tom-morse",
- "company": "Legacy",
+ "company": "Legacy Properties West",
  "first_name": "Tom",
  "last_name": "Morse",
- "auto": true,
+ "auto": false,
  "domain": "sothebysrealty.com"
 }

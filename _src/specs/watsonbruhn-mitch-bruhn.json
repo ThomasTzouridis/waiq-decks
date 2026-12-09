@@ -1,9 +1,9 @@
 {
  "slug": "watsonbruhn-mitch-bruhn",
- "company": "Watsonbruhn",
+ "company": "WatsonBruhn",
  "first_name": "Mitch",
  "last_name": "Bruhn",
- "auto": true,
+ "auto": false,
  "domain": "watsonbruhn.com",
  "logo": "watsonbruhn-com.png"
 }

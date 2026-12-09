@@ -1,9 +1,9 @@
 {
  "slug": "partners-russ-watkins",
- "company": "Partners",
+ "company": "Partners Info",
  "first_name": "Russ",
  "last_name": "Watkins",
- "auto": true,
+ "auto": false,
  "domain": "partnersinfo.com",
  "logo": "partnersinfo-com.png"
 }

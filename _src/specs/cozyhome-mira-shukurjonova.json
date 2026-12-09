@@ -1,9 +1,9 @@
 {
  "slug": "cozyhome-mira-shukurjonova",
- "company": "Cozyhome",
+ "company": "CozyHome",
  "first_name": "Mira",
  "last_name": "Shukurjonova",
- "auto": true,
+ "auto": false,
  "domain": "cozyhomeaz.com",
  "logo": "cozyhomeaz-com.png"
 }

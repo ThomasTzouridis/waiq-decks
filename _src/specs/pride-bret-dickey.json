@@ -1,9 +1,9 @@
 {
  "slug": "pride-bret-dickey",
- "company": "Pride",
+ "company": "Texas Pride",
  "first_name": "Bret",
  "last_name": "Dickey",
- "auto": true,
+ "auto": false,
  "domain": "txprideconstruction.com",
  "logo": "txprideconstruction-com.png"
 }

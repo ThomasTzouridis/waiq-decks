@@ -1,9 +1,9 @@
 {
  "slug": "ace-ace-hardwood-flooring",
- "company": "Ace",
+ "company": "Ace Hardwood",
  "first_name": "Ace",
  "last_name": "Hardwood Flooring",
- "auto": true,
+ "auto": false,
  "domain": "acehardwood.com",
  "logo": "acehardwood-com.png"
 }

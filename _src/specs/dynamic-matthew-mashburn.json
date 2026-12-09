@@ -1,9 +1,9 @@
 {
  "slug": "dynamic-matthew-mashburn",
- "company": "Dynamic",
+ "company": "Dynamic Mechanical",
  "first_name": "Matthew",
  "last_name": "Mashburn",
- "auto": true,
+ "auto": false,
  "domain": "dmsprofessionals.com",
  "logo": "dmsprofessionals-com.png"
 }

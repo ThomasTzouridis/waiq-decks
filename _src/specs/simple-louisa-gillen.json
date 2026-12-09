@@ -1,9 +1,9 @@
 {
  "slug": "simple-louisa-gillen",
- "company": "Simple",
+ "company": "SIMPLE",
  "first_name": "Louisa",
  "last_name": "Gillen",
- "auto": true,
+ "auto": false,
  "domain": "simplerealestate.com",
  "logo": "simplerealestate-com.png"
 }

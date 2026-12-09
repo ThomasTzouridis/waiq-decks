@@ -1,9 +1,9 @@
 {
  "slug": "frasercon-jason-fraser",
- "company": "Frasercon",
+ "company": "FraserCon",
  "first_name": "Jason",
  "last_name": "Fraser",
- "auto": true,
+ "auto": false,
  "domain": "frasercon.com",
  "logo": "frasercon-com.png"
 }

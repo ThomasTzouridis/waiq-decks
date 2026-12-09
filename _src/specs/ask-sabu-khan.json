@@ -1,8 +1,8 @@
 {
  "slug": "ask-sabu-khan",
- "company": "Ask",
+ "company": "ASK",
  "first_name": "Sabu",
  "last_name": "Khan",
- "auto": true,
+ "auto": false,
  "domain": "askcapital.net"
 }

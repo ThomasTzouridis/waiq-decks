@@ -1,9 +1,9 @@
 {
  "slug": "east-edge-henry-chang",
- "company": "East Edge",
+ "company": "East Edge Excavating",
  "first_name": "Henry",
  "last_name": "Chang",
- "auto": true,
+ "auto": false,
  "domain": "eastedgemi.com",
  "logo": "eastedgemi-com.png"
 }

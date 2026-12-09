@@ -1,9 +1,9 @@
 {
  "slug": "macfawn-joseph-macfawn",
- "company": "Macfawn",
+ "company": "MacFawn",
  "first_name": "Joseph",
  "last_name": "MacFawn",
- "auto": true,
+ "auto": false,
  "domain": "macfawn.com",
  "logo": "macfawn-com.png"
 }

@@ -1,9 +1,9 @@
 {
  "slug": "elevated-karsten-johannessen",
- "company": "Elevated",
+ "company": "Elevated Development",
  "first_name": "Karsten",
  "last_name": "Johannessen",
- "auto": true,
+ "auto": false,
  "domain": "elevateddevelopment.co",
  "logo": "elevateddevelopment-co.png"
 }

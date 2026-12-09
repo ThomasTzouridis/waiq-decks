@@ -1,9 +1,9 @@
 {
  "slug": "omniview-scott-huffman",
- "company": "Omniview",
+ "company": "OmniView",
  "first_name": "Scott",
  "last_name": "Huffman",
- "auto": true,
+ "auto": false,
  "domain": "omniview.us",
  "logo": "omniview-us.png"
 }

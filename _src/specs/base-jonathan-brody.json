@@ -1,8 +1,8 @@
 {
  "slug": "base-jonathan-brody",
- "company": "Base",
+ "company": "BASE",
  "first_name": "Jonathan",
  "last_name": "Brody",
- "auto": true,
+ "auto": false,
  "domain": "baserg.com"
 }

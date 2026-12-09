@@ -1,9 +1,9 @@
 {
  "slug": "cord-bryce-thompson",
- "company": "Cord",
+ "company": "CORD",
  "first_name": "Bryce",
  "last_name": "Thompson",
- "auto": true,
+ "auto": false,
  "domain": "cordcs.com",
  "logo": "cordcs-com.png"
 }

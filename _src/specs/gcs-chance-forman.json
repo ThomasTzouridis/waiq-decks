@@ -1,8 +1,8 @@
 {
  "slug": "gcs-chance-forman",
- "company": "Gcs",
+ "company": "GCS",
  "first_name": "Chance",
  "last_name": "Forman",
- "auto": true,
+ "auto": false,
  "domain": "gcsglassandmirror.com"
 }

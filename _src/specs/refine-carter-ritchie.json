@@ -1,8 +1,8 @@
 {
  "slug": "refine-carter-ritchie",
- "company": "Refine",
+ "company": "reFine",
  "first_name": "Carter",
  "last_name": "Ritchie",
- "auto": true,
+ "auto": false,
  "domain": "refineproperties.com"
 }

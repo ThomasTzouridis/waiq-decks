@@ -1,9 +1,9 @@
 {
  "slug": "channel-brian-keenan",
- "company": "Channel",
+ "company": "Channel Building",
  "first_name": "Brian",
  "last_name": "Keenan",
- "auto": true,
+ "auto": false,
  "domain": "channelbuilding.com",
  "logo": "channelbuilding-com.png"
 }

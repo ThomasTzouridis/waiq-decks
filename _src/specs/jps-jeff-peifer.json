@@ -1,9 +1,9 @@
 {
  "slug": "jps-jeff-peifer",
- "company": "Jps",
+ "company": "JPS",
  "first_name": "Jeff",
  "last_name": "Peifer",
- "auto": true,
+ "auto": false,
  "domain": "jpscontracting.com",
  "logo": "jpscontracting-com.png"
 }

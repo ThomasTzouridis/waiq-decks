@@ -1,8 +1,8 @@
 {
  "slug": "rgroup-steven-rice",
- "company": "Rgroup",
+ "company": "RGroup",
  "first_name": "Steven",
  "last_name": "Rice",
- "auto": true,
+ "auto": false,
  "domain": "rgroupaz.com"
 }

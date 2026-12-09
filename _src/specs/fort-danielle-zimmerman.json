@@ -1,9 +1,9 @@
 {
  "slug": "fort-danielle-zimmerman",
- "company": "Fort",
+ "company": "Fort and Home",
  "first_name": "Danielle",
  "last_name": "Zimmerman",
- "auto": true,
+ "auto": false,
  "domain": "fortandhome.com",
  "logo": "fortandhome-com.png"
 }

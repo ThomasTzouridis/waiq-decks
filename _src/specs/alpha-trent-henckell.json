@@ -1,9 +1,9 @@
 {
  "slug": "alpha-trent-henckell",
- "company": "Alpha",
+ "company": "Alpha Industries",
  "first_name": "Trent",
  "last_name": "Henckell",
- "auto": true,
+ "auto": false,
  "domain": "alphaindustries.pro",
  "logo": "alphaindustries-pro.png"
 }

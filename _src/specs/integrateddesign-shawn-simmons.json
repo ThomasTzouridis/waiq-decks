@@ -1,9 +1,9 @@
 {
  "slug": "integrateddesign-shawn-simmons",
- "company": "Integrateddesign",
+ "company": "IntegratedDesign",
  "first_name": "Shawn",
  "last_name": "Simmons",
- "auto": true,
+ "auto": false,
  "domain": "integrateddesignllc.com",
  "logo": "integrateddesignllc-com.png"
 }

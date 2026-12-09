@@ -1,9 +1,9 @@
 {
  "slug": "spire-peter-jonak",
- "company": "Spire",
+ "company": "Spire Builders",
  "first_name": "Peter",
  "last_name": "Jonak",
- "auto": true,
+ "auto": false,
  "domain": "spirebuilders.com",
  "logo": "spirebuilders-com.png"
 }

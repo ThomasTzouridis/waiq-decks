@@ -1,8 +1,8 @@
 {
  "slug": "building-bill-parker",
- "company": "Building",
+ "company": "Building Inspection Services",
  "first_name": "Bill",
  "last_name": "Parker",
- "auto": true,
+ "auto": false,
  "domain": "bis-inspections.com"
 }

@@ -1,9 +1,9 @@
 {
  "slug": "live-casey-tray",
- "company": "Live",
+ "company": "Live Florida",
  "first_name": "Casey",
  "last_name": "Tray",
- "auto": true,
+ "auto": false,
  "domain": "liveflrealty.com",
  "logo": "liveflrealty-com.png"
 }

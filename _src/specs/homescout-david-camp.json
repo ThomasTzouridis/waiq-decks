@@ -1,9 +1,9 @@
 {
  "slug": "homescout-david-camp",
- "company": "Homescout",
+ "company": "HomeScout",
  "first_name": "David",
  "last_name": "Camp",
- "auto": true,
+ "auto": false,
  "domain": "homescout.com",
  "logo": "homescout-com.png"
 }

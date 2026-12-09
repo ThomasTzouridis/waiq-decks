@@ -1,9 +1,9 @@
 {
  "slug": "owntulsa-christy-thames",
- "company": "Owntulsa",
+ "company": "OwnTulsa",
  "first_name": "Christy",
  "last_name": "Thames",
- "auto": true,
+ "auto": false,
  "domain": "owntulsa.com",
  "logo": "owntulsa-com.png"
 }

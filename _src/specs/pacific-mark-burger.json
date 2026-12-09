@@ -1,8 +1,8 @@
 {
  "slug": "pacific-mark-burger",
- "company": "Pacific",
+ "company": "Pacific Development",
  "first_name": "Mark",
  "last_name": "Burger",
- "auto": true,
+ "auto": false,
  "domain": "pdpllc.net"
 }

@@ -1,8 +1,8 @@
 {
  "slug": "ag-rodrigo-gomez",
- "company": "Ag",
+ "company": "AG",
  "first_name": "Rodrigo",
  "last_name": "Gomez",
- "auto": true,
+ "auto": false,
  "domain": "ag-advisors.com"
 }

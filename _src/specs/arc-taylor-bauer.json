@@ -1,9 +1,9 @@
 {
  "slug": "arc-taylor-bauer",
- "company": "Arc",
+ "company": "ARC",
  "first_name": "Taylor",
  "last_name": "Bauer",
- "auto": true,
+ "auto": false,
  "domain": "arcgc.com",
  "logo": "arcgc-com.png"
 }

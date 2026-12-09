@@ -1,9 +1,9 @@
 {
  "slug": "decaro-mario-vargas",
- "company": "Decaro",
+ "company": "DeCaro",
  "first_name": "Mario",
  "last_name": "Vargas",
- "auto": true,
+ "auto": false,
  "domain": "decaroauctions.com",
  "logo": "decaroauctions-com.png"
 }

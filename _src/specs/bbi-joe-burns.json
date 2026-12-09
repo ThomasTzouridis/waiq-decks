@@ -1,9 +1,9 @@
 {
  "slug": "bbi-joe-burns",
- "company": "Bbi",
+ "company": "BBI",
  "first_name": "Joe",
  "last_name": "Burns",
- "auto": true,
+ "auto": false,
  "domain": "bbi-cm.com",
  "logo": "bbi-cm-com.png"
 }

@@ -1,9 +1,9 @@
 {
  "slug": "mint-ginnie-hengst",
- "company": "Mint",
+ "company": "MINT",
  "first_name": "Ginnie",
  "last_name": "Hengst",
- "auto": true,
+ "auto": false,
  "domain": "mintexteriors.com",
  "logo": "mintexteriors-com.png"
 }

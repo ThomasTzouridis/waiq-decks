@@ -1,8 +1,8 @@
 {
  "slug": "blucal-eddie-bandini",
- "company": "Blucal",
+ "company": "BluCAL",
  "first_name": "Eddie",
  "last_name": "Bandini",
- "auto": true,
+ "auto": false,
  "domain": "blucalinc.com"
 }

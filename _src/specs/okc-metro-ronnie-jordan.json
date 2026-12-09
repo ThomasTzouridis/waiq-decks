@@ -1,9 +1,9 @@
 {
  "slug": "okc-metro-ronnie-jordan",
- "company": "Okc Metro",
+ "company": "OKC Metro",
  "first_name": "Ronnie",
  "last_name": "Jordan",
- "auto": true,
+ "auto": false,
  "domain": "okcmetrogroup.com",
  "logo": "okcmetrogroup-com.png"
 }

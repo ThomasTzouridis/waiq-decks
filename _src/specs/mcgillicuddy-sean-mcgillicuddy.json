@@ -1,8 +1,8 @@
 {
  "slug": "mcgillicuddy-sean-mcgillicuddy",
- "company": "Mcgillicuddy",
+ "company": "McGillicuddy",
  "first_name": "Sean",
  "last_name": "McGillicuddy",
- "auto": true,
+ "auto": false,
  "domain": "mcgconcrete.com"
 }

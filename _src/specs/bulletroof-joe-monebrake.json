@@ -1,8 +1,8 @@
 {
  "slug": "bulletroof-joe-monebrake",
- "company": "Bulletroof",
+ "company": "BulletROOF",
  "first_name": "Joe",
  "last_name": "Monebrake",
- "auto": true,
+ "auto": false,
  "domain": "bulletroof.com"
 }

@@ -1,9 +1,9 @@
 {
  "slug": "true-christopher-krohe",
- "company": "True",
+ "company": "True Builders",
  "first_name": "Christopher",
  "last_name": "Krohe",
- "auto": true,
+ "auto": false,
  "domain": "truebuilders.com",
  "logo": "truebuilders-com.png"
 }

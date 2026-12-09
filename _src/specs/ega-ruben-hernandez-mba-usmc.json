@@ -1,9 +1,9 @@
 {
  "slug": "ega-ruben-hernandez-mba-usmc",
- "company": "Ega",
+ "company": "EGA",
  "first_name": "Ruben",
  "last_name": "Hernandez, MBA, USMC",
- "auto": true,
+ "auto": false,
  "domain": "egahomes.com",
  "logo": "egahomes-com.png"
 }

@@ -1,9 +1,9 @@
 {
  "slug": "induspad-jitender-makkar-2",
- "company": "Induspad",
+ "company": "IndusPAD",
  "first_name": "Jitender",
  "last_name": "Makkar",
- "auto": true,
+ "auto": false,
  "domain": "induspad.com",
  "logo": "induspad-com.png"
 }

@@ -1,9 +1,9 @@
 {
  "slug": "derosa-michael-derosa",
- "company": "Derosa",
+ "company": "DeRosa",
  "first_name": "Michael",
  "last_name": "DeRosa",
- "auto": true,
+ "auto": false,
  "domain": "derosabuilders.com",
  "logo": "derosabuilders-com.png"
 }

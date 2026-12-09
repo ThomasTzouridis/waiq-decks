@@ -1,9 +1,9 @@
 {
  "slug": "real-spencer-westin",
- "company": "Real",
+ "company": "Real Restoration Solutions",
  "first_name": "Spencer",
  "last_name": "Westin",
- "auto": true,
+ "auto": false,
  "domain": "realrestoration.com",
  "logo": "realrestoration-com.png"
 }

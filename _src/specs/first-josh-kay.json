@@ -1,9 +1,9 @@
 {
  "slug": "first-josh-kay",
- "company": "First",
+ "company": "First Commercial Real Estate",
  "first_name": "Josh",
  "last_name": "Kay",
- "auto": true,
+ "auto": false,
  "domain": "firstcommercialoregon.com",
  "logo": "firstcommercialoregon-com.png"
 }

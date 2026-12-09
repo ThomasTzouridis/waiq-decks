@@ -1,9 +1,9 @@
 {
  "slug": "reward-lenny-ward",
- "company": "Reward",
+ "company": "ReWard Real Estate",
  "first_name": "Lenny",
  "last_name": "Ward",
- "auto": true,
+ "auto": false,
  "domain": "vahousehunting.com",
  "logo": "vahousehunting-com.png"
 }

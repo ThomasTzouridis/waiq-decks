@@ -1,9 +1,9 @@
 {
  "slug": "mcwaters-lee-mcwaters",
- "company": "Mcwaters",
+ "company": "McWaters",
  "first_name": "Lee",
  "last_name": "McWaters",
- "auto": true,
+ "auto": false,
  "domain": "mcwatersrealtors.com",
  "logo": "mcwatersrealtors-com.png"
 }

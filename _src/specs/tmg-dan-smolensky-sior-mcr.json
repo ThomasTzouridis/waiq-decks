@@ -1,9 +1,9 @@
 {
  "slug": "tmg-dan-smolensky-sior-mcr",
- "company": "Tmg",
+ "company": "TMG",
  "first_name": "Dan",
  "last_name": "Smolensky, SIOR, MCR",
- "auto": true,
+ "auto": false,
  "domain": "tmg-rea.com",
  "logo": "tmg-rea-com.png"
 }

@@ -1,9 +1,9 @@
 {
  "slug": "portal-adrian-aicp",
- "company": "Portal",
+ "company": "Portal Realty",
  "first_name": "Adrian",
  "last_name": "AICP",
- "auto": true,
+ "auto": false,
  "domain": "portalgainesville.com",
  "logo": "portalgainesville-com.png"
 }

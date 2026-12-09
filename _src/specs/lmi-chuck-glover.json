@@ -1,9 +1,9 @@
 {
  "slug": "lmi-chuck-glover",
- "company": "Lmi",
+ "company": "LMI",
  "first_name": "Chuck",
  "last_name": "Glover",
- "auto": true,
+ "auto": false,
  "domain": "lmiohio.com",
  "logo": "lmiohio-com.png"
 }

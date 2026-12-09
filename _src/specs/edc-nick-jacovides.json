@@ -1,9 +1,9 @@
 {
  "slug": "edc-nick-jacovides",
- "company": "Edc",
+ "company": "EDC",
  "first_name": "Nick",
  "last_name": "Jacovides",
- "auto": true,
+ "auto": false,
  "domain": "edchomes.com",
  "logo": "edchomes-com.png"
 }

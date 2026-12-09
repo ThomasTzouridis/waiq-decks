@@ -1,9 +1,9 @@
 {
  "slug": "level-adam-cohen",
- "company": "Level",
+ "company": "Level Property Management",
  "first_name": "Adam",
  "last_name": "Cohen",
- "auto": true,
+ "auto": false,
  "domain": "levelprop.com",
  "logo": "levelprop-com.png"
 }

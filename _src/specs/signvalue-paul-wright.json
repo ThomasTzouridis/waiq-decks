@@ -1,9 +1,9 @@
 {
  "slug": "signvalue-paul-wright",
- "company": "Signvalue",
+ "company": "SignValue",
  "first_name": "Paul",
  "last_name": "Wright",
- "auto": true,
+ "auto": false,
  "domain": "signvalue.com",
  "logo": "signvalue-com.png"
 }

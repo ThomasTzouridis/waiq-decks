@@ -1,8 +1,8 @@
 {
  "slug": "secure-martin-lipton",
- "company": "Secure",
+ "company": "Secure Windows",
  "first_name": "Martin",
  "last_name": "Lipton",
- "auto": true,
+ "auto": false,
  "domain": "securewd.net"
 }

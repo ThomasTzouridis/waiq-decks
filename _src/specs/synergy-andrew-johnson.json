@@ -1,9 +1,9 @@
 {
  "slug": "synergy-andrew-johnson",
- "company": "Synergy",
+ "company": "Synergy Construction",
  "first_name": "Andrew",
  "last_name": "Johnson",
- "auto": true,
+ "auto": false,
  "domain": "syncongroup.com",
  "logo": "syncongroup-com.png"
 }

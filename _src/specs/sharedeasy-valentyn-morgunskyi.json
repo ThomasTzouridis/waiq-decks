@@ -1,9 +1,9 @@
 {
  "slug": "sharedeasy-valentyn-morgunskyi",
- "company": "Sharedeasy",
+ "company": "SharedEasy",
  "first_name": "Valentyn",
  "last_name": "Morgunskyi",
- "auto": true,
+ "auto": false,
  "domain": "sharedeasy.club",
  "logo": "sharedeasy-club.png"
 }

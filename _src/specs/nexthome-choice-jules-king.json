@@ -1,8 +1,8 @@
 {
  "slug": "nexthome-choice-jules-king",
- "company": "Nexthome Choice",
+ "company": "NextHome Choice",
  "first_name": "Jules",
  "last_name": "King",
- "auto": true,
+ "auto": false,
  "domain": "nexthomechoicerealty.com"
 }

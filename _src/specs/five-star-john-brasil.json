@@ -1,9 +1,9 @@
 {
  "slug": "five-star-john-brasil",
- "company": "Five Star",
+ "company": "Five Star Property Management",
  "first_name": "John",
  "last_name": "Brasil",
- "auto": true,
+ "auto": false,
  "domain": "homesbyfivestar.com",
  "logo": "homesbyfivestar-com.png"
 }

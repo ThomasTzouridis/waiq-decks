@@ -1,9 +1,9 @@
 {
  "slug": "homeactions-barry-friedman-cpa",
- "company": "Homeactions",
+ "company": "HomeActions",
  "first_name": "Barry",
  "last_name": "Friedman, CPA",
- "auto": true,
+ "auto": false,
  "domain": "homeactions.net",
  "logo": "homeactions-net.png"
 }

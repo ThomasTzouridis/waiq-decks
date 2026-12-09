@@ -1,9 +1,9 @@
 {
  "slug": "itr-ike-byrd-iv",
- "company": "Itr",
+ "company": "ITR",
  "first_name": "Ike",
  "last_name": "Byrd IV",
- "auto": true,
+ "auto": false,
  "domain": "itrcleanouts.com",
  "logo": "itrcleanouts-com.png"
 }

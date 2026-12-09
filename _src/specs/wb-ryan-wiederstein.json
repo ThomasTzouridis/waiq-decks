@@ -1,9 +1,9 @@
 {
  "slug": "wb-ryan-wiederstein",
- "company": "Wb",
+ "company": "WB",
  "first_name": "Ryan",
  "last_name": "Wiederstein",
- "auto": true,
+ "auto": false,
  "domain": "wbrealty.com",
  "logo": "wbrealty-com.png"
 }

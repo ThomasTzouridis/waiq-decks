@@ -1,9 +1,9 @@
 {
  "slug": "bespoke-gary-still",
- "company": "Bespoke",
+ "company": "Bespoke Homes",
  "first_name": "Gary",
  "last_name": "Still",
- "auto": true,
+ "auto": false,
  "domain": "bespokenwa.com",
  "logo": "bespokenwa-com.png"
 }

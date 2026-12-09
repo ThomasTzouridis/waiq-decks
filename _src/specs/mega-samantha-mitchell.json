@@ -1,9 +1,9 @@
 {
  "slug": "mega-samantha-mitchell",
- "company": "Mega",
+ "company": "Mega Realty Team",
  "first_name": "Samantha",
  "last_name": "Mitchell",
- "auto": true,
+ "auto": false,
  "domain": "megarealtyteam.com",
  "logo": "megarealtyteam-com.png"
 }

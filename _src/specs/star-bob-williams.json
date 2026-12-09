@@ -1,9 +1,9 @@
 {
  "slug": "star-bob-williams",
- "company": "Star",
+ "company": "Star Remodeling",
  "first_name": "Bob",
  "last_name": "Williams",
- "auto": true,
+ "auto": false,
  "domain": "starconstructioncompany.com",
  "logo": "starconstructioncompany-com.png"
 }

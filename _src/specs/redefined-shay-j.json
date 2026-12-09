@@ -1,8 +1,8 @@
 {
  "slug": "redefined-shay-j",
- "company": "Redefined",
+ "company": "ReDefined",
  "first_name": "Shay",
  "last_name": "J.",
- "auto": true,
+ "auto": false,
  "domain": "redefinednyc.com"
 }

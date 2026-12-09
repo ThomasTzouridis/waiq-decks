@@ -1,8 +1,8 @@
 {
  "slug": "income-gregory-coulter",
- "company": "Income",
+ "company": "Income PO",
  "first_name": "Gregory",
  "last_name": "Coulter",
- "auto": true,
+ "auto": false,
  "domain": "incomepo.com"
 }

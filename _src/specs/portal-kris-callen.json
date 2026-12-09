@@ -1,9 +1,9 @@
 {
  "slug": "portal-kris-callen",
- "company": "Portal",
+ "company": "Portal Gainesville",
  "first_name": "Kris",
  "last_name": "Callen",
- "auto": true,
+ "auto": false,
  "domain": "portalgainesville.com",
  "logo": "portalgainesville-com.png"
 }

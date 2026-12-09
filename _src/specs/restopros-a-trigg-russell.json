@@ -1,9 +1,9 @@
 {
  "slug": "restopros-a-trigg-russell",
- "company": "Restopros",
+ "company": "RestoPros",
  "first_name": "A. Trigg",
  "last_name": "Russell",
- "auto": true,
+ "auto": false,
  "domain": "restopros.com",
  "logo": "restopros-com.png"
 }

@@ -1,8 +1,8 @@
 {
  "slug": "jr-juan-resendiz",
- "company": "Jr",
+ "company": "JR",
  "first_name": "Juan",
  "last_name": "Resendiz",
- "auto": true,
+ "auto": false,
  "domain": "gojrcontractor.com"
 }

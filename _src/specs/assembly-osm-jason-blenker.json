@@ -1,8 +1,8 @@
 {
  "slug": "assembly-osm-jason-blenker",
- "company": "Assembly Osm",
+ "company": "Assembly OSM",
  "first_name": "Jason",
  "last_name": "Blenker",
- "auto": true,
+ "auto": false,
  "domain": "assemblyosm.com"
 }

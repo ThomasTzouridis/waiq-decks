@@ -1,9 +1,9 @@
 {
  "slug": "meta-ryan-lewis",
- "company": "Meta",
+ "company": "Meta Designs",
  "first_name": "Ryan",
  "last_name": "Lewis",
- "auto": true,
+ "auto": false,
  "domain": "metadesignsslc.com",
  "logo": "metadesignsslc-com.png"
 }

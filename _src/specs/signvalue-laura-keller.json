@@ -1,9 +1,9 @@
 {
  "slug": "signvalue-laura-keller",
- "company": "Signvalue",
+ "company": "SignValue",
  "first_name": "Laura",
  "last_name": "Keller",
- "auto": true,
+ "auto": false,
  "domain": "signvalue.com",
  "logo": "signvalue-com.png"
 }

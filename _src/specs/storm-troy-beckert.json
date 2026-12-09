@@ -1,9 +1,9 @@
 {
  "slug": "storm-troy-beckert",
- "company": "Storm",
+ "company": "Storm Exteriors",
  "first_name": "Troy",
  "last_name": "Beckert",
- "auto": true,
+ "auto": false,
  "domain": "5280storm.com",
  "logo": "5280storm-com.png"
 }

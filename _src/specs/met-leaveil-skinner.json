@@ -1,9 +1,9 @@
 {
  "slug": "met-leaveil-skinner",
- "company": "Met",
+ "company": "Met Container",
  "first_name": "Leaveil",
  "last_name": "Skinner",
- "auto": true,
+ "auto": false,
  "domain": "metcontainerluxuryliving.com",
  "logo": "metcontainerluxuryliving-com.png"
 }

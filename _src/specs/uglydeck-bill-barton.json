@@ -1,9 +1,9 @@
 {
  "slug": "uglydeck-bill-barton",
- "company": "Uglydeck",
+ "company": "UglyDeck",
  "first_name": "Bill",
  "last_name": "Barton",
- "auto": true,
+ "auto": false,
  "domain": "uglydeck.com",
  "logo": "uglydeck-com.png"
 }

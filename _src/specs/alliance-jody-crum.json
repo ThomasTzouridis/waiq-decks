@@ -1,9 +1,9 @@
 {
  "slug": "alliance-jody-crum",
- "company": "Alliance",
+ "company": "Alliance Specialty",
  "first_name": "Jody",
  "last_name": "Crum",
- "auto": true,
+ "auto": false,
  "domain": "aspecialtyc.com",
  "logo": "aspecialtyc-com.png"
 }

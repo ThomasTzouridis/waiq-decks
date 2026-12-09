@@ -1,9 +1,9 @@
 {
  "slug": "aac-independent-adam-adelsberger",
- "company": "Aac Independent",
+ "company": "AAC Independent",
  "first_name": "Adam",
  "last_name": "Adelsberger",
- "auto": true,
+ "auto": false,
  "domain": "aacindependent.com",
  "logo": "aacindependent-com.png"
 }

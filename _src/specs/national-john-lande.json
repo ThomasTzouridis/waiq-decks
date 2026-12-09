@@ -1,8 +1,8 @@
 {
  "slug": "national-john-lande",
- "company": "National",
+ "company": "National Works",
  "first_name": "John",
  "last_name": "Lande",
- "auto": true,
+ "auto": false,
  "domain": "national-works.com"
 }

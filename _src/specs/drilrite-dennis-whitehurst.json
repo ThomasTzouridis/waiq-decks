@@ -1,9 +1,9 @@
 {
  "slug": "drilrite-dennis-whitehurst",
- "company": "Drilrite",
+ "company": "DrilRite",
  "first_name": "Dennis",
  "last_name": "Whitehurst",
- "auto": true,
+ "auto": false,
  "domain": "drilrite.net",
  "logo": "drilrite-net.png"
 }

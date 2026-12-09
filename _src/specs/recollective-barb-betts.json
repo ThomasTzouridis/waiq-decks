@@ -1,8 +1,8 @@
 {
  "slug": "recollective-barb-betts",
- "company": "Recollective",
+ "company": "RECollective",
  "first_name": "Barb",
  "last_name": "Betts",
- "auto": true,
+ "auto": false,
  "domain": "therecollective.realestate"
 }

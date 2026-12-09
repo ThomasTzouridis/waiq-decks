@@ -1,9 +1,9 @@
 {
  "slug": "authentic-greg-flowers",
- "company": "Authentic",
+ "company": "Authentic Properties",
  "first_name": "Greg",
  "last_name": "Flowers",
- "auto": true,
+ "auto": false,
  "domain": "authenticproperties.com",
  "logo": "authenticproperties-com.png"
 }

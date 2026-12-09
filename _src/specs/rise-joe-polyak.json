@@ -1,9 +1,9 @@
 {
  "slug": "rise-joe-polyak",
- "company": "Rise",
+ "company": "Rise Homes",
  "first_name": "Joe",
  "last_name": "Polyak",
- "auto": true,
+ "auto": false,
  "domain": "homesbyrise.com",
  "logo": "homesbyrise-com.png"
 }

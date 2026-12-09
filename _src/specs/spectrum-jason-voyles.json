@@ -1,9 +1,9 @@
 {
  "slug": "spectrum-jason-voyles",
- "company": "Spectrum",
+ "company": "Spectrum Capital",
  "first_name": "Jason",
  "last_name": "Voyles",
- "auto": true,
+ "auto": false,
  "domain": "spectrumcapitalre.com",
  "logo": "spectrumcapitalre-com.png"
 }

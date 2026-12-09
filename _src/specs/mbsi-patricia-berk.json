@@ -1,8 +1,8 @@
 {
  "slug": "mbsi-patricia-berk",
- "company": "Mbsi",
+ "company": "MBSI",
  "first_name": "Patricia",
  "last_name": "Berk",
- "auto": true,
+ "auto": false,
  "domain": "mbsi.com"
 }

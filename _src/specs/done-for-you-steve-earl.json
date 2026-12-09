@@ -1,8 +1,8 @@
 {
  "slug": "done-for-you-steve-earl",
- "company": "Done For You",
+ "company": "Done For You Real Estate",
  "first_name": "Steve",
  "last_name": "Earl",
- "auto": true,
+ "auto": false,
  "domain": "dfy-realestate.com"
 }

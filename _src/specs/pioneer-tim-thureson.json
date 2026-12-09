@@ -1,9 +1,9 @@
 {
  "slug": "pioneer-tim-thureson",
- "company": "Pioneer",
+ "company": "Pioneer Construction",
  "first_name": "Tim",
  "last_name": "Thureson",
- "auto": true,
+ "auto": false,
  "domain": "pioneersavannah.com",
  "logo": "pioneersavannah-com.png"
 }

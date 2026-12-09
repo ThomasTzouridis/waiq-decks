@@ -1,9 +1,9 @@
 {
  "slug": "modular-fred-teitman",
- "company": "Modular",
+ "company": "Modular Engineering",
  "first_name": "Fred",
  "last_name": "Teitman",
- "auto": true,
+ "auto": false,
  "domain": "modularengineering.com",
  "logo": "modularengineering-com.png"
 }

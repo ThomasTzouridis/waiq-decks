@@ -1,9 +1,9 @@
 {
  "slug": "gc-joel-williams",
- "company": "Gc",
+ "company": "GC",
  "first_name": "Joel",
  "last_name": "Williams",
- "auto": true,
+ "auto": false,
  "domain": "gcroofingcompany.com",
  "logo": "gcroofingcompany-com.png"
 }

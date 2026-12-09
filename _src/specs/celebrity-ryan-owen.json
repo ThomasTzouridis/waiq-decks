@@ -1,8 +1,8 @@
 {
  "slug": "celebrity-ryan-owen",
- "company": "Celebrity",
+ "company": "Celebrity Agent",
  "first_name": "Ryan",
  "last_name": "Owen",
- "auto": true,
+ "auto": false,
  "domain": "celebrityagent.com"
 }

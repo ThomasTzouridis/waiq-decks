@@ -1,8 +1,8 @@
 {
  "slug": "jr-johnson-john",
- "company": "Jr",
+ "company": "JR",
  "first_name": "Johnson",
  "last_name": "John",
- "auto": true,
+ "auto": false,
  "domain": "jrassociates.co"
 }

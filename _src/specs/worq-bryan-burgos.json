@@ -1,8 +1,8 @@
 {
  "slug": "worq-bryan-burgos",
- "company": "Worq",
+ "company": "WorQ",
  "first_name": "Bryan",
  "last_name": "Burgos",
- "auto": true,
+ "auto": false,
  "domain": "worqcoworking.us"
 }

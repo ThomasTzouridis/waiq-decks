@@ -1,9 +1,9 @@
 {
  "slug": "seamless-amy-goldberg",
- "company": "Seamless",
+ "company": "Seamless Contracts",
  "first_name": "Amy",
  "last_name": "Goldberg",
- "auto": true,
+ "auto": false,
  "domain": "seamlesscontracts.com",
  "logo": "seamlesscontracts-com.png"
 }

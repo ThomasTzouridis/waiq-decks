@@ -1,9 +1,9 @@
 {
  "slug": "mcguire-shea-mcguire",
- "company": "Mcguire",
+ "company": "McGuire",
  "first_name": "Shea",
  "last_name": "McGuire",
- "auto": true,
+ "auto": false,
  "domain": "mcguirerealestate.com",
  "logo": "mcguirerealestate-com.png"
 }

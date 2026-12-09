@@ -1,8 +1,8 @@
 {
  "slug": "collaborative-jacob-young",
- "company": "Collaborative",
+ "company": "Collaborative Companies",
  "first_name": "Jacob",
  "last_name": "Young",
- "auto": true,
+ "auto": false,
  "domain": "collaborativeco.com"
 }

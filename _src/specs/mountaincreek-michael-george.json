@@ -1,8 +1,8 @@
 {
  "slug": "mountaincreek-michael-george",
- "company": "Mountaincreek",
+ "company": "MountainCreek",
  "first_name": "Michael",
  "last_name": "George",
- "auto": true,
+ "auto": false,
  "domain": "mtncreek.com"
 }

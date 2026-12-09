@@ -1,9 +1,9 @@
 {
  "slug": "american-saman-shams",
- "company": "American",
+ "company": "American Property",
  "first_name": "Saman",
  "last_name": "Shams",
- "auto": true,
+ "auto": false,
  "domain": "americanpropertygroup.com",
  "logo": "americanpropertygroup-com.png"
 }

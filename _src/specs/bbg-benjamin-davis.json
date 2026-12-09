@@ -1,8 +1,8 @@
 {
  "slug": "bbg-benjamin-davis",
- "company": "Bbg",
+ "company": "BBG",
  "first_name": "Benjamin",
  "last_name": "Davis",
- "auto": true,
+ "auto": false,
  "domain": "bbgconstruction.com"
 }

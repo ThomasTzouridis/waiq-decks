@@ -1,9 +1,9 @@
 {
  "slug": "ajb-albert-beedie",
- "company": "Ajb",
+ "company": "AJB",
  "first_name": "Albert",
  "last_name": "Beedie",
- "auto": true,
+ "auto": false,
  "domain": "ajbconsulting.biz",
  "logo": "ajbconsulting-biz.png"
 }

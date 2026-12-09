@@ -1,9 +1,9 @@
 {
  "slug": "river-sam-schwartz",
- "company": "River",
+ "company": "Maumee River",
  "first_name": "Sam",
  "last_name": "Schwartz",
- "auto": true,
+ "auto": false,
  "domain": "maumeeriverconstruction.com",
  "logo": "maumeeriverconstruction-com.png"
 }

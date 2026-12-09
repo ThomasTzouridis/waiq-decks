@@ -1,9 +1,9 @@
 {
  "slug": "ares-andrew-zeck",
- "company": "Ares",
+ "company": "ARES",
  "first_name": "Andrew",
  "last_name": "Zeck",
- "auto": true,
+ "auto": false,
  "domain": "aresretailsolutions.com",
  "logo": "aresretailsolutions-com.png"
 }

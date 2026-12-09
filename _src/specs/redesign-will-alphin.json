@@ -1,9 +1,9 @@
 {
  "slug": "redesign-will-alphin",
- "company": "Redesign",
+ "company": "REdesign",
  "first_name": "Will",
  "last_name": "Alphin",
- "auto": true,
+ "auto": false,
  "domain": "redesign.build",
  "logo": "redesign-build.png"
 }

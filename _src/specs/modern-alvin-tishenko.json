@@ -1,9 +1,9 @@
 {
  "slug": "modern-alvin-tishenko",
- "company": "Modern",
+ "company": "Modern Northwest",
  "first_name": "Alvin",
  "last_name": "Tishenko",
- "auto": true,
+ "auto": false,
  "domain": "modernnw.com",
  "logo": "modernnw-com.png"
 }

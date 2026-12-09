@@ -1,9 +1,9 @@
 {
  "slug": "mjd-marie-murphy",
- "company": "Mjd",
+ "company": "MJD",
  "first_name": "Marie",
  "last_name": "Murphy",
- "auto": true,
+ "auto": false,
  "domain": "mjdcp.com",
  "logo": "mjdcp-com.png"
 }

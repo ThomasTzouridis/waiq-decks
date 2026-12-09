@@ -1,9 +1,9 @@
 {
  "slug": "premium-denis-collin",
- "company": "Premium",
+ "company": "Premium Management Group",
  "first_name": "Denis",
  "last_name": "Collin",
- "auto": true,
+ "auto": false,
  "domain": "premiumcaulking.ca",
  "logo": "premiumcaulking-ca.png"
 }

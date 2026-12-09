@@ -1,8 +1,8 @@
 {
  "slug": "bci-matt-teichman",
- "company": "Bci",
+ "company": "BCI",
  "first_name": "Matt",
  "last_name": "Teichman",
- "auto": true,
+ "auto": false,
  "domain": "bcimgmt.com"
 }

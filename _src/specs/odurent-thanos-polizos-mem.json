@@ -1,9 +1,9 @@
 {
  "slug": "odurent-thanos-polizos-mem",
- "company": "Odurent",
+ "company": "ODUrent",
  "first_name": "Thanos",
  "last_name": "Polizos, MEM",
- "auto": true,
+ "auto": false,
  "domain": "odurent.com",
  "logo": "odurent-com.png"
 }

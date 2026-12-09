@@ -1,9 +1,9 @@
 {
  "slug": "everything-danni-kaplan",
- "company": "Everything",
+ "company": "Everything Creative",
  "first_name": "Danni",
  "last_name": "Kaplan",
- "auto": true,
+ "auto": false,
  "domain": "everythingcreativedesigns.com",
  "logo": "everythingcreativedesigns-com.png"
 }

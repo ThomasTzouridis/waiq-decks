@@ -1,8 +1,8 @@
 {
  "slug": "ere-collin-hart",
- "company": "Ere",
+ "company": "ERE",
  "first_name": "Collin",
  "last_name": "Hart",
- "auto": true,
+ "auto": false,
  "domain": "ereadv.com"
 }

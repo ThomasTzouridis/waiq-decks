@@ -1,9 +1,9 @@
 {
  "slug": "cspace-deeter-schurig",
- "company": "Cspace",
+ "company": "cSPACE",
  "first_name": "Deeter",
  "last_name": "Schurig",
- "auto": true,
+ "auto": false,
  "domain": "cspaceprojects.com",
  "logo": "cspaceprojects-com.png"
 }

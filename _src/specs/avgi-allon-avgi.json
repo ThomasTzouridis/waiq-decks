@@ -1,8 +1,8 @@
 {
  "slug": "avgi-allon-avgi",
- "company": "Avgi",
+ "company": "AVGI",
  "first_name": "Allon",
  "last_name": "Avgi",
- "auto": true,
+ "auto": false,
  "domain": "avgi.com"
 }

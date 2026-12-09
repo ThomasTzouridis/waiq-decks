@@ -1,8 +1,8 @@
 {
  "slug": "lm2-latasha-mccall",
- "company": "Lm2",
+ "company": "LM2",
  "first_name": "LaTasha",
  "last_name": "McCall",
- "auto": true,
+ "auto": false,
  "domain": "lm2cc.com"
 }

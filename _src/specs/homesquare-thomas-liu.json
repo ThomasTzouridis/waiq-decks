@@ -1,9 +1,9 @@
 {
  "slug": "homesquare-thomas-liu",
- "company": "Homesquare",
+ "company": "HomeSquare",
  "first_name": "Thomas",
  "last_name": "Liu",
- "auto": true,
+ "auto": false,
  "domain": "homsqr.com",
  "logo": "homsqr-com.png"
 }

@@ -1,9 +1,9 @@
 {
  "slug": "spectrum-marc-hassan",
- "company": "Spectrum",
+ "company": "Spectrum Realty",
  "first_name": "Marc",
  "last_name": "Hassan",
- "auto": true,
+ "auto": false,
  "domain": "spectrumrealtypm.com",
  "logo": "spectrumrealtypm-com.png"
 }

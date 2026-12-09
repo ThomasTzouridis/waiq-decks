@@ -1,9 +1,9 @@
 {
  "slug": "profile-scott-erickson",
- "company": "Profile",
+ "company": "Profile Homes",
  "first_name": "Scott",
  "last_name": "Erickson",
- "auto": true,
+ "auto": false,
  "domain": "myprofilehome.com",
  "logo": "myprofilehome-com.png"
 }

@@ -1,9 +1,9 @@
 {
  "slug": "nurturesource-benjamin-kimmich",
- "company": "Nurturesource",
+ "company": "NurtureSource",
  "first_name": "Benjamin",
  "last_name": "Kimmich",
- "auto": true,
+ "auto": false,
  "domain": "nurturesourcehomes.com",
  "logo": "nurturesourcehomes-com.png"
 }

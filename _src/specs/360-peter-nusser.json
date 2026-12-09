@@ -1,9 +1,9 @@
 {
  "slug": "360-peter-nusser",
- "company": "360",
+ "company": "360 Inspections",
  "first_name": "Peter",
  "last_name": "Nusser",
- "auto": true,
+ "auto": false,
  "domain": "360inspectionsca.com",
  "logo": "360inspectionsca-com.png"
 }

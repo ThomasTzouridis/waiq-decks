@@ -1,9 +1,9 @@
 {
  "slug": "crea-erik-stiebel",
- "company": "Crea",
+ "company": "CREA",
  "first_name": "Erik",
  "last_name": "Stiebel",
- "auto": true,
+ "auto": false,
  "domain": "crea-la.com",
  "logo": "crea-la-com.png"
 }

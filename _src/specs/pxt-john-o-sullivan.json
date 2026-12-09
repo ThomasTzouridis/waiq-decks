@@ -1,9 +1,9 @@
 {
  "slug": "pxt-john-o-sullivan",
- "company": "Pxt",
+ "company": "PXT",
  "first_name": "John",
  "last_name": "O'Sullivan",
- "auto": true,
+ "auto": false,
  "domain": "pxtis.com",
  "logo": "pxtis-com.png"
 }

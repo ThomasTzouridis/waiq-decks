@@ -1,9 +1,9 @@
 {
  "slug": "bellcornerstone-mark-bethmann",
- "company": "Bellcornerstone",
+ "company": "BellCornerstone",
  "first_name": "Mark",
  "last_name": "Bethmann",
- "auto": true,
+ "auto": false,
  "domain": "bellcornerstone.com",
  "logo": "bellcornerstone-com.png"
 }

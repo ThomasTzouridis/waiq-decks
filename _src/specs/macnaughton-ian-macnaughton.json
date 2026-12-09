@@ -1,9 +1,9 @@
 {
  "slug": "macnaughton-ian-macnaughton",
- "company": "Macnaughton",
+ "company": "MacNaughton",
  "first_name": "Ian",
  "last_name": "Macnaughton",
- "auto": true,
+ "auto": false,
  "domain": "macnaughton.com",
  "logo": "macnaughton-com.png"
 }

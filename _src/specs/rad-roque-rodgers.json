@@ -1,9 +1,9 @@
 {
  "slug": "rad-roque-rodgers",
- "company": "Rad",
+ "company": "RAD",
  "first_name": "Roque",
  "last_name": "Rodgers",
- "auto": true,
+ "auto": false,
  "domain": "radmarketing.ca",
  "logo": "radmarketing-ca.png"
 }

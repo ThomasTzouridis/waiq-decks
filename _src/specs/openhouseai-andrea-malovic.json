@@ -1,9 +1,9 @@
 {
  "slug": "openhouseai-andrea-malovic",
- "company": "Openhouseai",
+ "company": "OpenHouse.ai",
  "first_name": "Andrea",
  "last_name": "Malovic",
- "auto": true,
+ "auto": false,
  "domain": "openhouse.ai",
  "logo": "openhouse-ai.png"
 }

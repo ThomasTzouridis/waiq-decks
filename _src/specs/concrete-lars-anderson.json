@@ -1,9 +1,9 @@
 {
  "slug": "concrete-lars-anderson",
- "company": "Concrete",
+ "company": "Concrete Treatments",
  "first_name": "Lars",
  "last_name": "Anderson",
- "auto": true,
+ "auto": false,
  "domain": "concretetreatmentsinc.com",
  "logo": "concretetreatmentsinc-com.png"
 }

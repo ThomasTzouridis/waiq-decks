@@ -1,9 +1,9 @@
 {
  "slug": "development-jerome-crylen",
- "company": "Development",
+ "company": "Development Advisors",
  "first_name": "Jerome",
  "last_name": "Crylen",
- "auto": true,
+ "auto": false,
  "domain": "developmentadv.com",
  "logo": "developmentadv-com.png"
 }

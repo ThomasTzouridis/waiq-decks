@@ -1,9 +1,9 @@
 {
  "slug": "facility-dean-puccetti",
- "company": "Facility",
+ "company": "Facility Services Group",
  "first_name": "Dean",
  "last_name": "Puccetti",
- "auto": true,
+ "auto": false,
  "domain": "teamfsg.com",
  "logo": "teamfsg-com.png"
 }

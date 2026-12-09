@@ -1,9 +1,9 @@
 {
  "slug": "modern-mike-mcdevitt",
- "company": "Modern",
+ "company": "Modern Mechanical",
  "first_name": "Mike",
  "last_name": "McDevitt",
- "auto": true,
+ "auto": false,
  "domain": "mm-ice.com",
  "logo": "mm-ice-com.png"
 }

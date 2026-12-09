@@ -1,9 +1,9 @@
 {
  "slug": "rad-riz-dhanji",
- "company": "Rad",
+ "company": "RAD",
  "first_name": "Riz",
  "last_name": "Dhanji",
- "auto": true,
+ "auto": false,
  "domain": "radmarketing.ca",
  "logo": "radmarketing-ca.png"
 }

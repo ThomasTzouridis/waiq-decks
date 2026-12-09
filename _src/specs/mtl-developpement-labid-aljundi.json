@@ -1,9 +1,9 @@
 {
  "slug": "mtl-developpement-labid-aljundi",
- "company": "Mtl Développement",
+ "company": "MTL Développement",
  "first_name": "Labid",
  "last_name": "Aljundi",
- "auto": true,
+ "auto": false,
  "domain": "mtldev.com",
  "logo": "mtldev-com.png"
 }

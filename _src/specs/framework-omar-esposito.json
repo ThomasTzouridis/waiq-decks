@@ -1,9 +1,9 @@
 {
  "slug": "framework-omar-esposito",
- "company": "Framework",
+ "company": "Framework Homeownership",
  "first_name": "Omar",
  "last_name": "Esposito",
- "auto": true,
+ "auto": false,
  "domain": "frameworkhomeownership.org",
  "logo": "frameworkhomeownership-org.png"
 }

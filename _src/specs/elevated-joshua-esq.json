@@ -1,9 +1,9 @@
 {
  "slug": "elevated-joshua-esq",
- "company": "Elevated",
+ "company": "Elevated Realty",
  "first_name": "Joshua",
  "last_name": "Esq.",
- "auto": true,
+ "auto": false,
  "domain": "elevatedboston.com",
  "logo": "elevatedboston-com.png"
 }

@@ -1,8 +1,8 @@
 {
  "slug": "livingwell-brent-wells",
- "company": "Livingwell",
+ "company": "LivingWell",
  "first_name": "Brent",
  "last_name": "Wells",
- "auto": true,
+ "auto": false,
  "domain": "thelivingwellteam.com"
 }

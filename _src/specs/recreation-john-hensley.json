@@ -1,9 +1,9 @@
 {
  "slug": "recreation-john-hensley",
- "company": "Recreation",
+ "company": "Recreation Realty",
  "first_name": "John",
  "last_name": "Hensley",
- "auto": true,
+ "auto": false,
  "domain": "bearlakerealestate.com",
  "logo": "bearlakerealestate-com.png"
 }

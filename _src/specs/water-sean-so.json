@@ -1,8 +1,8 @@
 {
  "slug": "water-sean-so",
- "company": "Water",
+ "company": "Water Studio",
  "first_name": "Sean",
  "last_name": "So",
- "auto": true,
+ "auto": false,
  "domain": "wstudio.com"
 }

@@ -1,9 +1,9 @@
 {
  "slug": "spectrum-casey-wagner",
- "company": "Spectrum",
+ "company": "Spectrum Rental",
  "first_name": "Casey",
  "last_name": "Wagner",
- "auto": true,
+ "auto": false,
  "domain": "spectrumproperties.com",
  "logo": "spectrumproperties-com.png"
 }

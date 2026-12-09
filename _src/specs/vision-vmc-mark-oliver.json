@@ -1,8 +1,8 @@
 {
  "slug": "vision-vmc-mark-oliver",
- "company": "Vision Vmc",
+ "company": "Vision VMC",
  "first_name": "Mark",
  "last_name": "Oliver",
- "auto": true,
+ "auto": false,
  "domain": "visionvmc.com"
 }

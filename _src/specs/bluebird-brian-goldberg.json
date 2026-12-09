@@ -1,8 +1,8 @@
 {
  "slug": "bluebird-brian-goldberg",
- "company": "Bluebird",
+ "company": "BlueBird",
  "first_name": "Brian",
  "last_name": "Goldberg",
- "auto": true,
+ "auto": false,
  "domain": "gobluebirdco.com"
 }

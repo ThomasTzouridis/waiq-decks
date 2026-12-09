@@ -1,9 +1,9 @@
 {
  "slug": "alliance-merv-plank",
- "company": "Alliance",
+ "company": "Alliance Wealth Builders",
  "first_name": "Merv",
  "last_name": "Plank",
- "auto": true,
+ "auto": false,
  "domain": "alliancewealthbuilders.com",
  "logo": "alliancewealthbuilders-com.png"
 }

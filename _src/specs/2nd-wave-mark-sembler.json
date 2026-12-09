@@ -1,9 +1,9 @@
 {
  "slug": "2nd-wave-mark-sembler",
- "company": "2nd Wave",
+ "company": "2nd Wave Development",
  "first_name": "Mark",
  "last_name": "Sembler",
- "auto": true,
+ "auto": false,
  "domain": "2ndwavedevelopment.com",
  "logo": "2ndwavedevelopment-com.png"
 }

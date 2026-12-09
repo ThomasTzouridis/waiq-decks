@@ -1,8 +1,8 @@
 {
  "slug": "my-saul-scheveloff",
- "company": "My",
+ "company": "My Real Estate Broker",
  "first_name": "Saul",
  "last_name": "Scheveloff",
- "auto": true,
+ "auto": false,
  "domain": "mreb.biz"
 }

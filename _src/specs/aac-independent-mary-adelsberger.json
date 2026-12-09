@@ -1,9 +1,9 @@
 {
  "slug": "aac-independent-mary-adelsberger",
- "company": "Aac Independent",
+ "company": "AAC Independent",
  "first_name": "Mary",
  "last_name": "Adelsberger",
- "auto": true,
+ "auto": false,
  "domain": "aacindependent.com",
  "logo": "aacindependent-com.png"
 }

@@ -1,9 +1,9 @@
 {
  "slug": "kjk-kathryn-king",
- "company": "Kjk",
+ "company": "KJK",
  "first_name": "Kathryn",
  "last_name": "King",
- "auto": true,
+ "auto": false,
  "domain": "kjkproperties.com",
  "logo": "kjkproperties-com.png"
 }

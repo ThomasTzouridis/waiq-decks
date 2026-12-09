@@ -1,8 +1,8 @@
 {
  "slug": "ehomes-bill-stobbe",
- "company": "Ehomes",
+ "company": "eHomes",
  "first_name": "Bill",
  "last_name": "Stobbe",
- "auto": true,
+ "auto": false,
  "domain": "ehomesrealty.ca"
 }

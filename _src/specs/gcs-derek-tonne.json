@@ -1,8 +1,8 @@
 {
  "slug": "gcs-derek-tonne",
- "company": "Gcs",
+ "company": "GCS",
  "first_name": "Derek",
  "last_name": "Tonne",
- "auto": true,
+ "auto": false,
  "domain": "gcsglassandmirror.com"
 }

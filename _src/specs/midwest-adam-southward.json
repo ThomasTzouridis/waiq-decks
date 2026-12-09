@@ -1,9 +1,9 @@
 {
  "slug": "midwest-adam-southward",
- "company": "Midwest",
+ "company": "Midwest Tower",
  "first_name": "Adam",
  "last_name": "Southward",
- "auto": true,
+ "auto": false,
  "domain": "midwesttowers.com",
  "logo": "midwesttowers-com.png"
 }

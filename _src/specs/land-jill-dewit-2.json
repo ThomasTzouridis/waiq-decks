@@ -1,9 +1,9 @@
 {
  "slug": "land-jill-dewit-2",
- "company": "Land",
+ "company": "Land Academy",
  "first_name": "Jill",
  "last_name": "DeWit",
- "auto": true,
+ "auto": false,
  "domain": "landacademy.com",
  "logo": "landacademy-com.png"
 }

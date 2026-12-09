@@ -1,9 +1,9 @@
 {
  "slug": "specified-david-yosso",
- "company": "Specified",
+ "company": "Specified Play Equipment",
  "first_name": "David",
  "last_name": "Yosso",
- "auto": true,
+ "auto": false,
  "domain": "specplay.com",
  "logo": "specplay-com.png"
 }

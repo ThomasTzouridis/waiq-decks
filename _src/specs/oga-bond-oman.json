@@ -1,9 +1,9 @@
 {
  "slug": "oga-bond-oman",
- "company": "Oga",
+ "company": "OGA",
  "first_name": "Bond",
  "last_name": "Oman",
- "auto": true,
+ "auto": false,
  "domain": "oman-gibson.com",
  "logo": "oman-gibson-com.png"
 }

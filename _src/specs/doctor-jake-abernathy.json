@@ -1,9 +1,9 @@
 {
  "slug": "doctor-jake-abernathy",
- "company": "Doctor",
+ "company": "Doctor Asphalt",
  "first_name": "Jake",
  "last_name": "Abernathy",
- "auto": true,
+ "auto": false,
  "domain": "doctorasphaltllc.com",
  "logo": "doctorasphaltllc-com.png"
 }

@@ -1,9 +1,9 @@
 {
  "slug": "jks-jeremy-sager-2",
- "company": "Jks",
+ "company": "JKS",
  "first_name": "Jeremy",
  "last_name": "Sager",
- "auto": true,
+ "auto": false,
  "domain": "jkshomeimprovement.com",
  "logo": "jkshomeimprovement-com.png"
 }

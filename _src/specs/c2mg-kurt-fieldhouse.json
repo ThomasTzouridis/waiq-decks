@@ -1,9 +1,9 @@
 {
  "slug": "c2mg-kurt-fieldhouse",
- "company": "C2mg",
+ "company": "C2MG",
  "first_name": "Kurt",
  "last_name": "Fieldhouse",
- "auto": true,
+ "auto": false,
  "domain": "c2mgbuilders.com",
  "logo": "c2mgbuilders-com.png"
 }

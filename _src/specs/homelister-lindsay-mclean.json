@@ -1,8 +1,8 @@
 {
  "slug": "homelister-lindsay-mclean",
- "company": "Homelister",
+ "company": "HomeLister",
  "first_name": "Lindsay",
  "last_name": "McLean",
- "auto": true,
+ "auto": false,
  "domain": "homelister.com"
 }

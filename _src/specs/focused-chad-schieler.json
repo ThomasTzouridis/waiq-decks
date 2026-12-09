@@ -1,9 +1,9 @@
 {
  "slug": "focused-chad-schieler",
- "company": "Focused",
+ "company": "Focused Capital",
  "first_name": "Chad",
  "last_name": "Schieler",
- "auto": true,
+ "auto": false,
  "domain": "focusedcapital.com",
  "logo": "focusedcapital-com.png"
 }

@@ -1,9 +1,9 @@
 {
  "slug": "azcms-karen-kass",
- "company": "Azcms",
+ "company": "AZCMS",
  "first_name": "Karen",
  "last_name": "Kass",
- "auto": true,
+ "auto": false,
  "domain": "azcms.com",
  "logo": "azcms-com.png"
 }

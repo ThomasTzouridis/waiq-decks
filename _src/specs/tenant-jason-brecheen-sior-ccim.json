@@ -1,9 +1,9 @@
 {
  "slug": "tenant-jason-brecheen-sior-ccim",
- "company": "Tenant",
+ "company": "Tenant Services",
  "first_name": "Jason",
  "last_name": "Brecheen, SIOR, CCIM",
- "auto": true,
+ "auto": false,
  "domain": "tsgnational.com",
  "logo": "tsgnational-com.png"
 }

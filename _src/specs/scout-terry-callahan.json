@@ -1,9 +1,9 @@
 {
  "slug": "scout-terry-callahan",
- "company": "Scout",
+ "company": "Scout Services",
  "first_name": "Terry",
  "last_name": "Callahan",
- "auto": true,
+ "auto": false,
  "domain": "scoutservices.com",
  "logo": "scoutservices-com.png"
 }

@@ -1,8 +1,8 @@
 {
  "slug": "treehouse-clem-rinehart",
- "company": "Treehouse",
+ "company": "TreeHouse",
  "first_name": "Clem",
  "last_name": "Rinehart",
- "auto": true,
+ "auto": false,
  "domain": "treehousedenver.com"
 }

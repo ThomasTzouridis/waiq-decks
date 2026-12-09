@@ -1,9 +1,9 @@
 {
  "slug": "local-conor-crawford",
- "company": "Local",
+ "company": "Local Plumbing",
  "first_name": "Conor",
  "last_name": "Crawford",
- "auto": true,
+ "auto": false,
  "domain": "localplumbingca.com",
  "logo": "localplumbingca-com.png"
 }

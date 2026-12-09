@@ -1,8 +1,8 @@
 {
  "slug": "hvac-scott-turner",
- "company": "Hvac",
+ "company": "HVAC",
  "first_name": "Scott",
  "last_name": "Turner",
- "auto": true,
+ "auto": false,
  "domain": "makoind.com"
 }

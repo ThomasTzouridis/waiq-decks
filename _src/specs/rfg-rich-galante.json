@@ -1,9 +1,9 @@
 {
  "slug": "rfg-rich-galante",
- "company": "Rfg",
+ "company": "RFG",
  "first_name": "Rich",
  "last_name": "Galante",
- "auto": true,
+ "auto": false,
  "domain": "rfgelectric.com",
  "logo": "rfgelectric-com.png"
 }

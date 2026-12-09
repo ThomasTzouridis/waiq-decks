@@ -1,9 +1,9 @@
 {
  "slug": "jcs-ronald-chu",
- "company": "Jcs",
+ "company": "JCS",
  "first_name": "Ronald",
  "last_name": "Chu",
- "auto": true,
+ "auto": false,
  "domain": "jcsrestore.com",
  "logo": "jcsrestore-com.png"
 }

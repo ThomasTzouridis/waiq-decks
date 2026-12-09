@@ -1,9 +1,9 @@
 {
  "slug": "o-kane-cregg-diarmuid-cregg",
- "company": "O'kane Cregg",
+ "company": "O'Kane Cregg",
  "first_name": "Diarmuid",
  "last_name": "Cregg",
- "auto": true,
+ "auto": false,
  "domain": "okanesteel.com",
  "logo": "okanesteel-com.png"
 }

@@ -1,9 +1,9 @@
 {
  "slug": "obvious-tyler-miller",
- "company": "Obvious",
+ "company": "Obvious Real Estate",
  "first_name": "Tyler",
  "last_name": "Miller",
- "auto": true,
+ "auto": false,
  "domain": "obviousrealestate.com",
  "logo": "obviousrealestate-com.png"
 }

@@ -1,8 +1,8 @@
 {
  "slug": "authority-jim-clark",
- "company": "Authority",
+ "company": "Authority Real Estate",
  "first_name": "Jim",
  "last_name": "Clark",
- "auto": true,
+ "auto": false,
  "domain": "authorityre.com"
 }

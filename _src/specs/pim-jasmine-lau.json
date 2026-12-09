@@ -1,9 +1,9 @@
 {
  "slug": "pim-jasmine-lau",
- "company": "Pim",
+ "company": "PIM",
  "first_name": "Jasmine",
  "last_name": "Lau",
- "auto": true,
+ "auto": false,
  "domain": "pimcorp.com",
  "logo": "pimcorp-com.png"
 }

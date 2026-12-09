@@ -1,8 +1,8 @@
 {
  "slug": "gdf-mark-shub",
- "company": "Gdf",
+ "company": "GDF",
  "first_name": "Mark",
  "last_name": "Shub",
- "auto": true,
+ "auto": false,
  "domain": "gdfproperties.com"
 }

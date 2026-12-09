@@ -1,9 +1,9 @@
 {
  "slug": "pleasant-kelly-slater",
- "company": "Pleasant",
+ "company": "Pleasant Landscapes",
  "first_name": "Kelly",
  "last_name": "Slater",
- "auto": true,
+ "auto": false,
  "domain": "pleasantlandscapes.com",
  "logo": "pleasantlandscapes-com.png"
 }

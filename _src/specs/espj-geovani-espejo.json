@@ -1,9 +1,9 @@
 {
  "slug": "espj-geovani-espejo",
- "company": "Espj",
+ "company": "ESPJ",
  "first_name": "Geovani",
  "last_name": "Espejo",
- "auto": true,
+ "auto": false,
  "domain": "espjconstruction.com",
  "logo": "espjconstruction-com.png"
 }

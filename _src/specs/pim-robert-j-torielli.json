@@ -1,9 +1,9 @@
 {
  "slug": "pim-robert-j-torielli",
- "company": "Pim",
+ "company": "PIM",
  "first_name": "Robert J.",
  "last_name": "Torielli",
- "auto": true,
+ "auto": false,
  "domain": "pimcorp.com",
  "logo": "pimcorp-com.png"
 }

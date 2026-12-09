@@ -1,9 +1,9 @@
 {
  "slug": "dynamic-damon-porter",
- "company": "Dynamic",
+ "company": "Dynamic Real Estate",
  "first_name": "Damon",
  "last_name": "Porter",
- "auto": true,
+ "auto": false,
  "domain": "dynamicdevco.com",
  "logo": "dynamicdevco-com.png"
 }

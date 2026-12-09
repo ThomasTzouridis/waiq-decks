@@ -1,9 +1,9 @@
 {
  "slug": "restopros-brett-a-jordan",
- "company": "Restopros",
+ "company": "RestoPros",
  "first_name": "Brett A",
  "last_name": "Jordan",
- "auto": true,
+ "auto": false,
  "domain": "restopros.com",
  "logo": "restopros-com.png"
 }

@@ -1,9 +1,9 @@
 {
  "slug": "affiliated-jeff-burns",
- "company": "Affiliated",
+ "company": "Affiliated Development",
  "first_name": "Jeff",
  "last_name": "Burns",
- "auto": true,
+ "auto": false,
  "domain": "affiliateddevelopment.com",
  "logo": "affiliateddevelopment-com.png"
 }

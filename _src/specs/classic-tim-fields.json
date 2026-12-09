@@ -1,9 +1,9 @@
 {
  "slug": "classic-tim-fields",
- "company": "Classic",
+ "company": "Classic Contracting",
  "first_name": "Tim",
  "last_name": "Fields",
- "auto": true,
+ "auto": false,
  "domain": "roofsbyclassic.com",
  "logo": "roofsbyclassic-com.png"
 }

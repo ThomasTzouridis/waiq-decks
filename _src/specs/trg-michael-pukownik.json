@@ -1,8 +1,8 @@
 {
  "slug": "trg-michael-pukownik",
- "company": "Trg",
+ "company": "TRG",
  "first_name": "Michael",
  "last_name": "Pukownik",
- "auto": true,
+ "auto": false,
  "domain": "therentalgirl.com"
 }

@@ -1,9 +1,9 @@
 {
  "slug": "professional-asset-pam-blanco-2",
- "company": "Professional Asset",
+ "company": "Professional Asset Management",
  "first_name": "Pam",
  "last_name": "Blanco",
- "auto": true,
+ "auto": false,
  "domain": "pamtexas.com",
  "logo": "pamtexas-com.png"
 }

@@ -1,9 +1,9 @@
 {
  "slug": "one-property-monica-bresofski",
- "company": "One Property",
+ "company": "ONE Property",
  "first_name": "Monica",
  "last_name": "Bresofski",
- "auto": true,
+ "auto": false,
  "domain": "onepropertygrp.com",
  "logo": "onepropertygrp-com.png"
 }

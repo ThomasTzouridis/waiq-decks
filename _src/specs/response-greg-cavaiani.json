@@ -1,9 +1,9 @@
 {
  "slug": "response-greg-cavaiani",
- "company": "Response",
+ "company": "Response Realtors",
  "first_name": "Greg",
  "last_name": "Cavaiani",
- "auto": true,
+ "auto": false,
  "domain": "responserealtors.com",
  "logo": "responserealtors-com.png"
 }

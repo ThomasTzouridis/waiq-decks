@@ -1,9 +1,9 @@
 {
  "slug": "signature-david-ma",
- "company": "Signature",
+ "company": "Signature Real Estate",
  "first_name": "David",
  "last_name": "Ma",
- "auto": true,
+ "auto": false,
  "domain": "resignature.com",
  "logo": "resignature-com.png"
 }

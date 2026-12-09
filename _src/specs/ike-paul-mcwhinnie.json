@@ -1,9 +1,9 @@
 {
  "slug": "ike-paul-mcwhinnie",
- "company": "Ike",
+ "company": "IKE",
  "first_name": "Paul",
  "last_name": "McWhinnie",
- "auto": true,
+ "auto": false,
  "domain": "ikeelec.com",
  "logo": "ikeelec-com.png"
 }

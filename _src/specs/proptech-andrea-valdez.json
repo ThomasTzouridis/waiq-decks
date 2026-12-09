@@ -1,9 +1,9 @@
 {
  "slug": "proptech-andrea-valdez",
- "company": "Proptech",
+ "company": "PropTech",
  "first_name": "Andrea",
  "last_name": "Valdez",
- "auto": true,
+ "auto": false,
  "domain": "proptechlatam.com",
  "logo": "proptechlatam-com.png"
 }

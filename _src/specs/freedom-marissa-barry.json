@@ -1,9 +1,9 @@
 {
  "slug": "freedom-marissa-barry",
- "company": "Freedom",
+ "company": "Freedom Code Compliance",
  "first_name": "Marissa",
  "last_name": "Barry",
- "auto": true,
+ "auto": false,
  "domain": "freedomcodecompliance.com",
  "logo": "freedomcodecompliance-com.png"
 }

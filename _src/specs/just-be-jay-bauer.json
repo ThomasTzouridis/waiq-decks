@@ -1,8 +1,8 @@
 {
  "slug": "just-be-jay-bauer",
- "company": "Just Be",
+ "company": "Just BE",
  "first_name": "Jay",
  "last_name": "Bauer",
- "auto": true,
+ "auto": false,
  "domain": "justbere.com"
 }

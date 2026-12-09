@@ -1,8 +1,8 @@
 {
  "slug": "city2shore-arete-rennie-barton",
- "company": "City2shore Arete",
+ "company": "City2Shore Arete",
  "first_name": "Rennie",
  "last_name": "Barton",
- "auto": true,
+ "auto": false,
  "domain": "aretecollection.city2shore.com"
 }

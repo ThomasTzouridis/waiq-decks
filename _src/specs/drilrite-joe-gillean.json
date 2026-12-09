@@ -1,9 +1,9 @@
 {
  "slug": "drilrite-joe-gillean",
- "company": "Drilrite",
+ "company": "DrilRite",
  "first_name": "Joe",
  "last_name": "Gillean",
- "auto": true,
+ "auto": false,
  "domain": "drilrite.net",
  "logo": "drilrite-net.png"
 }

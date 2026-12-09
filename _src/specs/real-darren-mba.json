@@ -1,9 +1,9 @@
 {
  "slug": "real-darren-mba",
- "company": "Real",
+ "company": "Real Strategy Advisors",
  "first_name": "Darren",
  "last_name": "MBA",
- "auto": true,
+ "auto": false,
  "domain": "realstrategy.com",
  "logo": "realstrategy-com.png"
 }

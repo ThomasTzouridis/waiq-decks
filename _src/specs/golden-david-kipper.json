@@ -1,9 +1,9 @@
 {
  "slug": "golden-david-kipper",
- "company": "Golden",
+ "company": "Golden Real Estate",
  "first_name": "David",
  "last_name": "Kipper",
- "auto": true,
+ "auto": false,
  "domain": "goldenrealestatepm.com",
  "logo": "goldenrealestatepm-com.png"
 }

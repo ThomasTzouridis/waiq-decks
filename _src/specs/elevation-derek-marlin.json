@@ -1,9 +1,9 @@
 {
  "slug": "elevation-derek-marlin",
- "company": "Elevation",
+ "company": "Elevation Investment",
  "first_name": "Derek",
  "last_name": "Marlin",
- "auto": true,
+ "auto": false,
  "domain": "elevationinvest.com",
  "logo": "elevationinvest-com.png"
 }

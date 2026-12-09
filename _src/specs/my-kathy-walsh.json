@@ -1,8 +1,8 @@
 {
  "slug": "my-kathy-walsh",
- "company": "My",
+ "company": "My Appraisal Office",
  "first_name": "Kathy",
  "last_name": "Walsh",
- "auto": true,
+ "auto": false,
  "domain": "myappraisaloffice.net"
 }

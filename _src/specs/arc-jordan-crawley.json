@@ -1,9 +1,9 @@
 {
  "slug": "arc-jordan-crawley",
- "company": "Arc",
+ "company": "ARC",
  "first_name": "Jordan",
  "last_name": "Crawley",
- "auto": true,
+ "auto": false,
  "domain": "arcgc.com",
  "logo": "arcgc-com.png"
 }

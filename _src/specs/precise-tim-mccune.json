@@ -1,9 +1,9 @@
 {
  "slug": "precise-tim-mccune",
- "company": "Precise",
+ "company": "Precise Welding",
  "first_name": "Tim",
  "last_name": "Mccune",
- "auto": true,
+ "auto": false,
  "domain": "precisews.com",
  "logo": "precisews-com.png"
 }

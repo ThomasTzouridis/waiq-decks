@@ -1,9 +1,9 @@
 {
  "slug": "welease-yesenia-nogales",
- "company": "Welease",
+ "company": "WeLease",
  "first_name": "Yesenia",
  "last_name": "Nogales",
- "auto": true,
+ "auto": false,
  "domain": "weleaseusa.com",
  "logo": "weleaseusa-com.png"
 }

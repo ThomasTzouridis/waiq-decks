@@ -1,8 +1,8 @@
 {
  "slug": "gcs-chris-phillips",
- "company": "Gcs",
+ "company": "GCS",
  "first_name": "Chris",
  "last_name": "Phillips",
- "auto": true,
+ "auto": false,
  "domain": "gcsglassandmirror.com"
 }

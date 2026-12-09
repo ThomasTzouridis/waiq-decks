@@ -1,9 +1,9 @@
 {
  "slug": "the-city-scott-smithee",
- "company": "The City",
+ "company": "The City Rebar",
  "first_name": "Scott",
  "last_name": "Smithee",
- "auto": true,
+ "auto": false,
  "domain": "thecityrebar.com",
  "logo": "thecityrebar-com.png"
 }

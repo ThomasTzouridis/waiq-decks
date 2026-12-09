@@ -1,9 +1,9 @@
 {
  "slug": "ares-jeff-harpster",
- "company": "Ares",
+ "company": "ARES",
  "first_name": "Jeff",
  "last_name": "Harpster",
- "auto": true,
+ "auto": false,
  "domain": "aresretailsolutions.com",
  "logo": "aresretailsolutions-com.png"
 }

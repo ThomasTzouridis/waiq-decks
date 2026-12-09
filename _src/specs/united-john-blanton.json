@@ -1,9 +1,9 @@
 {
  "slug": "united-john-blanton",
- "company": "United",
+ "company": "United Floor Coatings",
  "first_name": "John",
  "last_name": "Blanton",
- "auto": true,
+ "auto": false,
  "domain": "unitedfloorcoatings.com",
  "logo": "unitedfloorcoatings-com.png"
 }

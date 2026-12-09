@@ -1,9 +1,9 @@
 {
  "slug": "render-joel-davies",
- "company": "Render",
+ "company": "Render Developments",
  "first_name": "Joel",
  "last_name": "Davies",
- "auto": true,
+ "auto": false,
  "domain": "renderdevelopments.com",
  "logo": "renderdevelopments-com.png"
 }

@@ -1,9 +1,9 @@
 {
  "slug": "res-andy-white",
- "company": "Res",
+ "company": "RES",
  "first_name": "Andy",
  "last_name": "White",
- "auto": true,
+ "auto": false,
  "domain": "resauctions.com",
  "logo": "resauctions-com.png"
 }

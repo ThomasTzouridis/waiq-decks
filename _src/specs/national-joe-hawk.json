@@ -1,9 +1,9 @@
 {
  "slug": "national-joe-hawk",
- "company": "National",
+ "company": "National Home Builders",
  "first_name": "Joe",
  "last_name": "Hawk",
- "auto": true,
+ "auto": false,
  "domain": "nationalhomebuild.com",
  "logo": "nationalhomebuild-com.png"
 }

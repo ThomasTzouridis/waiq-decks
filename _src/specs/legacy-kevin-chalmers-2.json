@@ -1,9 +1,9 @@
 {
  "slug": "legacy-kevin-chalmers-2",
- "company": "Legacy",
+ "company": "Legacy REI",
  "first_name": "Kevin",
  "last_name": "Chalmers",
- "auto": true,
+ "auto": false,
  "domain": "legacyreigroup.com",
  "logo": "legacyreigroup-com.png"
 }

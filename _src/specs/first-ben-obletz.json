@@ -1,8 +1,8 @@
 {
  "slug": "first-ben-obletz",
- "company": "First",
+ "company": "First Amherst",
  "first_name": "Ben",
  "last_name": "Obletz",
- "auto": true,
+ "auto": false,
  "domain": "firstamherst.com"
 }

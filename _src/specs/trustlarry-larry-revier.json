@@ -1,9 +1,9 @@
 {
  "slug": "trustlarry-larry-revier",
- "company": "Trustlarry",
+ "company": "TrustLarry",
  "first_name": "Larry",
  "last_name": "Revier",
- "auto": true,
+ "auto": false,
  "domain": "trustlarry.com",
  "logo": "trustlarry-com.png"
 }

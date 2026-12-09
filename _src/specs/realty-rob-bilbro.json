@@ -1,9 +1,9 @@
 {
  "slug": "realty-rob-bilbro",
- "company": "Realty",
+ "company": "Realty Consultants",
  "first_name": "Rob",
  "last_name": "Bilbro",
- "auto": true,
+ "auto": false,
  "domain": "rentrrc.com",
  "logo": "rentrrc-com.png"
 }

@@ -1,9 +1,9 @@
 {
  "slug": "wcp-dave-notte",
- "company": "Wcp",
+ "company": "WCP",
  "first_name": "Dave",
  "last_name": "Notte",
- "auto": true,
+ "auto": false,
  "domain": "wcpbuildingrenewal.com",
  "logo": "wcpbuildingrenewal-com.png"
 }

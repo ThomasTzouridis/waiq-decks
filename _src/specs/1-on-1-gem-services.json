@@ -1,9 +1,9 @@
 {
  "slug": "1-on-1-gem-services",
- "company": "1 On 1",
+ "company": "1 On 1 Real Estate",
  "first_name": "GEM",
  "last_name": "SERVICES",
- "auto": true,
+ "auto": false,
  "domain": "1on1realestate.com",
  "logo": "1on1realestate-com.png"
 }

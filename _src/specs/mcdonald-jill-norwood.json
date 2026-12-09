@@ -1,9 +1,9 @@
 {
  "slug": "mcdonald-jill-norwood",
- "company": "Mcdonald",
+ "company": "McDonald",
  "first_name": "Jill",
  "last_name": "Norwood",
- "auto": true,
+ "auto": false,
  "domain": "mcdco.com",
  "logo": "mcdco-com.png"
 }

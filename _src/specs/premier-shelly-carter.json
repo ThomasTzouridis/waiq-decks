@@ -1,9 +1,9 @@
 {
  "slug": "premier-shelly-carter",
- "company": "Premier",
+ "company": "Premier Property Management",
  "first_name": "Shelly",
  "last_name": "Carter",
- "auto": true,
+ "auto": false,
  "domain": "rentwithpremier.com",
  "logo": "rentwithpremier-com.png"
 }

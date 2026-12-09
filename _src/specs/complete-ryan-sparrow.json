@@ -1,9 +1,9 @@
 {
  "slug": "complete-ryan-sparrow",
- "company": "Complete",
+ "company": "Complete Framing",
  "first_name": "Ryan",
  "last_name": "Sparrow",
- "auto": true,
+ "auto": false,
  "domain": "completeframingsolutions.com",
  "logo": "completeframingsolutions-com.png"
 }

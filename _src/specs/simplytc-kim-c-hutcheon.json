@@ -1,9 +1,9 @@
 {
  "slug": "simplytc-kim-c-hutcheon",
- "company": "Simplytc",
+ "company": "SimplyTC",
  "first_name": "Kim C",
  "last_name": "Hutcheon",
- "auto": true,
+ "auto": false,
  "domain": "simplytc.com",
  "logo": "simplytc-com.png"
 }

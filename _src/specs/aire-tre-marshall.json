@@ -1,9 +1,9 @@
 {
  "slug": "aire-tre-marshall",
- "company": "Aire",
+ "company": "AIRE",
  "first_name": "Tre",
  "last_name": "Marshall",
- "auto": true,
+ "auto": false,
  "domain": "airedevelopmentgroup.com",
  "logo": "airedevelopmentgroup-com.png"
 }

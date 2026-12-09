@@ -1,8 +1,8 @@
 {
  "slug": "ecorehab-jason-haney",
- "company": "Ecorehab",
+ "company": "ecoREHAB",
  "first_name": "Jason",
  "last_name": "Haney",
- "auto": true,
+ "auto": false,
  "domain": "ecorehab.org"
 }

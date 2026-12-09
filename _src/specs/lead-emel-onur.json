@@ -1,9 +1,9 @@
 {
  "slug": "lead-emel-onur",
- "company": "Lead",
+ "company": "LEAD",
  "first_name": "Emel",
  "last_name": "Onur",
- "auto": true,
+ "auto": false,
  "domain": "leadconsultingusa.com",
  "logo": "leadconsultingusa-com.png"
 }

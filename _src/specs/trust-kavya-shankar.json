@@ -1,9 +1,9 @@
 {
  "slug": "trust-kavya-shankar",
- "company": "Trust",
+ "company": "Trust Neighborhoods",
  "first_name": "Kavya",
  "last_name": "Shankar",
- "auto": true,
+ "auto": false,
  "domain": "trustneighborhoods.com",
  "logo": "trustneighborhoods-com.png"
 }

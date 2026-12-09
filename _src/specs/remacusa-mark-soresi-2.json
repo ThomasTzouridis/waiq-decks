@@ -1,9 +1,9 @@
 {
  "slug": "remacusa-mark-soresi-2",
- "company": "Remacusa",
+ "company": "RemacUSA",
  "first_name": "Mark",
  "last_name": "Soresi",
- "auto": true,
+ "auto": false,
  "domain": "remac.com",
  "logo": "remac-com.png"
 }

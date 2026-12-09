@@ -1,8 +1,8 @@
 {
  "slug": "zlc-tisza-shastid",
- "company": "Zlc",
+ "company": "ZLC",
  "first_name": "Tisza",
  "last_name": "Shastid",
- "auto": true,
+ "auto": false,
  "domain": "zlccorp.com"
 }

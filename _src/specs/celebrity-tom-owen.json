@@ -1,8 +1,8 @@
 {
  "slug": "celebrity-tom-owen",
- "company": "Celebrity",
+ "company": "Celebrity Agent",
  "first_name": "Tom",
  "last_name": "Owen",
- "auto": true,
+ "auto": false,
  "domain": "celebrityagent.com"
 }

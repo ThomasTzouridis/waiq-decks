@@ -1,9 +1,9 @@
 {
  "slug": "abk-jeff-mccallum",
- "company": "Abk",
+ "company": "ABK",
  "first_name": "Jeff",
  "last_name": "McCallum",
- "auto": true,
+ "auto": false,
  "domain": "myabk.com",
  "logo": "myabk-com.png"
 }

@@ -1,9 +1,9 @@
 {
  "slug": "rocket-james-elbert",
- "company": "Rocket",
+ "company": "Rocket Electric",
  "first_name": "James",
  "last_name": "Elbert",
- "auto": true,
+ "auto": false,
  "domain": "rocketelectric.net",
  "logo": "rocketelectric-net.png"
 }

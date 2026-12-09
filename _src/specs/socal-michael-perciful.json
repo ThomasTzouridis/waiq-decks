@@ -1,8 +1,8 @@
 {
  "slug": "socal-michael-perciful",
- "company": "Socal",
+ "company": "SoCal",
  "first_name": "Michael",
  "last_name": "Perciful",
- "auto": true,
+ "auto": false,
  "domain": "michaelperciful.com"
 }

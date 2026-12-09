@@ -1,9 +1,9 @@
 {
  "slug": "compass-allan-arias",
- "company": "Compass",
+ "company": "Compass Constructors",
  "first_name": "Allan",
  "last_name": "Arias",
- "auto": true,
+ "auto": false,
  "domain": "compassconstructors.com",
  "logo": "compassconstructors-com.png"
 }

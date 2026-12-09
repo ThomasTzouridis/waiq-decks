@@ -1,9 +1,9 @@
 {
  "slug": "jpi-josh-rae",
- "company": "Jpi",
+ "company": "JPI",
  "first_name": "Josh",
  "last_name": "Rae",
- "auto": true,
+ "auto": false,
  "domain": "jpiexecutivesearch.com",
  "logo": "jpiexecutivesearch-com.png"
 }

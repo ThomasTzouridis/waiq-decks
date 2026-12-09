@@ -1,9 +1,9 @@
 {
  "slug": "heritage-dave-davis",
- "company": "Heritage",
+ "company": "Texas Heritage Surveying",
  "first_name": "Dave",
  "last_name": "Davis",
- "auto": true,
+ "auto": false,
  "domain": "txheritage.com",
  "logo": "txheritage-com.png"
 }

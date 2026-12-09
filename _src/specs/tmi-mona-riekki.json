@@ -1,9 +1,9 @@
 {
  "slug": "tmi-mona-riekki",
- "company": "Tmi",
+ "company": "TMI",
  "first_name": "Mona",
  "last_name": "Riekki",
- "auto": true,
+ "auto": false,
  "domain": "tmirealty.net",
  "logo": "tmirealty-net.png"
 }

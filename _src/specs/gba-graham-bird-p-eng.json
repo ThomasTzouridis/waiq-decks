@@ -1,9 +1,9 @@
 {
  "slug": "gba-graham-bird-p-eng",
- "company": "Gba",
+ "company": "GBA",
  "first_name": "Graham",
  "last_name": "Bird, P.Eng.",
- "auto": true,
+ "auto": false,
  "domain": "gbagroup.ca",
  "logo": "gbagroup-ca.png"
 }

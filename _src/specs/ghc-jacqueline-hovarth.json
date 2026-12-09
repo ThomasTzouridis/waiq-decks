@@ -1,8 +1,8 @@
 {
  "slug": "ghc-jacqueline-hovarth",
- "company": "Ghc",
+ "company": "GHC",
  "first_name": "Jacqueline",
  "last_name": "Hovarth",
- "auto": true,
+ "auto": false,
  "domain": "ghchousing.com"
 }

@@ -1,8 +1,8 @@
 {
  "slug": "fivestar-scott-chester",
- "company": "Fivestar",
+ "company": "FiveSTAR",
  "first_name": "Scott",
  "last_name": "Chester",
- "auto": true,
+ "auto": false,
  "domain": "fivestarlandscape.com"
 }

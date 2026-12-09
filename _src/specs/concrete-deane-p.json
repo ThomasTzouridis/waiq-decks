@@ -1,9 +1,9 @@
 {
  "slug": "concrete-deane-p",
- "company": "Concrete",
+ "company": "Concrete Tailors",
  "first_name": "Deane",
  "last_name": "P.",
- "auto": true,
+ "auto": false,
  "domain": "concretetailors.com",
  "logo": "concretetailors-com.png"
 }

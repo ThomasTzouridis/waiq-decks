@@ -1,9 +1,9 @@
 {
  "slug": "triangle-vince-tickel",
- "company": "Triangle",
+ "company": "Triangle Properties",
  "first_name": "Vince",
  "last_name": "Tickel",
- "auto": true,
+ "auto": false,
  "domain": "trianglepropertiesllc.com",
  "logo": "trianglepropertiesllc-com.png"
 }

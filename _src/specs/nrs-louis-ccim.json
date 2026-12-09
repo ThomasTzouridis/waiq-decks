@@ -1,9 +1,9 @@
 {
  "slug": "nrs-louis-ccim",
- "company": "Nrs",
+ "company": "NRS",
  "first_name": "Louis",
  "last_name": "CCIM",
- "auto": true,
+ "auto": false,
  "domain": "nrsrentals.com",
  "logo": "nrsrentals-com.png"
 }

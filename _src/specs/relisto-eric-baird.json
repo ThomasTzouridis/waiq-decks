@@ -1,9 +1,9 @@
 {
  "slug": "relisto-eric-baird",
- "company": "Relisto",
+ "company": "ReLISTO",
  "first_name": "Eric",
  "last_name": "Baird",
- "auto": true,
+ "auto": false,
  "domain": "relisto.com",
  "logo": "relisto-com.png"
 }

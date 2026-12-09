@@ -1,9 +1,9 @@
 {
  "slug": "advanced-billy-schrero",
- "company": "Advanced",
+ "company": "Advanced Sprinkler",
  "first_name": "Billy",
  "last_name": "Schrero",
- "auto": true,
+ "auto": false,
  "domain": "advancedsprinkler.com",
  "logo": "advancedsprinkler-com.png"
 }

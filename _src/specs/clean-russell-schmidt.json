@@ -1,9 +1,9 @@
 {
  "slug": "clean-russell-schmidt",
- "company": "Clean",
+ "company": "Clean Construction",
  "first_name": "Russell",
  "last_name": "Schmidt",
- "auto": true,
+ "auto": false,
  "domain": "cleancbs.com",
  "logo": "cleancbs-com.png"
 }

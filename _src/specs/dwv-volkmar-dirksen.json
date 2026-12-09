@@ -1,9 +1,9 @@
 {
  "slug": "dwv-volkmar-dirksen",
- "company": "Dwv",
+ "company": "DWV",
  "first_name": "Volkmar",
  "last_name": "Dirksen",
- "auto": true,
+ "auto": false,
  "domain": "dwvinvestments.com",
  "logo": "dwvinvestments-com.png"
 }

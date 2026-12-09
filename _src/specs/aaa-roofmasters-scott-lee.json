@@ -1,8 +1,8 @@
 {
  "slug": "aaa-roofmasters-scott-lee",
- "company": "Aaa Roofmasters",
+ "company": "AAA Roofmasters",
  "first_name": "Scott",
  "last_name": "Lee",
- "auto": true,
+ "auto": false,
  "domain": "aaaroofmasters.com"
 }

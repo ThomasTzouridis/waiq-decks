@@ -1,9 +1,9 @@
 {
  "slug": "premier-jake-everdeen",
- "company": "Premier",
+ "company": "Premier Components",
  "first_name": "Jake",
  "last_name": "Everdeen",
- "auto": true,
+ "auto": false,
  "domain": "premier-com.com",
  "logo": "premier-com-com.png"
 }

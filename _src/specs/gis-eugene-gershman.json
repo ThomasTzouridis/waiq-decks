@@ -1,8 +1,8 @@
 {
  "slug": "gis-eugene-gershman",
- "company": "Gis",
+ "company": "GIS",
  "first_name": "Eugene",
  "last_name": "Gershman",
- "auto": true,
+ "auto": false,
  "domain": "giscompanies.co"
 }

@@ -1,9 +1,9 @@
 {
  "slug": "lifestyle-nat-creary",
- "company": "Lifestyle",
+ "company": "Lifestyle Group",
  "first_name": "Nat",
  "last_name": "Creary",
- "auto": true,
+ "auto": false,
  "domain": "lifestylegroup.com",
  "logo": "lifestylegroup-com.png"
 }

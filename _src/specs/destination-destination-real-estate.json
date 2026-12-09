@@ -1,9 +1,9 @@
 {
  "slug": "destination-destination-real-estate",
- "company": "Destination",
+ "company": "Destination Real Estate",
  "first_name": "Destination",
  "last_name": "Real Estate",
- "auto": true,
+ "auto": false,
  "domain": "destinationrealestate.com",
  "logo": "destinationrealestate-com.png"
 }

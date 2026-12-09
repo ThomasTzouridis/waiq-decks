@@ -1,8 +1,8 @@
 {
  "slug": "fine-john-teinert",
- "company": "Fine",
+ "company": "Austin Fine Properties",
  "first_name": "John",
  "last_name": "Teinert",
- "auto": true,
+ "auto": false,
  "domain": "austinfineproperties.com"
 }

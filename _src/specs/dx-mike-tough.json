@@ -1,9 +1,9 @@
 {
  "slug": "dx-mike-tough",
- "company": "Dx",
+ "company": "DX",
  "first_name": "Mike",
  "last_name": "Tough",
- "auto": true,
+ "auto": false,
  "domain": "dxss.ca",
  "logo": "dxss-ca.png"
 }

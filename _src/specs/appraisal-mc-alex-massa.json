@@ -1,9 +1,9 @@
 {
  "slug": "appraisal-mc-alex-massa",
- "company": "Appraisal Mc",
+ "company": "Appraisal MC",
  "first_name": "Alex",
  "last_name": "Massa",
- "auto": true,
+ "auto": false,
  "domain": "appraisalmc.com",
  "logo": "appraisalmc-com.png"
 }

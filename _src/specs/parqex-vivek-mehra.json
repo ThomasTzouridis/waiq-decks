@@ -1,9 +1,9 @@
 {
  "slug": "parqex-vivek-mehra",
- "company": "Parqex",
+ "company": "ParqEx",
  "first_name": "Vivek",
  "last_name": "Mehra",
- "auto": true,
+ "auto": false,
  "domain": "parqex.com",
  "logo": "parqex-com.png"
 }

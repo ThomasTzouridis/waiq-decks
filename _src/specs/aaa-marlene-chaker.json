@@ -1,9 +1,9 @@
 {
  "slug": "aaa-marlene-chaker",
- "company": "Aaa",
+ "company": "AAA",
  "first_name": "Marlene",
  "last_name": "Chaker",
- "auto": true,
+ "auto": false,
  "domain": "aaa-amc.net",
  "logo": "aaa-amc-net.png"
 }

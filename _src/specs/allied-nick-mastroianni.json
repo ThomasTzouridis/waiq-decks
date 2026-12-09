@@ -1,9 +1,9 @@
 {
  "slug": "allied-nick-mastroianni",
- "company": "Allied",
+ "company": "Allied Capital",
  "first_name": "Nick",
  "last_name": "Mastroianni",
- "auto": true,
+ "auto": false,
  "domain": "alliedcapitalanddevelopment.com",
  "logo": "alliedcapitalanddevelopment-com.png"
 }

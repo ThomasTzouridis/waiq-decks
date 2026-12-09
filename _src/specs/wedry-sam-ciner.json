@@ -1,9 +1,9 @@
 {
  "slug": "wedry-sam-ciner",
- "company": "Wedry",
+ "company": "WeDry",
  "first_name": "Sam",
  "last_name": "Ciner",
- "auto": true,
+ "auto": false,
  "domain": "wedryus.com",
  "logo": "wedryus-com.png"
 }

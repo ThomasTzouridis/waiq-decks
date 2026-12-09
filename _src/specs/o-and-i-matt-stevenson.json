@@ -1,9 +1,9 @@
 {
  "slug": "o-and-i-matt-stevenson",
- "company": "O&i",
+ "company": "O&I",
  "first_name": "Matt",
  "last_name": "Stevenson",
- "auto": true,
+ "auto": false,
  "domain": "oandidevelopment.com",
  "logo": "oandidevelopment-com.png"
 }

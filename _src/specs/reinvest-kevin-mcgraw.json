@@ -1,9 +1,9 @@
 {
  "slug": "reinvest-kevin-mcgraw",
- "company": "Reinvest",
+ "company": "REInvest",
  "first_name": "Kevin",
  "last_name": "McGraw",
- "auto": true,
+ "auto": false,
  "domain": "reinvestconsultants.com",
  "logo": "reinvestconsultants-com.png"
 }

@@ -1,9 +1,9 @@
 {
  "slug": "efi-danielle-foley",
- "company": "Efi",
+ "company": "EFI",
  "first_name": "Danielle",
  "last_name": "Foley",
- "auto": true,
+ "auto": false,
  "domain": "efiattachments.com",
  "logo": "efiattachments-com.png"
 }

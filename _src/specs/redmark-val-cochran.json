@@ -1,8 +1,8 @@
 {
  "slug": "redmark-val-cochran",
- "company": "Redmark",
+ "company": "RedMark",
  "first_name": "Val",
  "last_name": "Cochran",
- "auto": true,
+ "auto": false,
  "domain": "redmarkrealty.com"
 }

@@ -1,8 +1,8 @@
 {
  "slug": "design-build-dennis-brooks",
- "company": "Design Build",
+ "company": "Design Build Associates",
  "first_name": "Dennis",
  "last_name": "Brooks",
- "auto": true,
+ "auto": false,
  "domain": "dbuild.com"
 }

@@ -1,9 +1,9 @@
 {
  "slug": "o-and-i-kevin-tyler",
- "company": "O&i",
+ "company": "O&I",
  "first_name": "Kevin",
  "last_name": "Tyler",
- "auto": true,
+ "auto": false,
  "domain": "oandidevelopment.com",
  "logo": "oandidevelopment-com.png"
 }

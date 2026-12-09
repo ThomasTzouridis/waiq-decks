@@ -1,9 +1,9 @@
 {
  "slug": "blue-sky-scott-macdonald",
- "company": "Blue Sky",
+ "company": "Blue Sky Communities",
  "first_name": "Scott",
  "last_name": "Macdonald",
- "auto": true,
+ "auto": false,
  "domain": "blueskycommunities.com",
  "logo": "blueskycommunities-com.png"
 }

@@ -1,9 +1,9 @@
 {
  "slug": "crt-eric-ross",
- "company": "Crt",
+ "company": "CRT",
  "first_name": "Eric",
  "last_name": "Ross",
- "auto": true,
+ "auto": false,
  "domain": "crtmanage.com",
  "logo": "crtmanage-com.png"
 }

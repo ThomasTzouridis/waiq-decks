@@ -1,9 +1,9 @@
 {
  "slug": "connected-bill-horbaly",
- "company": "Connected",
+ "company": "Connected Technology",
  "first_name": "Bill",
  "last_name": "Horbaly",
- "auto": true,
+ "auto": false,
  "domain": "connected-technology.com",
  "logo": "connected-technology-com.png"
 }

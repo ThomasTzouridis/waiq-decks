@@ -1,9 +1,9 @@
 {
  "slug": "renew-jay-morgan",
- "company": "Renew",
+ "company": "ReNew",
  "first_name": "Jay",
  "last_name": "Morgan",
- "auto": true,
+ "auto": false,
  "domain": "renewreit.com",
  "logo": "renewreit-com.png"
 }

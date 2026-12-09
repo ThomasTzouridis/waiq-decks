@@ -1,9 +1,9 @@
 {
  "slug": "renew-jason-dodge",
- "company": "Renew",
+ "company": "Renew TN",
  "first_name": "Jason",
  "last_name": "Dodge",
- "auto": true,
+ "auto": false,
  "domain": "renewtn.com",
  "logo": "renewtn-com.png"
 }

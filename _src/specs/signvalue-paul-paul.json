@@ -1,9 +1,9 @@
 {
  "slug": "signvalue-paul-paul",
- "company": "Signvalue",
+ "company": "SignValue",
  "first_name": "Paul",
  "last_name": "Paul",
- "auto": true,
+ "auto": false,
  "domain": "signvalue.com",
  "logo": "signvalue-com.png"
 }

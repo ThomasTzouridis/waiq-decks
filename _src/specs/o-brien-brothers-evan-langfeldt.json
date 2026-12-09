@@ -1,9 +1,9 @@
 {
  "slug": "o-brien-brothers-evan-langfeldt",
- "company": "O'brien Brothers",
+ "company": "O'Brien Brothers",
  "first_name": "Evan",
  "last_name": "Langfeldt",
- "auto": true,
+ "auto": false,
  "domain": "obrienbrothersvt.com",
  "logo": "obrienbrothersvt-com.png"
 }

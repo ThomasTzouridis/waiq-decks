@@ -1,9 +1,9 @@
 {
  "slug": "vital-philip-barragan",
- "company": "Vital",
+ "company": "Vital Inspection Services",
  "first_name": "Philip",
  "last_name": "Barragan",
- "auto": true,
+ "auto": false,
  "domain": "vinspection.net",
  "logo": "vinspection-net.png"
 }

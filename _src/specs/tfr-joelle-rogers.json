@@ -1,9 +1,9 @@
 {
  "slug": "tfr-joelle-rogers",
- "company": "Tfr",
+ "company": "TFR",
  "first_name": "Joelle",
  "last_name": "Rogers",
- "auto": true,
+ "auto": false,
  "domain": "tfrbuilders.com",
  "logo": "tfrbuilders-com.png"
 }

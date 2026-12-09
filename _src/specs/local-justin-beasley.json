@@ -1,9 +1,9 @@
 {
  "slug": "local-justin-beasley",
- "company": "Local",
+ "company": "Local Development Group",
  "first_name": "Justin",
  "last_name": "Beasley",
- "auto": true,
+ "auto": false,
  "domain": "smokymountainhomesforsale.com",
  "logo": "smokymountainhomesforsale-com.png"
 }

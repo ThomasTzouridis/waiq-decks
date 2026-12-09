@@ -1,8 +1,8 @@
 {
  "slug": "mccann-clay-mccann",
- "company": "Mccann",
+ "company": "McCann",
  "first_name": "Clay",
  "last_name": "McCann",
- "auto": true,
+ "auto": false,
  "domain": "mccannls.com"
 }

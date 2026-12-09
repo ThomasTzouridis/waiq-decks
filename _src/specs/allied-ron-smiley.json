@@ -1,9 +1,9 @@
 {
  "slug": "allied-ron-smiley",
- "company": "Allied",
+ "company": "Allied Trenchless",
  "first_name": "Ron",
  "last_name": "Smiley",
- "auto": true,
+ "auto": false,
  "domain": "alliedtrenchless.com",
  "logo": "alliedtrenchless-com.png"
 }

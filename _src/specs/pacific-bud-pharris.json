@@ -1,9 +1,9 @@
 {
  "slug": "pacific-bud-pharris",
- "company": "Pacific",
+ "company": "Pacific Industrial",
  "first_name": "Bud",
  "last_name": "Pharris",
- "auto": true,
+ "auto": false,
  "domain": "pac-industrial.com",
  "logo": "pac-industrial-com.png"
 }

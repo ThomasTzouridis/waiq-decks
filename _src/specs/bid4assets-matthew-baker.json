@@ -1,8 +1,8 @@
 {
  "slug": "bid4assets-matthew-baker",
- "company": "Bid4assets",
+ "company": "Bid4Assets",
  "first_name": "Matthew",
  "last_name": "Baker",
- "auto": true,
+ "auto": false,
  "domain": "bid4assets.com"
 }

@@ -1,9 +1,9 @@
 {
  "slug": "elevation-brian-bornfleth",
- "company": "Elevation",
+ "company": "Elevation Property Management",
  "first_name": "Brian",
  "last_name": "Bornfleth",
- "auto": true,
+ "auto": false,
  "domain": "epmbend.com",
  "logo": "epmbend-com.png"
 }

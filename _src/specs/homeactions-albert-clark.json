@@ -1,9 +1,9 @@
 {
  "slug": "homeactions-albert-clark",
- "company": "Homeactions",
+ "company": "HomeActions",
  "first_name": "Albert",
  "last_name": "Clark",
- "auto": true,
+ "auto": false,
  "domain": "homeactions.net",
  "logo": "homeactions-net.png"
 }

@@ -1,9 +1,9 @@
 {
  "slug": "defoor-lloyd-defoor",
- "company": "Defoor",
+ "company": "DeFoor",
  "first_name": "Lloyd",
  "last_name": "DeFoor",
- "auto": true,
+ "auto": false,
  "domain": "defoorrealty.com",
  "logo": "defoorrealty-com.png"
 }

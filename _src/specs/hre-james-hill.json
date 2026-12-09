@@ -1,9 +1,9 @@
 {
  "slug": "hre-james-hill",
- "company": "Hre",
+ "company": "HRE",
  "first_name": "James",
  "last_name": "Hill",
- "auto": true,
+ "auto": false,
  "domain": "hreconstruction.com",
  "logo": "hreconstruction-com.png"
 }

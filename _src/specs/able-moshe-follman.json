@@ -1,9 +1,9 @@
 {
  "slug": "able-moshe-follman",
- "company": "Able",
+ "company": "Able Pave",
  "first_name": "Moshe",
  "last_name": "Follman",
- "auto": true,
+ "auto": false,
  "domain": "ablepave.com",
  "logo": "ablepave-com.png"
 }

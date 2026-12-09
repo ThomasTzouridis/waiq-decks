@@ -1,8 +1,8 @@
 {
  "slug": "prestige-eddie-harden",
- "company": "Prestige",
+ "company": "Prestige Alarm",
  "first_name": "Eddie",
  "last_name": "Harden",
- "auto": true,
+ "auto": false,
  "domain": "prestigealarm.com"
 }

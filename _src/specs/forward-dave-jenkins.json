@@ -1,8 +1,8 @@
 {
  "slug": "forward-dave-jenkins",
- "company": "Forward",
+ "company": "Forward Development",
  "first_name": "Dave",
  "last_name": "Jenkins",
- "auto": true,
+ "auto": false,
  "domain": "forwarddevgroup.com"
 }

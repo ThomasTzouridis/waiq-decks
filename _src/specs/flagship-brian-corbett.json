@@ -1,9 +1,9 @@
 {
  "slug": "flagship-brian-corbett",
- "company": "Flagship",
+ "company": "Flagship Property Management",
  "first_name": "Brian",
  "last_name": "Corbett",
- "auto": true,
+ "auto": false,
  "domain": "greenvilleproperty.management",
  "logo": "greenvilleproperty-management.png"
 }

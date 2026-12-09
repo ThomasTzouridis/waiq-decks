@@ -1,9 +1,9 @@
 {
  "slug": "district-michael-nygren",
- "company": "District",
+ "company": "District Group",
  "first_name": "Michael",
  "last_name": "Nygren",
- "auto": true,
+ "auto": false,
  "domain": "districtgroup.ca",
  "logo": "districtgroup-ca.png"
 }
