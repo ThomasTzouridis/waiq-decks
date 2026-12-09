@@ -22,7 +22,7 @@ Spec fields (JSON):
 import json, sys, os, html, datetime
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 BG = '#f5faf9'
-BOOK = 'https://api.leadconnectorhq.com/widget/bookings/waiqcalendar'
+BOOK = 'https://calendly.com/colleen-waiq/30min'
 O_HEAD = ("We look at how {co} runs today, find where the time gets lost, and rebuild those processes "
           "with your team so they run without you.")
 O_TARGET = "10 to 20 hours saved every week at {co}."

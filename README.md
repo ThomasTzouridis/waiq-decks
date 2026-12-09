@@ -8,7 +8,9 @@ Engine: same as AdVerdict / SharePay / Vistamails (reveal.js 1280x720 scroll vie
 1. Cover: WAIQ x lead (logo or name), "How we save <company> 10 to 20 hours per week", prepared for / by, date
 2. How we work: What we achieve (10 to 20 hours), How (we do the work), The guarantee (100% refund)
 3. More of our work: Shaylene video (3 property offers in 5 weeks) and the sober living case (36 documents, 5 workflows)
-4. Let's talk: booking button (https://api.leadconnectorhq.com/widget/bookings/waiqcalendar)
+4. Let's talk: booking button (https://calendly.com/colleen-waiq/30min, Colleen's Calendly since 2026-12-09)
+
+Tracking (2026-12-09): every deck posts open / slide / video / book / ping / leave beacons to the hub server (`webhook/waiq-deck-track`) and tags the Calendly link with `utm_source=waiq-deck`, `utm_campaign=<slug>`, read by `hr_track.py` (client `waiq`, sheet "WAIQ | Meetings & Tracking"). Our own browsers: open any deck once with `?waiqint=1` (undo `?waiqint=0`).
 
 ## All leads (tools/all_leads.py)
 ```

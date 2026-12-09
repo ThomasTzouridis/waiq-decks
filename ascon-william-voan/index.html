@@ -376,7 +376,7 @@ html.sphone .ctitle{font-size:19px;line-height:1.35;max-width:17em}
     <div class="top">
       <h2 class="in">Let's talk about Ascon.</h2>
       <span class="ul in" aria-hidden="true"></span>
-      <a class="btn in" href="https://api.leadconnectorhq.com/widget/bookings/waiqcalendar" target="_blank" rel="noopener">Book a call</a>
+      <a class="btn in" href="https://calendly.com/colleen-waiq/30min" target="_blank" rel="noopener">Book a call</a>
     </div>
     <div class="bot">
       <div class="pair in"><span class="brandmk"><img src="../assets/logos/waiq_logo.png" alt="WAIQ Foundations"></span><span class="x" aria-hidden="true"></span><img class="ll" src="../assets/leadlogos/asconpave-com.png" alt="Ascon" onerror="var s=document.createElement('span');s.className='co';s.textContent=this.alt;(this.closest('.llb')||this).replaceWith(s)"></div>
@@ -444,6 +444,29 @@ const fit=()=>sl.forEach(x=>{const s=x.querySelector('.s'),kids=[...s.children];
 (document.fonts?document.fonts.ready:Promise.resolve()).then(fit);addEventListener('load',fit);addEventListener('resize',fit);
 sc.addEventListener('scroll',()=>show(Math.round(sc.scrollTop/sc.clientHeight)),{passive:true});
 show(0);})();
+</script>
+<script>
+/* deck tracking: opens, deepest slide, time on deck and Book clicks -> hub server (logs/events.jsonl, path waiq-deck-track), read by hr_track.py (client waiq).
+   Calendly gets utm_source=waiq-deck, utm_campaign=<slug> and utm_content=<session> so a booking matches the lead even with another email.
+   Not tracked: bots/Playwright (navigator.webdriver) and our own browsers (open any deck once with ?waiqint=1, undo with ?waiqint=0). */
+(()=>{const H='https://macbook-air-von-thomas.tail94ea31.ts.net/webhook/waiq-deck-track',slug=(location.pathname.split('/').filter(Boolean).slice(-1)[0]||'').toLowerCase();
+let q=new URLSearchParams(location.search),int=false;try{if(q.get('waiqint')==='1')localStorage.waiq_int='1';if(q.get('waiqint')==='0')localStorage.removeItem('waiq_int');int=localStorage.waiq_int==='1'}catch(e){}
+if(!slug||navigator.webdriver||int)return;
+const sid=Math.random().toString(36).slice(2,10)+Date.now().toString(36);
+document.querySelectorAll('a[href*="calendly.com"]').forEach(a=>{try{const u=new URL(a.href);u.searchParams.set('utm_source','waiq-deck');u.searchParams.set('utm_campaign',slug);u.searchParams.set('utm_content',sid);a.href=u.toString()}catch(e){}});
+const send=(ev,x)=>{const b=JSON.stringify(Object.assign({slug,sid,ev,t:Date.now()},x||{}));try{if(navigator.sendBeacon&&navigator.sendBeacon(H,new Blob([b],{type:'text/plain'})))return}catch(e){}try{fetch(H,{method:'POST',body:b,keepalive:true,mode:'no-cors'})}catch(e){}};
+const phone=document.documentElement.classList.contains('sphone'),secs=[...document.querySelectorAll('.slides>section>section')],tot=secs.length;
+const idx=()=>{try{if(phone){const b=document.querySelector('.pc b');if(b)return(+b.textContent||1)}
+const ps=[...document.querySelectorAll('.scroll-page')];if(ps.length){const vp=document.querySelector('.reveal-viewport')||document.documentElement,y=vp.scrollTop;let cur=0,best=1e9;ps.forEach((p,i)=>{const d=Math.abs(p.offsetTop-y);if(d<best){best=d;cur=i}});return cur+1}
+return (secs.indexOf(Reveal.getCurrentSlide())+1)||1}catch(e){return 1}};
+let max=0,act=0,last=Date.now();
+send('open',{ref:document.referrer||'',ua:navigator.userAgent,w:innerWidth,tz:(Intl.DateTimeFormat().resolvedOptions().timeZone||''),lang:navigator.language||'',total:tot,phone});
+setInterval(()=>{const n=Date.now();if(document.visibilityState==='visible')act+=n-last;last=n;const i=idx();if(i>max){max=i;if(i>1)send('slide',{max,total:tot})}},1000);
+document.addEventListener('click',e=>{if(e.target.closest('a[href*="calendly.com"]'))send('book',{max});const v=e.target.closest('a[data-v]');if(v)send('video',{v:v.dataset.v,max})},true);
+document.querySelectorAll('video').forEach(v=>v.addEventListener('play',()=>send('video',{v:'shaylene',max}),{once:true}));
+let gone=0;const bye=()=>{if(gone)return;gone=1;send('leave',{secs:Math.round(act/1000),max})};document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')bye();else gone=0});addEventListener('pagehide',bye);
+setInterval(()=>{if(document.visibilityState==='visible')send('ping',{secs:Math.round(act/1000),max})},30000);
+})();
 </script>
 </body>
 </html>
